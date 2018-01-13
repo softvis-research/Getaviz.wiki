@@ -44,11 +44,9 @@ The JavaDoc documentation is still very incomplete, so please extend it whenever
 
 For very big systems you may have to increase RAM to visualize them. If you change settings via eclipse launch file this will only affect the maven process but not the separate java execution. Instead open the pom.xml of org.svis.generator.run and add the following line to the arguments part of the exec-maven-plugin to use 5 gigabyte ram:
 
-```
-#!xml
-
+```xml
 <argument>-Xmx5g</argument>
-```
+`````
 
 ## Debugging ##
 
