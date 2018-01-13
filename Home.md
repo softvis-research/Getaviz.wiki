@@ -1,7 +1,7 @@
 # Welcome to our Wiki!
 
 ## Documentation Getaviz
-* [Oomph Setup](../Oomph%20Setup)
+* [Oomph Setup](../wiki/Oomph%20Setup)
 
 ## Documentation Generator
 * [Overview](../Generator%20Overview)
