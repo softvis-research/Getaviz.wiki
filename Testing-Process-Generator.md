@@ -14,7 +14,7 @@ Unit tests are defined via XmlUnit and are executed based on the producet xml fi
 
 Example: org.svis.generator.tests.rd.famix.BankTest.xtend
 
-## Executing and skipping tests##
+## Executing and skipping tests ##
 
 All test cases are automatically run when using *Test Generator* or *Build everything*. However sometimes it mith be useful to skip test execution. This can be accomplished in two ways:
 
