@@ -4,7 +4,7 @@ These steps will download the repository and install Eclipse including required 
 
 * Download and install [JDK 1.8](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 * Download [Eclipse Installer (Oomph)](https://wiki.eclipse.org/Eclipse_Installer)
-* Download [Generator Setup](https://raw.githubusercontent.com/getaviz/Getaviz/master/getaviz.setup)
+* Download [Getaviz Setup](https://raw.githubusercontent.com/getaviz/Getaviz/master/getaviz.setup)
 
 ## Setup ##
 * Fork the repository
