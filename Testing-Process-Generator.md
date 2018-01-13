@@ -30,4 +30,4 @@ Open pom.xml of org.svis.generator.tests. In the configuration section of the ma
 
 # Continious Integration #
 
-We use http://codeship.com/ als continious integration platform. It clones the bitbucket repository and runs "Build everything" via [maven](../wiki/Maven). If one or more test cases fail every team member recieves an email from codeship including the corresponding log file. This process is executed automatically for every push in every branch.
+We use http://codeship.com/ als continious integration platform. It clones the repository and runs "Build everything" via [maven](../wiki/Maven). If one or more test cases fail every team member recieves an email from codeship including the corresponding log file. This process is executed automatically for every push in every branch.
