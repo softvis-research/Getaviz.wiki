@@ -1,9 +1,9 @@
-# Generation Process #
+# General 
 * The different visualizations of metaphors are generated in three steps
 * These three steps are included in packages which belong to the org.svis.generator project
 * In each one of them are files containing the Number two in their name, those are
   the transforming components the other classes have a supporting purpose.
- 
+# Generation Steps 
 ## 1 Source to Model (s2m)
 * First the Source to Model package analyzes a  document which can either be famix,dynamix or hismo.
 * Then the generator filters information which is relevant for the visualization and
