@@ -29,7 +29,7 @@ This documents provides an overview over ideas for projects from [Google Summer 
 * **Brief explanation**  
  Currently, 2D and 3D visualizations are generated in x3d and x3dom. Unfortunately they don't support HTC Vive. In contrast, unity supports this very well. To better support virtual and augmented reality, the generator should be capable of generating Unity as additional output format. We will try to provide you with a HTC Vice so you can test your implementation adequate. Further, it should be possibe to navigate within the VR model and interact with it. Finding suitable interaction and navigation concepts is a highly creative challenge where you can bring in your own ideas!
 
-* **Expected results**  
+* **Expected results**
   * Every currently supported visualization metaphor can be generated in Unity
   * Implementation of a basic interaction and navigation concept using HTC Vive controlers
 
