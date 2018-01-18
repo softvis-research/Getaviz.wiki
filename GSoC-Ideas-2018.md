@@ -40,6 +40,20 @@ Experience with at least one high-level language, e.g. Java or C++. Experience w
 * **Mentor**  
  David Baum [david.baum(at)uni-leipzig.de]
 
+### Visualization metaphors
+* **Brief explanation**  
+ Currently, ...
+
+* **Expected results**  
+  * ...
+
+* **Involved Technologies**  
+Java, Xtend, Xtext, x3d, x3dom
+* **Knowledge Prerequisite**  
+Experience with at least one high-level language, e.g. Java or C++. Experience with x3d/x3dom is not necessary.  
+* **Mentor**  
+ David Baum [david.baum(at)uni-leipzig.de]
+
 ## User Interface
 
 ## Ruby Extractor
