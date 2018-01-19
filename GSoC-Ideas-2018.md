@@ -41,6 +41,21 @@ Experience with at least one high-level language, e.g. Java or C++. Experience w
 * **Mentor**  
  David Baum [david.baum(at)uni-leipzig.de]
 
+### A-Frame Output
+* **Brief explanation**  
+ Currently, 2D and 3D visualizations are generated in x3d and x3dom. Unfortunately they don't support HTC Vive. In contrast, Mozillas A-Frame supports this very well. To better support virtual and augmented reality, the generator should be capable of generating Unity as additional output format. We will try to provide you with a HTC Vice so you can test your implementation adequate. Further, it should be possibe to navigate within the VR model and interact with it. Finding suitable interaction and navigation concepts is a highly creative challenge where you can bring in your own ideas!
+
+* **Expected results**
+  * Every currently supported visualization metaphor can be generated in A-Frame
+  * Implementation of a basic interaction and navigation concept using HTC Vive controlers
+
+* **Involved Technologies**  
+Java, Xtend, Xtext, A-Frame, HTC Vive  
+* **Knowledge Prerequisite**  
+Experience with at least one high-level language, e.g. Java or C++. Experience with A-Frame is not necessary.  
+* **Mentor**  
+ David Baum [david.baum(at)uni-leipzig.de]
+
 ### Visualization metaphors
 * **Brief explanation**  
  Currently, ...
