@@ -57,6 +57,24 @@ Experience with at least one high-level language, e.g. Java or C++. Experience w
 
 ## User Interface
 
+
+
+### Multiple Visualization at the same UI
+* **Brief explanation**  
+So far, only a single view of one model is visualized at the same time. However, for many purposes it is necessary to simultaneously analyse more than one view of the model or to analyse multiple views of different models, e.g. comparing two versions of the same system.
+
+* **Expected results**  
+The main result of this idea is, that the UI can handle multiple views of the same model or different models.
+As a secund result it should be possible to couple this views, so an user event in one view has also an effekt at the other view. For example the selection of an element in the first view selects also the element at the second view, if it exists and if it's displayed.
+
+* **Involved Technologies**  
+JavaScript, x3dom
+* **Knowledge Prerequisite**  
+Experience with JavaScript. Experience with x3d/x3dom is not necessary.  
+* **Mentor**  
+ Pascal Kovacs [pkovacs(at)uni-leipzig.de]
+
+
 ## Ruby Extractor
 
 ## JQAssistant
