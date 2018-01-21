@@ -26,6 +26,17 @@ This documents provides an overview over ideas for projects from [Google Summer 
 
 ## Generator
 
+### JavaScript Parser
+* **Brief explenation**
+* **Expected results**
+* **Involved Technologies**  
+JavaScript
+* **Knowledge Prerequisite**  
+You should already have some experience with JavaScript. With this task you can deepen your knowledgte and get in touch with almost every aspect of the language, even the unpopular ones.
+* **Mentor**  
+ David Baum [david.baum(at)uni-leipzig.de]
+
+
 ### Unity Output
 * **Brief explanation**  
  Currently, 2D and 3D visualizations are generated in x3d and x3dom. Unfortunately they don't support HTC Vive. In contrast, unity supports this very well. To better support virtual and augmented reality, the generator should be capable of generating Unity as additional output format. We will try to provide you with a HTC Vice so you can test your implementation adequate. Further, it should be possibe to navigate within the VR model and interact with it. Finding suitable interaction and navigation concepts is a highly creative challenge where you can bring in your own ideas!
@@ -107,4 +118,4 @@ Experience with JavaScript. Experience with x3d/x3dom is not necessary.
 
 ## Ruby Extractor
 
-## JQAssistant
+## Dashboard
