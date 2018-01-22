@@ -9,7 +9,7 @@ This documents provides an overview over ideas for projects from [Google Summer 
 * [JavaScript](https://www.javascript.com/)
 * [Xtext](https://www.eclipse.org/Xtext/) and [Xtend](https://www.eclipse.org/xtend/)
 
-** Web frameworks**
+**Web frameworks**
 * [react](https://reactjs.org/)
  
 **Visualization frameworks**
