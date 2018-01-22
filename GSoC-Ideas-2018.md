@@ -119,11 +119,11 @@ Experience with JavaScript. Experience with x3d/x3dom is not necessary.
 
 ### Software visualization components (d3)
 * **Brief explanation**  
- The web-based software visualization dashboard supports software project managers in decision making. Its data source is an existing neo4j database with structural, behavioral, and evolutionary information of a software project. The dashboard consists of interactive react components where each supports a certain task, e.g. hotspot, ownership, or test coverage analysis. Every component encapsulates a cypher query to fetch data from the existing neo4j database and d3 code for visualizing its results.
+ The web-based software visualization dashboard supports software project managers in decision making. Its data source is an existing neo4j database with structural, behavioral, and evolutionary information of a software project. The dashboard consists of interactive react components where each component supports a certain task, e.g. hotspot, ownership, or test coverage analysis. Every component encapsulates a cypher query to fetch data from the existing neo4j database and d3 code for visualizing its results. This project can be assigned to several students where each student works on one component.
 
 
 * **Expected results**
-  * The software visualization dashboard is extended by a new component that supports a software project manager in decision making
+The software visualization dashboard is extended by a new component that supports a software project manager in decision making.
 * **Involved Technologies**  
 JavaScript, react, d3, neo4j
 * **Knowledge Prerequisite**  
