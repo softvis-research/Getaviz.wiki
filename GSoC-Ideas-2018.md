@@ -154,3 +154,19 @@ Experience with at least one high-level language, e.g. Ruby or Java.
 Jan Schilbach [jan.schilbach(at)uni-leipzig.de]
  
 ## Ruby Extractor
+
+### Facilitation of Behaviour Parsing
+* **Brief explanation**  
+Currently the Ruby behaviour parser of Getaviz needs the instrumentation of the ruby code to start the tracing at a specific point. It is desireable to provide a possibility for the user of the behaviour parser to determin the start and end of the tracing as an command line argument.
+
+* **Expected results**  
+  * Package behaviour parser as a gem
+  * Provide command line options to the parser to determine either the source code file and line or the class an method where the tracing starts and where it should finish
+
+* **Involved Technologies**  
+Ruby
+* **Knowledge Prerequisite**  
+Experience with at least one high-level language, e.g. Ruby or Java.
+
+* **Mentor**  
+Jan Schilbach [jan.schilbach(at)uni-leipzig.de]
