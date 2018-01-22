@@ -159,13 +159,16 @@ Jan Schilbach [jan.schilbach(at)uni-leipzig.de]
  
 ## Ruby Extractor
 
-### Facilitation of Behaviour Parsing
+### Facilitation of Parsing
 * **Brief explanation**  
 Currently the Ruby behaviour parser of Getaviz needs the instrumentation of the ruby code to start the tracing at a specific point. It is desireable to provide a possibility for the user of the behaviour parser to determin the start and end of the tracing as an command line argument.
 
 * **Expected results**  
-  * Package behaviour parser as a gem
-  * Provide command line options to the parser to determine either the source code file and line or the class an method where the tracing starts and where it should finish
+  * Package structure, behavior and evolution parser as a gem with binaries
+  * Provide suitable command line options for all parsers for output files and for git repos as input
+  * Provide command line options to the behavior parser to determine either the source code file and line or the class an method where the tracing starts and where it should finish
+  * Provide suitable filter options for all parsers
+  * Create unit tests for all parsers
 
 * **Involved Technologies**  
 Ruby
