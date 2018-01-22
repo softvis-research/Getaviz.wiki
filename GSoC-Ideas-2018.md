@@ -11,6 +11,7 @@ This documents provides an overview over ideas for projects from [Google Summer 
 
 **Web frameworks**
 * [react](https://reactjs.org/)
+* [Ruby on Rails](http://rubyonrails.org/)
  
 **Visualization frameworks**
 * [x3d](http://www.web3d.org/x3d/what-x3d) and [x3dom](https://www.x3dom.org/)
