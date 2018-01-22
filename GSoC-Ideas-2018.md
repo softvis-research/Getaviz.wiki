@@ -119,3 +119,17 @@ Experience with JavaScript. Experience with x3d/x3dom is not necessary.
 ## Ruby Extractor
 
 ## Dashboard
+
+### d3 software visualization components
+* **Brief explanation**  
+ The web-based software visualization dashboard supports software project managers in decision making. Its data source is an existing neo4j database with structural, behavioral, and evolutionary information of a software project. The dashboard consists of interactive react components where each supports a certain task, e.g. hotspot or test coverage analysis. Every component encapsulates a cypher query to fetch data from the existing neo4j database and d3 code for visualizing its results.
+
+
+* **Expected results**
+  * The software visualization dashboard is extended by a new component that supports a software project manager in decision making
+* **Involved Technologies**  
+JavaScript, react, d3, neo4j
+* **Knowledge Prerequisite**  
+The challenge in this project is to find a suitable visualization that supports a software project manager and that can be build on the basis of the existing data in the neo4j database. You will have to write JavaScript and react code. You should already be familiar with JavaScript or react, ideally with both. Experience with d3 and/or neo4j cypher queries is not necessary, but helpful. You can either reuse existing d3 components or develop your own d3 visualization and you are supported with cypher queries by the mentor. It is important that you are willing to learning and want to dive into new technologies.
+* **Mentor**  
+ Richard Müller [rmueller(at)wifa.uni-leipzig.de]
