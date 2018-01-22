@@ -100,9 +100,9 @@ Experience with at least one high-level language, e.g. Java or C++. Experience w
 
 
 
-### Multiple Visualization at the same UI
+### Multiple visualizations in the same UI
 * **Brief explanation**  
-So far, only a single view of one model is visualized at the same time. However, for many purposes it is necessary to simultaneously analyse more than one view of the model or to analyse multiple views of different models, e.g. comparing two versions of the same system.
+So far, only a single view of a model is visualized at the same time. However, for many purposes it is necessary to simultaneously analyse more than one view of the model or to analyse multiple views of different models, e.g. comparing two versions of the same system.
 
 * **Expected results**  
 The main result of this idea is, that the UI can handle multiple views of the same model or different models.
@@ -115,14 +115,11 @@ Experience with JavaScript. Experience with x3d/x3dom is not necessary.
 * **Mentor**  
  Pascal Kovacs [pkovacs(at)uni-leipzig.de]
 
-
-## Ruby Extractor
-
 ## Dashboard
 
-### d3 software visualization components
+### Software visualization components (d3)
 * **Brief explanation**  
- The web-based software visualization dashboard supports software project managers in decision making. Its data source is an existing neo4j database with structural, behavioral, and evolutionary information of a software project. The dashboard consists of interactive react components where each supports a certain task, e.g. hotspot or test coverage analysis. Every component encapsulates a cypher query to fetch data from the existing neo4j database and d3 code for visualizing its results.
+ The web-based software visualization dashboard supports software project managers in decision making. Its data source is an existing neo4j database with structural, behavioral, and evolutionary information of a software project. The dashboard consists of interactive react components where each supports a certain task, e.g. hotspot, ownership, or test coverage analysis. Every component encapsulates a cypher query to fetch data from the existing neo4j database and d3 code for visualizing its results.
 
 
 * **Expected results**
@@ -133,3 +130,5 @@ JavaScript, react, d3, neo4j
 The challenge in this project is to find a suitable visualization that supports a software project manager and that can be build on the basis of the existing data in the neo4j database. You will have to write JavaScript and react code. You should already be familiar with JavaScript or react, ideally with both. Experience with d3 and/or neo4j cypher queries is not necessary, but helpful. You can either reuse existing d3 components or develop your own d3 visualization and you are supported with cypher queries by the mentor. It is important that you are willing to learning and want to dive into new technologies.
 * **Mentor**  
  Richard Müller [rmueller(at)wifa.uni-leipzig.de]
+ 
+## Ruby Extractor
