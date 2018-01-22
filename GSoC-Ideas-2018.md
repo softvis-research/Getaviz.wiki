@@ -29,16 +29,20 @@ This documents provides an overview over ideas for projects from [Google Summer 
 
 ## Generator
 
-### JavaScript Parser
+### Support for JavaScript
 * **Brief explenation**
-* **Expected results**
+Currently, Getaviz can visualize Java, Ruby, and C# code. To support JavaScript, an extractor have to produce FAMIX and DYNAMIX models of the program. These are textbased metamodels with a json-like syntax. From there on, the generation process will be language independent.
+* **Expected results**  
+It is *not* the primary goal to develop an own JavaScript parser. It is much better to use existing tools and adapt them to produce FAMIX and DYNAMIX models
+  * FAMIX-Model of JavaScript code can be created automatically
+  * DYNAMIX-Model of a JavaScript program can be created automatically
+
 * **Involved Technologies**  
 JavaScript
 * **Knowledge Prerequisite**  
 You should already have some experience with JavaScript. With this task you can deepen your knowledgte and get in touch with almost every aspect of the language, even the unpopular ones.
 * **Mentor**  
  David Baum [david.baum(at)uni-leipzig.de]
-
 
 ### Unity Output
 * **Brief explanation**  
