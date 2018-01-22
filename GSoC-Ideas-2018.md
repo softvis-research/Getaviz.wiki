@@ -132,6 +132,24 @@ JavaScript, react, d3, neo4j
 * **Knowledge Prerequisite**  
 The challenge in this project is to find a suitable visualization that supports a software project manager and that can be build on the basis of the existing data in the neo4j database. You will have to write JavaScript and react code. You should already be familiar with JavaScript or react, ideally with both. Experience with d3 and/or neo4j cypher queries is not necessary, but helpful. You can either reuse existing d3 components or develop your own d3 visualization and you are supported with cypher queries by the mentor. It is important that you are willing to learning and want to dive into new technologies.
 * **Mentor**  
- Richard Müller [rmueller(at)wifa.uni-leipzig.de]
+ Richard MÃ¼ller [rmueller(at)wifa.uni-leipzig.de]
+
+## Evaluation Server
+
+### Interaction Tracking
+* **Brief explanation**  
+The evaluation server displays the evaluated scene in an iframe and provides an API to keep track of rudimentary interaction actions of the user with the scene. To improve the tracking of the interactions an advancement of the API and the Javascript responsible to interact with the API is desireable.
+
+* **Expected results**  
+  * Generalization of the API to facilitate the persistence of all browser interaction events like mouse movement, mouse click, and key press 
+  * Javascript-Script to track all the interactions and to send the informations to the API
+
+* **Involved Technologies**  
+Ruby, Rails, Javascript
+* **Knowledge Prerequisite**  
+Experience with at least one high-level language, e.g. Ruby or Java.
+
+* **Mentor**  
+Jan Schilbach [jan.schilbach(at)uni-leipzig.de]
  
 ## Ruby Extractor
