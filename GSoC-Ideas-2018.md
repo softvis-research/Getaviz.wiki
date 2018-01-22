@@ -8,11 +8,13 @@ This documents provides an overview over ideas for projects from [Google Summer 
 * [Ruby](https://www.ruby-lang.org/)
 * [JavaScript](https://www.javascript.com/)
 * [Xtext](https://www.eclipse.org/Xtext/) and [Xtend](https://www.eclipse.org/xtend/)
+
+** Web frameworks**
+* [react](https://reactjs.org/)
  
 **Visualization frameworks**
 * [x3d](http://www.web3d.org/x3d/what-x3d) and [x3dom](https://www.x3dom.org/)
 * [d3](https://d3js.org/)
-* [react](https://reactjs.org/)
 * [A-Frame](https://aframe.io/)
 * [Unity](https://unity3d.com/)
 
