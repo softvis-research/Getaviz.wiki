@@ -58,7 +58,7 @@ It is *not* the primary goal to develop an own JavaScript parser. It is much bet
 * **Involved Technologies**  
 JavaScript
 * **Knowledge Prerequisite**  
-You should already have some experience with JavaScript. With this task you can deepen your knowledgte and get in touch with almost every aspect of the language, even the unpopular ones.
+You should already have some experience with JavaScript. With this task you can deepen your knowledge and get in touch with almost every aspect of the language, even the unpopular ones.
 * **Mentor**  
  David Baum [david.baum(at)uni-leipzig.de]
 
@@ -71,9 +71,11 @@ You should already have some experience with JavaScript. With this task you can 
   * Implementation of a basic interaction and navigation concept using HTC Vive controlers
 
 * **Involved Technologies**  
-Java, Xtend, Xtext, Unity, HTC Vive  
+Java, Xtend, Xtext, Unity, HTC Vive, maybe C#  
 * **Knowledge Prerequisite**  
-Experience with at least one high-level language, e.g. Java or C++. Experience with Unity is desirable, but not necessary.  
+This is a chellenging and explorative project! You should have experience with at least one high-level language, e.g. Java or C++. Experience with Unity is desirable. You will have to do a lot of testing/experimenting to find out, which navigation and interaction modes works best.
+
+Experience with Unity is desirable.
 * **Mentor**  
  David Baum [david.baum(at)uni-leipzig.de]
 
@@ -88,7 +90,7 @@ Experience with at least one high-level language, e.g. Java or C++. Experience w
 * **Involved Technologies**  
 Java, Xtend, Xtext, A-Frame, HTC Vive  
 * **Knowledge Prerequisite**  
-Experience with at least one high-level language, e.g. Java or C++. Experience with A-Frame is not necessary.  
+This project is suited for beginners. Experience with at least one high-level language, e.g. Java or C++. Experience with A-Frame is not necessary.  
 * **Mentor**  
  David Baum [david.baum(at)uni-leipzig.de]
 
@@ -102,7 +104,7 @@ Experience with at least one high-level language, e.g. Java or C++. Experience w
 * **Involved Technologies**  
 Java, Xtend, Xtext, JavaScript, d3, react
 * **Knowledge Prerequisite**  
-The challenge in this project is the diversity of technologies you will need. You will have to write Java and JavaScript code. You should already be familiar with Java or JavaScript, ideally with both. We don't expect you to know xtext or xtend. Experience with react and/or d3 is not necessary, but helpful. It is important that you are willing to learning and want to dive into new technologies.
+The challenge in this project is the diversity of technologies you will get in touch wtih. You will have to write Java and JavaScript code. You should already be familiar with at least one of them, ideally with both. We don't expect you to know xtext or xtend. Experience with react and/or d3 is not necessary, but helpful. It is important that you are willing to learning and want to dive into new technologies.
 
 * **Mentor**  
  David Baum [david.baum(at)uni-leipzig.de]
@@ -123,15 +125,13 @@ Experience with at least one high-level language, e.g. Java or C++. Experience w
 
 ## User Interface
 
-
-
 ### Multiple visualizations in the same UI
 * **Brief explanation**  
 So far, only a single view of a model is visualized at the same time. However, for many purposes it is necessary to simultaneously analyse more than one view of the model or to analyse multiple views of different models, e.g. comparing two versions of the same system.
 
 * **Expected results**  
 The main result of this idea is, that the UI can handle multiple views of the same model or different models.
-As a secund result it should be possible to couple this views, so an user event in one view has also an effekt at the other view. For example the selection of an element in the first view selects also the element at the second view, if it exists and if it's displayed.
+As a secund result it should be possible to couple this views, so an user event in one view has also affects the other view. For example the selection of an element in the first view selects also the element at the second view, if it exists and if it's displayed.
 
 * **Involved Technologies**  
 JavaScript, x3dom
