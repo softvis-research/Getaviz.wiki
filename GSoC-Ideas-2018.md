@@ -1,5 +1,14 @@
 # General
+## About Getaviz
 
+Most likely you haven't used Getaviz yet. It is a tool mainly for researchers but also for developers to make software development easier and more fun. Therefore, please make sure to inform yourself about software visualization in general and about Getaviz before applying. Here are some good websites to start with:
+* [Software Visualization](https://en.wikipedia.org/wiki/Software_visualization)  
+* [GETAVIZ: Generating Structural, Behavioral, and Evolutionary Views of Software Systems for Empirical Evaluation](http://ieeexplore.ieee.org/document/8091194/)  
+* [Getaviz Online Demo](https://home.uni-leipzig.de/svis/getaviz/Index.html)
+
+If you still have questions, feel free to ask! Just write at softvis(at)uni-leipzig.de or open an issue.
+
+## About Google Summer of Code
 This documents provides an overview over ideas for projects from [Google Summer of Code 2018](https://summerofcode.withgoogle.com/). Every idea consists of a list of keywords representing the technologies you are most likely will get in touch with during the project. This does not mean you already have to be familiar with them, preconditions are listed separately. Getaviz is a very heterogenous project, containing different components which uses completely different technologies. The keywords will help you to find a project you are interested in, so you can work with the technologies you are enthousiastic about! Further, the focus of most projects can be shifted a bit according to your interests. Just talk to us! The following list gives you an overview which technologies we use in Getaviz: 
  
 **Programming languages**
