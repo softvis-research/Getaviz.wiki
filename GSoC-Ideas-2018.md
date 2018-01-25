@@ -17,6 +17,7 @@ This documents provides an overview over ideas for projects from [Google Summer 
 * [Ruby](https://www.ruby-lang.org/)
 * [JavaScript](https://www.javascript.com/)
 * [Xtext](https://www.eclipse.org/Xtext/) and [Xtend](https://www.eclipse.org/xtend/)
+* [C#](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/)
 
 **Web frameworks**
 * [react](https://reactjs.org/)
@@ -73,9 +74,8 @@ You should already have some experience with JavaScript. With this task you can 
 * **Involved Technologies**  
 Java, Xtend, Xtext, Unity, HTC Vive, maybe C#  
 * **Knowledge Prerequisite**  
-This is a chellenging and explorative project! You should have experience with at least one high-level language, e.g. Java or C++. Experience with Unity is desirable. You will have to do a lot of testing/experimenting to find out, which navigation and interaction modes works best.
+This is a chellenging and explorative project! You should have experience with at least one high-level language, e.g. Java or C++. Experience with Unity is desirable. You will have to do a lot of testing/experimenting to find out, which navigation and interaction modes works best. Depending on your solution you might need C# or not.
 
-Experience with Unity is desirable.
 * **Mentor**  
  David Baum [david.baum(at)uni-leipzig.de]
 
