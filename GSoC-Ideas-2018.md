@@ -57,7 +57,7 @@ It is *not* the primary goal to develop an own JavaScript parser. It is much bet
 * **Involved Technologies**  
 JavaScript
 * **Knowledge Prerequisite**  
-You should already have some experience with JavaScript. With this task you can deepen your knowledge and get in touch with almost every aspect of the language, even the unpopular ones.
+You should already have some experience with JavaScript and should be interested in the language. With this task you can deepen your knowledge and get in touch with almost every aspect of the language, even the unpopular ones.
 * **Mentor**  
  David Baum [david.baum(at)uni-leipzig.de]
 
