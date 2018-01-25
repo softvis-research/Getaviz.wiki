@@ -34,6 +34,15 @@ This documents provides an overview over ideas for projects from [Google Summer 
 **Databases**
 * [neo4j](https://neo4j.com/)
 
+## Applications Instructions
+
+Please make sure to talk to your potential mentor before applying!
+
+We don't provide a special template for your application. But please make sure to answer the following questions:
+* Who are you and what is your background? (University, studies, hobbies …)
+* What are your experiences? (programming languages/frameworks, jobs, part of an open source community …)
+* What are your expectations? why have you chosen this project? (personal interests, specializations …)
+
 # Ideas
 
 ## Generator
