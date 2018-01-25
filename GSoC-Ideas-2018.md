@@ -104,7 +104,7 @@ This project is suited for beginners. Experience with at least one high-level la
 * **Involved Technologies**  
 Java, Xtend, Xtext, JavaScript, d3, react
 * **Knowledge Prerequisite**  
-The challenge in this project is the diversity of technologies you will get in touch wtih. You will have to write Java and JavaScript code. You should already be familiar with at least one of them, ideally with both. We don't expect you to know xtext or xtend. Experience with react and/or d3 is not necessary, but helpful. It is important that you are willing to learning and want to dive into new technologies.
+The challenge in this project is the diversity of technologies you will get in touch wtih. You will have to write Java and JavaScript code. You should already be familiar with at least one of them, ideally with both. We don't expect you to know xtext or xtend. Experience with react and/or d3 is not necessary, but helpful. It is important that you are willing to learn and want to dive into new technologies.
 
 * **Mentor**  
  David Baum [david.baum(at)uni-leipzig.de]
