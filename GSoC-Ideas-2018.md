@@ -109,15 +109,23 @@ The challenge in this project is the diversity of technologies you will get in t
 
 ### Visualization metaphors
 * **Brief explanation**  
- Currently, ...
+ Currently, many software visualization metaphors are proposed in the scientific community. But most of them never get implemented or only in limited prototypes. We'd like to change that and implement as many existing visualizations in Getaviz as possible. Some suggestions:  
+  * [Hierarchy based Visualization of Large Software Structures](http://kops.uni-konstanz.de/bitstream/handle/123456789/6089/Hierarchy_based_3D_Visualization_of_poster.pdf?sequence=2&isAllowed=y)
+  * [Radial Layout with bundled edges](http://www.aviz.fr/wiki/uploads/Teaching2014/bundles_infovis.pdf)
+  * [VisGi](http://www.computer.org/csdl/proceedings/vissoft/2013/9999/00/06650522.pdf)
+  * … and many more
 
 * **Expected results**  
-  * ...
+  * Reimplement one or more visualizations metaphors in x3d
+  * Implement test cases
+  * Visualization should be fully compitable with our user interface
 
 * **Involved Technologies**  
 Java, Xtend, Xtext, x3d, x3dom
 * **Knowledge Prerequisite**  
-Experience with at least one high-level language, e.g. Java or C++. Experience with x3d/x3dom is not necessary.  
+Experience with at least one high-level language, e.g. Java or C++. Experience with x3d/x3dom is not necessary. 
+Please be aware, that the difficulty highly depends on the selected visualization metaphors. For some visualizations it might be necessary to design visual components, such as an island or a building. For other visualizations it might be necessary to (re)implement layout algorithms. For other visualizations none of this is necessary. If you are unsure about the visualizations to select, please contact me. If you are mainly interested in designing visual objects but not into hard programming, we might find a solution too.
+
 * **Mentor**  
  David Baum [david.baum(at)uni-leipzig.de]
 
