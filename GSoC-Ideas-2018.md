@@ -129,6 +129,23 @@ Please be aware, that the difficulty highly depends on the selected visualizatio
 * **Mentor**  
  David Baum [david.baum(at)uni-leipzig.de]
 
+### Porting to neo4j
+* **Brief explanation**  
+ Currently, Getaviz uses model transformations and heavily depends on Xtext and mwe2 workflows. This solution is very inflexible and has many problems. We still want to use model transformations, but on top of a graph database such as neo4j. As described [here](https://github.com/getaviz/Getaviz/wiki/Generation%20Process), Getaviz consists of multiple components, whereby each performs a model transformation. The transformation must not be altered, but the models are loaded from and saved into the database
+* **Expected results**  
+  * no more mwe2 workflows
+  * each component loads the model from neo4j
+  * each component saves the model after the transformation to neo4j
+  * the transformation itself does not change
+
+* **Involved Technologies**  
+neo4j, Java, Xtend, Xtext
+* **Knowledge Prerequisite**  
+This is advanced level! You should have experiences with graph databases and with at least one high-level language, e.g. Java or C++. The java/xtend coding should not be too complicated, but you will have to decide many things with implications for the future architecture. So you will have work close with the core team. Very important is the layout of the graph database, since this will have mayor influence on performance and usebility.
+
+* **Mentor**  
+ David Baum [david.baum(at)uni-leipzig.de]
+
 ## User Interface
 
 ### Multiple visualizations in the same UI
