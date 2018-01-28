@@ -38,6 +38,7 @@ This documents provides an overview over ideas for projects from [Google Summer 
 
 **Hardware**
 * [HTC Vive](https://www.vive.com)
+* [Microsoft HoloLens](https://www.microsoft.com/en-us/hololens)
 
 **Databases**
 * [neo4j](https://neo4j.com/)
@@ -73,6 +74,22 @@ You should already have some experience with JavaScript and should be interested
 Java, Xtend, Xtext, Unity, HTC Vive, maybe C#  
 * **Knowledge Prerequisite**  
 This is a chellenging and explorative project! You should have experience with at least one high-level language, e.g. Java or C++. Experience with Unity is desirable. You will have to do a lot of testing/experimenting to find out, which navigation and interaction modes works best. Depending on your solution you might need C# or not.
+
+* **Mentor**  
+ David Baum [david.baum(at)uni-leipzig.de]
+
+### HoloLens Support
+* **Brief explanation**  
+ Currently, 2D and 3D visualizations are generated in x3d and x3dom. Unfortunately they don't support HoloLens. In contrast, unity supports this very well. To better support virtual and augmented reality, the generator should be capable of generating Unity as additional output format. We will try to provide you with a HoloLens so you can test your implementation adequate. Further, it should be possibe to navigate within the AR model and interact with it. Finding suitable interaction and navigation concepts is a highly creative challenge where you can bring in your own ideas!
+
+* **Expected results**
+  * Every currently supported visualization metaphor can be generated in Unity
+  * Implementation of a basic interaction and navigation concept
+
+* **Involved Technologies**  
+Java, Xtend, Xtext, Unity, C#, Microsoft HoloLens
+* **Knowledge Prerequisite**  
+This is a very chellenging and explorative project! You should have experience with at least one high-level language, e.g. Java or C#. Augmented Reality is new to us too. So its very important that you are creative and bring in your own ideas, but also that you are willing to dive into new technologies and try out different solution approaches.
 
 * **Mentor**  
  David Baum [david.baum(at)uni-leipzig.de]
