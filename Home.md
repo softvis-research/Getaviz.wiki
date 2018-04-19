@@ -2,6 +2,7 @@
 
 ## Documentation Getaviz
 * [Installation & Setup](../wiki/Installation-&-Setup)
+* [Usage](../wiki/Usage)
 
 ## Documentation Generator
 * [Overview](../wiki/Generator%20Overview)
