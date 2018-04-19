@@ -1,3 +1,4 @@
+This scenario shows how to start the evaluation server. Make sure you have successfully finished the [Installation & Setup](../wiki/Installation-&-Setup). 
 # Evaluation Server
 * Start ruby command line prompt
 * Change directory to the `getaviz/evaluationserver` folder  
