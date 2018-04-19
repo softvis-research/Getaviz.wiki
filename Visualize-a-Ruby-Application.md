@@ -1,5 +1,5 @@
 # Visualize a Ruby Application
-This tutorial shows how to visualize a ruby application with GETAVIZ on Windows. Make sure you have successfully finished the [Installation & Setup](../wiki/Installation-&-Setup). Replace `USER` with your name.  
+This scenario shows how to visualize a ruby application with GETAVIZ on Windows. Make sure you have successfully finished the [Installation & Setup](../wiki/Installation-&-Setup). Replace `USER` with your name.  
 
 # Extractor (Ruby)
 * Clone project `git clone https://github.com/prawnpdf/prawn.git`
