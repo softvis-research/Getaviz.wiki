@@ -19,9 +19,10 @@ There exist several workflows for specific metaphors and input formats:
 * Famix2RD
 * JQA2City
 * JQA2Multisphere
-...
+* ...
 
 This configurations are thought only for productive use, not for testing purposes. To run them you need a suitable input file in a subdirectory of org.svis.generator.run/input. For example if you want to run *Famix2RD* put a .famix file in org.svis.generator.run/input/famix. The output is created in org.svis.generator.run/output.
+
 When using a JQAssisstant compatible database as input, put database folder in directory databases. Change value of DATABASE_NAME in FAMIXSettings.java (famix.database_name in settings.properties) to your database and use one of the maven builds named as JQA2City, JQA2Plant, ...
 
 ## Build a specific Metamodel ##
