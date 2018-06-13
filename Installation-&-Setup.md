@@ -28,15 +28,15 @@ Follow these steps to setup the generator.
 * Switch to _Advanced Mode..._
 ![Advanced Mode](https://github.com/getaviz/Getaviz/wiki/img/oomph_advanced_mode.png)
 * You don't need to keep the installer in a permanent location, hence, click No in the appearing dialog
-* Choose Eclipse Platform, Latest Release (Oxygen), 64 Bit, and a JDK 1.8 VM ? Next   
+* Choose Eclipse Platform, Latest Release (Oxygen), 64 Bit, and a JDK 1.8 VM → Next   
 In the overview you will only find "Eclipse Platform", the "Latest Release (Oxygen)" info can only be seen after clicking aforementioned project!
 * Add a new User Project (by clicking the green plus icon) and drag the downloaded getaviz.setup into it. If drag and drop doesn´t work, check "Ressource URI" and "Browse File System" to navigate to your downloaded getaviz.setup file.   
-Either way, choose the Eclipse Project catalogue ? Next
-* Double click on Getaviz Folder ? Next
-* Click Show all variables and check them ? Next
-* Check all tasks ? Finish
-* After the Eclipse IDE has opened, close the dialog of the Eclipse Installer ? Finish
+Either way, choose the Eclipse Project catalogue → Next
+* Double click on Getaviz Folder → Next
+* Click Show all variables and check them → Next
+* Check all tasks → Finish
+* After the Eclipse IDE has opened, close the dialog of the Eclipse Installer → Finish
 * Change the repository URL to your forked repository
-* Close the welcome page in the Eclipse IDE ? Workbench
+* Close the welcome page in the Eclipse IDE → Workbench
 * Wait until all Maven tasks are finished (approx. 10 min)
-* Change the perspective via Window ? Perspective ? Open perspective ? Java
+* Change the perspective via Window → Perspective → Open perspective → Java
