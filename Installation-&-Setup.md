@@ -23,7 +23,7 @@ In order to use GETAVIZ make sure you have installed the the required software f
 Follow these steps to setup the generator.
 * Fork [GETAVIZ](https://github.com/getaviz/Getaviz.git)
 * Download [Getaviz Setup](https://raw.githubusercontent.com/getaviz/Getaviz/master/getaviz.setup)
-* Change `remoteURI` in generator.setup file to your repository
+* Change `remoteURI` in getaviz.setup file to your repository
 * Execute the downloaded Eclipse Installer (Oomph)
 * Switch to _Advanced Mode..._
 ![Advanced Mode](https://github.com/getaviz/Getaviz/wiki/img/oomph_advanced_mode.png)
