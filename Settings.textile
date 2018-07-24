@@ -480,93 +480,92 @@
     </tr>
     <tr>
         <td>plant.area_height</td>
-        <td>3.5</td>
+        <td><b>3.5</b> | <i>Double</i></td>
         <td></td>
     </tr>
     <tr>
         <td>plant.stem.thickness</td>
-        <td>3.0</td>
+        <td><b>3.0</b> | <i>Double</i></td>
         <td></td>
     </tr>
     <tr>
         <td>plant.stem.height</td>
-        <td>6.0</td>
+        <td><b>6.0</b> | <i>Double</i></td>
         <td></td>
     </tr>
     <tr>
         <td>plant.cron.height</td>
-        <td>2.0</td>
+        <td><b>2.0</b> | <i>Double</i></td>
         <td></td>
     </tr>
     <tr>
         <td>plant.cron.head_height</td>
-        <td>0.5</td>
+        <td><b>0.5</b> | <i>Double</i></td>
         <td></td>
     </tr>
     <tr>
         <td>plant.petal.angle</td>
-        <td>0.5236</td>
+        <td><b>0.5236</b> | <i>Double</i></td>
         <td></td>
     </tr>
     <tr>
         <td>plant.petal.distance_multiplier</td>
-        <td>3.0</td>
+        <td><b>3.0</b> | <i>Double</i></td>
         <td></td>
     </tr>
     <tr>
         <td>plant.pollstem.angle</td>
-        <td>0.05</td>
+        <td><b>0.05</b> | <i>Double</i></td>
         <td></td>
     </tr>
     <tr>
         <td>plant.pollstem.angle_distance_multiplier</td>
-        <td>0.3</td>
+        <td><b>0.3</b> | <i>Double</i></td>
         <td></td>
     </tr>
     <tr>
         <td>plant.pollstem.ball_multiplier</td>
-        <td>1.57</td>
+        <td><b>1.57</b> | <i>Double</i></td>
         <td></td>
     </tr>
     <tr>
         <td>plant.junction.angle</td>
-        <td>1.3</td>
+        <td><b>1.3</b> | <i>Double</i></td>
         <td></td>
     </tr>
     <tr>
         <td>plant.junction.distance_multiplier</td>
-        <td>8.0</td>
+        <td><b>8.0</b> | <i>Double</i></td>
         <td></td>
     </tr>
     <tr>
         <td>plant.junction.pollstem.ball_multiplier</td>
-        <td>0.10</td>
+        <td><b>0.10</b> | <i>Double</i></td>
         <td></td>
     </tr>
     <tr>
         <td>plant.width_min</td>
-        <td>1.0</td>
+        <td><b>1.0</b> | <i>Double</i></td>
         <td></td>
     </tr>
-
     <tr>
         <td>plant.height_min</td>
-        <td>1.0</td>
+        <td><b>1.0</b> | <i>Double</i></td>
         <td></td>
     </tr>
     <tr>
         <td>plant.building.horizontal_margin</td>
-        <td>3.0</td>
+        <td><b>3.0</b> | <i>Double</i></td>
         <td></td>
     </tr>
     <tr>
         <td>plant.building.horizontal_gap</td>
-        <td>7.0</td>
+        <td><b>7.0</b> | <i>Double</i></td>
         <td></td>
     </tr>
     <tr>
         <td>plant.building.vertical_margin</td>
-        <td>1.0</td>
+        <td><b>1.0</b> | <i>Double</i></td>
         <td></td>
     </tr>
     <tr>
