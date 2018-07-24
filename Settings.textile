@@ -6,11 +6,6 @@
         <td>Description</td>
     </tr>
     <tr>
-        <td>history.show_histories</td>
-        <td><b>true</b> | false</td>
-        <td></td>
-    </tr>
-    <tr>
         <td>output_format</td>
         <td><b>x3d</b> | x3dom | x3d_compressed | aframe | simple_glyphs_json</td>
         <td></td>
@@ -18,16 +13,6 @@
     <tr>
         <td>database_name</td>
         <td><b>../databases/graph.db</b></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>history.repository_name</td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>history.repository_owner</td>
-        <td></td>
         <td></td>
     </tr>
     <tr>
@@ -55,6 +40,21 @@
         <td>structure.parser </td>
         <td><b>verveinej</b> | jdt2famix</td>
         <td>The parser that created the famix model</td>
+    </tr>
+    <tr>
+        <td>history.show_histories</td>
+        <td><b>true</b> | false</td>
+        <td></td>
+    </tr>
+<tr>
+        <td>history.repository_name</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>history.repository_owner</td>
+        <td></td>
+        <td></td>
     </tr>
 </table>
 <h1> City Settings</h1>
