@@ -402,27 +402,27 @@
 
     <tr>
         <td>rd.color.class</td>
-        <td>#353559</td>
+        <td><b>#353559</b> | <i>Hex Color</i></td>
         <td></td>
     </tr>
     <tr>
         <td>rd.color.data</td>
-        <td>#fffc19</td>
+        <td><b>#fffc19</b> | <i>Hex Color</i></td>
         <td></td>
     </tr>
     <tr>
         <td>rd.color.method</td>
-        <td>#1485cc</td>
+        <td><b>#1485cc</b> | <i>Hex Color</i></td>
         <td></td>
     </tr>
     <tr>
         <td>rd.color.namespace</td>
-        <td>#969696</td>
+        <td><b>#969696</b> | <i>Hex Color</i></td>
         <td></td>
     </tr>
     <tr>
         <td>rd.color.method_invocation</td>
-        <td>#780a320</td>
+        <td><b>#780a320</b> | <i>Hex Color</i></td>
         <td></td>
     </tr>
     <tr>
