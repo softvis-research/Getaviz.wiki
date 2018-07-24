@@ -335,71 +335,70 @@
     </tr>
     <tr>
         <td>rd.data_factor</td>
-        <td>4.0</td>
+        <td><b>4.0</b> | <i>Double</i></td>
         <td></td>
     </tr>
     <tr>
         <td>rd.method_factor</td>
-        <td>1.0</td>
+        <td><b>1.0</b> | <i>Double</i></td>
         <td></td>
     </tr>
     <tr>
         <td>rd.height</td>
-        <td>1.0</td>
+        <td><b>1.0</b> | <i>Double</i></td>
         <td></td>
     </tr>
     <tr>
         <td>rd.height_boost</td>
-        <td>1.0</td>
+        <td><b>1.0</b> | <i>Double</i></td>
         <td></td>
     </tr>
     <tr>
         <td>rd.height_multiplicator</td>
-        <td>50.0</td>
+        <td><b>50.0</b> | <i>Double</i></td>
         <td></td>
     </tr>
     <tr>
         <td>rd.ring_width</td>
-        <td>2.0</td>
+        <td><b>2.0</b> | <i>Double</i></td>
         <td></td>
     </tr>
     <tr>
         <td>rd.ring_width_md</td>
-        <td>0</td>
+        <td><b>0</b> | <i>Double</i></td>
         <td>Sets the ring width of the method disks. Only relevant if disk of type FAMIX.Method exist</td>
     </tr>
 
     <tr>
         <td>rd.ring_width_ad</td>
-        <td>0</td>
+        <td><b>0</b> | <i>Double</i></td>
         <td>Equally to rd.ring_width_md but for attribute disks</td>
     </tr>
     <tr>
         <td>rd.min_area</td>
-        <td>10.0</td>
+        <td><b>10.0</b> | <i>Double</i></td>
         <td></td>
     </tr>
     <tr>
         <td>rd.namespace_transparency</td>
-        <td>0</td>
+        <td><b>0</b> | <i>Double</i></td>
         <td></td>
     </tr>
     <tr>
         <td>rd.class_transparency</td>
-        <td>0</td>
+        <td><b>0</b> | <i>Double</i></td>
         <td></td>
     </tr>
     <tr>
         <td>rd.method_transparency</td>
-        <td>0</td>
+        <td><b>0</b> | <i>Double</i></td>
         <td></td>
     </tr>
     <tr>
         <td>rd.data_transparency</td>
-        <td>0</td>
+        <td><b>0</b> | <i>Double</i></td>
         <td></td>
     </tr>
-
     <tr>
         <td>rd.color.class</td>
         <td><b>#353559</b> | <i>Hex Color</i></td>
