@@ -590,12 +590,12 @@
     </tr>
     <tr>
         <td>plant.package.odd_color</td>
-        <td><b>#964327</b></td>
+        <td><b>#964327</b> | <i>Hex Color</i></td>
         <td></td>
     </tr>
     <tr>
         <td>plant.package.even_color</td>
-        <td><b>#30ba43</b></td>
+        <td><b>#30ba43</b> | <i>Hex Color</i></td>
         <td></td>
     </tr>
     <tr>
@@ -630,17 +630,17 @@
     </tr>
     <tr>
         <td>plant.class.color</td>
-        <td><b>#34663b</b></td>
+        <td><b>#34663b</b> | <i>Hex Color</i></td>
         <td></td>
     </tr>
     <tr>
         <td>plant.class.color02</td>
-        <td><b>#8b4413</b></td>
+        <td><b>#8b4413</b> | <i>Hex Color</i></td>
         <td></td>
     </tr>
     <tr>
         <td>plant.class.color03</td>
-        <td><b>#ffff00</b></td>
+        <td><b>#ffff00</b> | <i>Hex Color</i></td>
         <td></td>
     </tr>
     <tr>
@@ -655,32 +655,32 @@
     </tr>
     <tr>
         <td>plant.inner_class.texture</td>
-        <td>&lt;ImageTexture url='pics/plant.png' scale='true' /></td>
+        <td><b>&lt;ImageTexture url='pics/plant.png' scale='true' /></b></td>
         <td></td>
     </tr>
     <tr>
         <td>plant.inner_class.texture_junction_head_top_part</td>
-        <td>&lt;ImageTexture url='pics/junctionHeadTopPart.png' scale='false' /></td>
+        <td><b>&lt;ImageTexture url='pics/junctionHeadTopPart.png' scale='false' /></b></td>
         <td></td>
     </tr>
     <tr>
         <td>plant.inner_class.texture_bloom</td>
-        <td>&lt;ImageTexture url='pics/bloom.png' scale='false' /></td>
+        <td><b>&lt;ImageTexture url='pics/bloom.png' scale='false' /></b></td>
         <td></td>
     </tr>
     <tr>
         <td>plant.inner_class.color</td>
-        <td>#329c3c</td>
+        <td><b>#329c3c</b> | <i>Hex Color</i></td>
         <td></td>
     </tr>
     <tr>
         <td>plant.inner_class.color02</td>
-        <td>#8b4413</td>
+        <td><b>#8b4413</b> | <i>Hex Color</i></td>
         <td></td>
     </tr>
     <tr>
         <td>plant.inner_class.color03</td>
-        <td>#ffff00</td>
+        <td><b>#ffff00</b> | <i>Hex Color</i></td>
         <td></td>
     </tr>
     <tr>
@@ -705,7 +705,7 @@
     </tr>
     <tr>
         <td>plant.attribute.color</td>
-        <td><b>#8a3398</b></td>
+        <td><b>#8a3398</b> | <i>Hex Color</i></td>
         <td></td>
     </tr>
     <tr>
@@ -715,12 +715,12 @@
     </tr>
     <tr>
         <td>plant.inner_class_attribute.texture</td>
-        <td>&lt;ImageTexture url='pics/lilacPetal.png' scale='false' /></td>
+        <td><b>&lt;ImageTexture url='pics/lilacPetal.png' scale='false' /></b></td>
         <td></td>
     </tr>
     <tr>
         <td>plant.inner_class_attribute.color</td>
-        <td>#ab2626</td>
+        <td><b>#ab2626</b> | <i>Hex Color</i></td>
         <td></td>
     </tr>
     <tr>
@@ -750,12 +750,12 @@
     </tr>
     <tr>
         <td>plant.method.color</td>
-        <td><b>#00FF00</b></td>
+        <td><b>#00FF00</b> | <i>Hex Color</i></td>
         <td></td>
     </tr>
     <tr>
         <td>plant.method.color02</td>
-        <td><b>#FFFF00</b></td>
+        <td><b>#FFFF00</b> | <i>Hex Color</i></td>
         <td></td>
     </tr>
     <tr>
@@ -770,7 +770,7 @@
     </tr>
     <tr>
         <td>plant.inner_class_method.color</td>
-        <td><b>#8b4413</b></td>
+        <td><b>#8b4413</b> | <i>Hex Color</i></td>
         <td></td>
     </tr>
 </table>
