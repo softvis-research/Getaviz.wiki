@@ -77,7 +77,7 @@
         </td>
     </tr>
     <tr>
-        <td>ity.class_elements_mode</td>
+        <td>city.class_elements_mode</td>
         <td><b>methods_and_attributes</b> | methods_only | attributes_only</td>
         <td>Switch to control the elements of the classes to show</td>
     </tr>
