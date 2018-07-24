@@ -48,12 +48,12 @@
     </tr>
 <tr>
         <td>history.repository_name</td>
-        <td></td>
+        <td><i>String</i></td>
         <td></td>
     </tr>
     <tr>
         <td>history.repository_owner</td>
-        <td></td>
+        <td><i>String</i></td>
         <td></td>
     </tr>
 </table>
