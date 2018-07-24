@@ -187,142 +187,142 @@
     </tr>
     <tr>
         <td>city.width_min</td>
-        <td>1 | <i>Double</i></td>
+        <td><b>1</b> | <i>Double</i></td>
         <td></td>
     </tr>
     <tr>
         <td>city.height_min</td>
-        <td>1 | <i>Double</i></td>
+        <td><b>1</b> | <i>Double</i></td>
         <td></td>
     </tr>
     <tr>
         <td>city.building.horizontal_margin</td>
-        <td>3.0 | <i>Double</i></td>
+        <td><b>3.0</b> | <i>Double</i></td>
         <td></td>
     </tr>
     <tr>
         <td>city.building.horizontal_gap</td>
-        <td>3.0 | <i>Double</i></td>
+        <td><b>3.0</b> | <i>Double</i></td>
         <td></td>
     </tr>
     <tr>
         <td>city.building.vertical_margin</td>
-        <td>1.0 | <i>Double</i></td>
+        <td><b>1.0</b> | <i>Double</i></td>
         <td></td>
     </tr>
     <tr>
         <td>city.package.color_start</td>
-        <td>#969696</td>
+        <td><b>#969696</b> | <i>Hex Color</i></td>
         <td></td>
     </tr>
     <tr>
         <td>city.package.color_end</td>
-        <td>#f0f0f0</td>
+        <td><b>#f0f0f0</b> | <i>Hex Color</i></td>
         <td></td>
     </tr>
     <tr>
         <td>city.class.color_start</td>
-        <td>#131615</td>
+        <td><b>#131615</b> | <i>Hex Color</i></td>
         <td></td>
     </tr>
     <tr>
         <td>city.class.color_end</td>
-        <td>#00ff00</td>
+        <td><b>#00ff00</b> | <i>Hex Color</i></td>
         <td></td>
     </tr>
     <tr>
         <td>city.class.color</td>
-        <td>#353559</td>
+        <td><b>#353559</b> | <i>Hex Color</i></td>
         <td></td>
     </tr>
     <tr>
         <td>city.dynamic.class.color_start</td>
-        <td>#fa965</td>
+        <td><b>#fa965</b> | <i>Hex Color</i></td>
         <td></td>
     </tr>
     <tr>
         <td>city.dynamic.class.color_end</td>
-        <td>#feb280</td>
+        <td><b>#feb280</b> | <i>Hex Color</i></td>
         <td></td>
     </tr>
     <tr>
         <td>city.dynamic.method.color</td>
-        <td>#735eb9</td>
+        <td><b>#735eb9</b> | <i>Hex Color</i></td>
         <td></td>
     </tr>
     <tr>
         <td>city.dynamic.package.color_start</td>
-        <td>#23862c</td>
+        <td><b>#23862c</b> | <i>Hex Color</i></td>
         <td></td>
     </tr>
     <tr>
         <td>city.dynamic.package.color_end</td>
-        <td>#7bcd8d</td>
+        <td><b>#7bcd8d</b> | <i>Hex Color</i></td>
         <td></td>
     </tr>
     <tr>
         <td>city.color.blue</td>
-        <td>#99FFCC</td>
+        <td><b>#99FFCC</b> | <i>Hex Color</i></td>
         <td></td>
     </tr>
     <tr>
         <td>city.color.aqua</td>
-        <td>#99CCFF</td>
+        <td><b>#99CCFF</b> | <i>Hex Color</i></td>
         <td></td>
     </tr>
     <tr>
         <td>city.color.light_green</td>
-        <td>#CCFF99</td>
+        <td><b>#CCFF99</b> | <i>Hex Color</i></td>
         <td></td>
     </tr>
     <tr>
         <td>city.color.dark_green</td>
-        <td>#99FF99</td>
+        <td><b>#99FF99</b> | <i>Hex Color</i></td>
         <td></td>
     </tr>
     <tr>
         <td>city.color.yellow</td>
-        <td>#ffff99</td>
+        <td><b>#ffff99</b> | <i>Hex Color</i></td>
         <td></td>
     </tr>
     <tr>
         <td>city.color.orange</td>
-        <td>#FFCC99</td>
+        <td><b>#FFCC99</b> | <i>Hex Color</i></td>
         <td></td>
     </tr>
     <tr>
         <td>city.color.red</td>
-        <td>#FF9999</td>
+        <td><b>#FF9999</b> | <i>Hex Color</i></td>
         <td></td>
     </tr>
     <tr>
         <td>city.color.pink</td>
-        <td>#FF99FF</td>
+        <td><b>#FF99FF</b> | <i>Hex Color</i></td>
         <td></td>
     </tr>
     <tr>
         <td>city.color.violet</td>
-        <td>#9999FF</td>
+        <td><b>#9999FF</b> | <i>Hex Color</i></td>
         <td></td>
     </tr>
     <tr>
         <td>city.color.light_grey</td>
-        <td>#CCCCCC</td>
+        <td><b>#CCCCCC</b> | <i>Hex Color</i></td>
         <td></td>
     </tr>
     <tr>
         <td>city.color.dark_grey</td>
-        <td>#999999</td>
+        <td><b>#999999</b> | <i>Hex Color</i></td>
         <td></td>
     </tr>
     <tr>
         <td>city.color.white</td>
-        <td>#FFFFFF</td>
+        <td><b>#FFFFFF</b> | <i>Hex Color</i></td>
         <td></td>
     </tr>
     <tr>
         <td>city.color.black</td>
-        <td>#000000</td>
+        <td><b>#000000</b> | <i>Hex Color</i></td>
         <td></td>
     </tr>
 </table>
