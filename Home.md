@@ -7,6 +7,7 @@
 ## Documentation Generator
 * [Overview](../wiki/Generator%20Overview)
 * [Generation Process](../wiki/Generation%20Process)
+* [Settings](../wiki/Settings)
 * [Maven](../wiki/Maven)
 * [Testing Process](../wiki/Testing%20Process%20Generator)
 * [Xtend Coding Guidelines](../wiki/Xtend%20Coding%20Guidelines)
