@@ -122,27 +122,27 @@
     </tr>
     <tr>
         <td>city.brick.size</td>
-        <td><b>1.0</b></td>
+        <td><b>1.0</b> | <i>Double</i></td>
         <td></td>
     </tr>
     <tr>
         <td>city.brick.horizontal_margin</td>
-        <td><b>0.5</b></td>
+        <td><b>0.5</b> | <i>Double</i></td>
         <td></td>
     </tr>
     <tr>
         <td>city.brick.horizontal_gap</td>
-        <td><b>0.2</b></td>
+        <td><b>0.2</b> | <i>Double</i></td>
         <td></td>
     </tr>
     <tr>
         <td>city.brick.vertical_margin</td>
-        <td><b>0.2</b></td>
+        <td><b>0.2</b> | <i>Double</i></td>
         <td></td>
     </tr>
     <tr>
         <td>city.brick.vertical_gap</td>
-        <td><b>0.2</b></td>
+        <td><b>0.2</b> | <i>Double</i></td>
         <td></td>
     </tr>
     <tr>
@@ -161,24 +161,24 @@
     </tr>
     <tr>
         <td>city.panel.height_unit</td>
-        <td><b>0.5</b></td>
+        <td><b>0.5</b> | <i>Double</i></td>
         <td>Height is multiplied by city.panel.height_treshold_nos</td>
     </tr>
     <tr>
         <td>city.panel.horizontal_margin</td>
-        <td><b>0.5</b></td>
+        <td><b>0.5</b> | <i>Double</i></td>
     </tr>
     <tr>
         <td>city.panel.vertical_margin</td>
-        <td><b>0.25</b></td>
+        <td><b>0.25</b> | <i>Double</i></td>
     </tr>
     <tr>
         <td>city.panel.vertical_gap </td>
-        <td><b>0.125</b></td>
+        <td><b>0.125</b> | <i>Double</i></td>
     </tr>
     <tr>
         <td>city.panel.separator_height</td>
-        <td><b>0.125</b></td>
+        <td><b>0.125</b> | <i>Double</i></td>
     </tr>
     <tr>
         <td>city.original_building_metric</td>
@@ -187,27 +187,27 @@
     </tr>
     <tr>
         <td>city.width_min</td>
-        <td>1</td>
+        <td>1 | <i>Double</i></td>
         <td></td>
     </tr>
     <tr>
         <td>city.height_min</td>
-        <td>1</td>
+        <td>1 | <i>Double</i></td>
         <td></td>
     </tr>
     <tr>
         <td>city.building.horizontal_margin</td>
-        <td>3.0</td>
+        <td>3.0 | <i>Double</i></td>
         <td></td>
     </tr>
     <tr>
         <td>city.building.horizontal_gap</td>
-        <td>3.0</td>
+        <td>3.0 | <i>Double</i></td>
         <td></td>
     </tr>
     <tr>
         <td>city.building.vertical_margin</td>
-        <td>1.0</td>
+        <td>1.0 | <i>Double</i></td>
         <td></td>
     </tr>
     <tr>
