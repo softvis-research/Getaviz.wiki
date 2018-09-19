@@ -3,7 +3,7 @@ In order to use GETAVIZ make sure you have installed the the required software f
 ## Generator
 * [JDK 1.8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 * [Eclipse Installer (Oomph)](https://wiki.eclipse.org/Eclipse_Installer)
-* [Instant Player](http://www.instantreality.org/downloads/) (Required to view the `.x3d` files) 
+* [Instant Player](http://www.instantreality.org/downloads/)
 * [git](https://git-scm.com/downloads)
 
 ## Extractor (Ruby)
