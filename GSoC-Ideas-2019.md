@@ -150,9 +150,71 @@ This is advanced level! You should have experiences with graph databases and wit
 
 ## User Interface
 
+### Circle of related elements 
+* **Brief explanation**  
+In software visualizations the relations between the elements are a critical part in task solving.
+Because of the huge amount and different kinds they are normally not displayed at all and the user has to decide which of them should be displayed.
+A simple way to represent relations is drawing lines between the elements.
+However, in a complex visualization with a lot of elements, the length of the lines become too long to get a suitable overview about the relations.
+Instead the related elements could be temporarily arranged in a circle around the starting element. 
+
+* **Expected results**  
+The related elements are temporarily arranged in a circle around the starting element.
+Leaving this circle with the mouse resets the position of the related elements and the relation is displayed otherwise.
+Clicking on a related element navigates to the originally position.
+
+* **Involved Technologies**  
+JavaScript, A-Frame
+
+* **Knowledge Prerequisite**  
+Experience with JavaScript. Experience with A-Frame is not necessary but will be helpful.
+
+* **Mentor**  
+ Pascal Kovacs [pkovacs(at)uni-leipzig.de]
+ 
+ 
+
+### Magnifiers and previews 
+* **Brief explanation**  
+To detect single elements in a complex visualization is sometimes very tough, because of the huge amount of very small displayed elements.
+Navigation, like zooming or panning, becomes exhausting over time and come along with losing the overview.
+In this cases a magnifier can help to detect the elements of interest with lower effort than using navigation.
+For related elements a preview of their representations as an additional window can also help to avoid unnecessary navigation.
+
+* **Expected results**  
+The user can display a magnifier over the current mouse position to detect and select small displayed elements.
+He can also display previews of related elements in additional windows, that also allows navigating to the element by clicking on it. 
+
+* **Involved Technologies**  
+JavaScript, A-Frame
+
+* **Knowledge Prerequisite**  
+Experience with JavaScript. Experience with A-Frame is not necessary but will be helpful.
+
+* **Mentor**  
+ Pascal Kovacs [pkovacs(at)uni-leipzig.de]
+  
+  
+### User-driven decorative animations
+* **Brief explanation**  
+Highlighting elements in complex visualizations can focus the user attention to specific points of interest in the task at hand.
+Decorative animations, like pulsing glow effects, are one way to highlight specific elements to draw the user attention. 
+
+* **Expected results**  
+The user can decide, which decorating animation or which combination of them represents which property of the elements.
+
+* **Involved Technologies**  
+JavaScript, A-Frame
+
+* **Knowledge Prerequisite**  
+Experience with JavaScript. Experience with A-Frame is not necessary but will be helpful.
+
+* **Mentor**  
+ Pascal Kovacs [pkovacs(at)uni-leipzig.de]
+
 ### Multiple visualizations in the same UI
 * **Brief explanation**  
-So far, only a single view of a model is visualized at the same time. However, for many purposes it is necessary to simultaneously analyse more than one view of the model or to analyse multiple views of different models, e.g. comparing two versions of the same system.
+So far, only a single view of a model is visualized at the same time. However, for many purposes it is necessary to simultaneously analyze more than one view of the model or to analyze multiple views of different models, e.g. comparing two versions of the same system.
 
 * **Expected results**  
 The main result of this idea is, that the UI can handle multiple views of the same model or different models.
@@ -160,10 +222,14 @@ As a second result it should be possible to couple this views, so an user event 
 
 * **Involved Technologies**  
 JavaScript, A-Frame
+
 * **Knowledge Prerequisite**  
 Experience with JavaScript. Experience with A-Frame is not necessary.  
+
 * **Mentor**  
  Pascal Kovacs [pkovacs(at)uni-leipzig.de]
+
+
 
 ### Porting to d3
 * **Brief explanation**  
