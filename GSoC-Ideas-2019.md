@@ -1,9 +1,9 @@
 # Application Instructions
 
-Most likely you haven't used Getaviz yet. It is a tool mainly for researchers but also for developers to make software development easier and more fun. Therefore, please make sure to inform yourself about software visualization in general and about Getaviz before applying. Here are some good websites to start with:
+Getaviz is a toolset for developers and researchers to better understand software engineering problems through visualization. Therefore, please make sure to inform yourself about software visualization in general and about Getaviz before applying. Here are some good websites to start with:
 * [Software Visualization](https://en.wikipedia.org/wiki/Software_visualization)  
 * [GETAVIZ: Generating Structural, Behavioral, and Evolutionary Views of Software Systems for Empirical Evaluation](http://ieeexplore.ieee.org/document/8091194/)  
-* [Getaviz Online Demo](https://home.uni-leipzig.de/svis/getaviz/Index.html)
+* [Getaviz Online Demo](http://home.uni-leipzig.de/svis/Showcases/)
 * [Getaviz Screencast](https://www.youtube.com/watch?v=OOEQNhyTrLo)
 * [Video "Seeing Software"](https://www.youtube.com/watch?v=jqkLojngPc8)
 
