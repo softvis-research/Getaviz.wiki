@@ -62,22 +62,6 @@ You should already have some experience with JavaScript and should be interested
 * **Mentor**  
  David Baum [david.baum(at)uni-leipzig.de]
 
-### Unity Output
-* **Brief explanation**  
- Currently, 2D and 3D visualizations are generated in x3d and x3dom. Unfortunately they don't support HTC Vive. In contrast, unity supports this very well. To better support virtual and augmented reality, the generator should be capable of generating Unity as additional output format. We will try to provide you with a HTC Vice so you can test your implementation adequate. Further, it should be possibe to navigate within the VR model and interact with it. Finding suitable interaction and navigation concepts is a highly creative challenge where you can bring in your own ideas!
-
-* **Expected results**
-  * Every currently supported visualization metaphor can be generated in Unity
-  * Implementation of a basic interaction and navigation concept using HTC Vive controlers
-
-* **Involved Technologies**  
-Java, Xtend, Xtext, Unity, HTC Vive, maybe C#  
-* **Knowledge Prerequisite**  
-This is a chellenging and explorative project! You should have experience with at least one high-level language, e.g. Java or C++. Experience with Unity is desirable. You will have to do a lot of testing/experimenting to find out, which navigation and interaction modes works best. Depending on your solution you might need C# or not.
-
-* **Mentor**  
- David Baum [david.baum(at)uni-leipzig.de]
-
 ### HoloLens Support
 * **Brief explanation**  
  Currently, 2D and 3D visualizations are generated in x3d and x3dom. Unfortunately they don't support HoloLens. In contrast, unity supports this very well. To better support virtual and augmented reality, the generator should be capable of generating Unity as additional output format. We will try to provide you with a HoloLens so you can test your implementation adequate. Further, it should be possibe to navigate within the AR model and interact with it. Finding suitable interaction and navigation concepts is a highly creative challenge where you can bring in your own ideas!
