@@ -26,15 +26,15 @@ This documents provides an overview over ideas for projects from [Google Summer 
 * [Xtext](https://www.eclipse.org/Xtext/) and [Xtend](https://www.eclipse.org/xtend/)
 * [C#](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/)
 
-**Web frameworks**
+**Frameworks and tools**
 * [react](https://reactjs.org/)
 * [Ruby on Rails](http://rubyonrails.org/)
+* [jQAssistant](https://jqassistant.org/)
  
 **Visualization frameworks**
 * [x3d](http://www.web3d.org/x3d/what-x3d) and [x3dom](https://www.x3dom.org/)
 * [d3](https://d3js.org/)
 * [A-Frame](https://aframe.io/)
-* [Unity](https://unity3d.com/)
 
 **Hardware**
 * [HTC Vive](https://www.vive.com)
@@ -47,16 +47,17 @@ This documents provides an overview over ideas for projects from [Google Summer 
 
 ## Generator
 
-### Support for JavaScript
+### JavaScript-Support for jQAssistant
 * **Brief explenation**
-Currently, Getaviz can visualize Java, Ruby, and C# code. To support JavaScript, an extractor have to produce FAMIX and DYNAMIX models of the program. These are textbased metamodels with a json-like syntax. From there on, the generation process will be language independent.
+Currently, Getaviz visualizes Java, Ruby, and C# code. To support JavaScript, a jQAssistant-Plugin is needed that extracts the static structure and runtime behaviour and stores it in a neo4j database. Further, the generation process needs to be adopted to respect language-specific features.
+
 * **Expected results**  
-It is *not* the primary goal to develop an own JavaScript parser. It is much better to use existing tools and adapt them to produce FAMIX and DYNAMIX models
-  * FAMIX-Model of JavaScript code can be created automatically
-  * DYNAMIX-Model of a JavaScript program can be created automatically
+It is *not* the primary goal to develop an own JavaScript parser or tracer. It is much better to use existing tools and adapt them to produce the required output.
+  * jQAssistant plugin for storing static information of a JavaScript program into a neo4j graph database
+  * jQAssistant plugin for storing runtime information of a JavaScript program into a neo4j graph database
 
 * **Involved Technologies**  
-JavaScript
+JavaScript, jQAssistant, neo4j
 * **Knowledge Prerequisite**  
 You should already have some experience with JavaScript and should be interested in the language. With this task you can deepen your knowledge and get in touch with almost every aspect of the language, even the unpopular ones.
 * **Mentor**  
