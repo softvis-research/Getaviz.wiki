@@ -103,14 +103,14 @@ This project is suited for beginners. Experience with at least one high-level la
   * … and many more
 
 * **Expected results**  
-  * Reimplement one or more visualizations metaphors in x3d
+  * Reimplement one or more visualizations metaphors in A-Frame
   * Implement test cases
   * Visualization should be fully compitable with our user interface
 
 * **Involved Technologies**  
-Java, Xtend, Xtext, x3d, x3dom
+Java, A-Frame
 * **Knowledge Prerequisite**  
-Experience with at least one high-level language, e.g. Java or C++. Experience with x3d/x3dom is not necessary. 
+Experience with at least one high-level language, e.g. Java or C++. Experience with A-Frame is not necessary. 
 Please be aware, that the difficulty highly depends on the selected visualization metaphors. For some visualizations it might be necessary to design visual components, such as an island or a building. For other visualizations it might be necessary to (re)implement layout algorithms. For other visualizations none of this is necessary. If you are unsure about the visualizations to select, please contact me. If you are mainly interested in designing visual objects but not into hard programming, we might find a solution too.
 
 * **Mentor**  
