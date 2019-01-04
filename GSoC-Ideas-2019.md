@@ -79,18 +79,18 @@ This is a very chellenging and explorative project! You should have experience w
 * **Mentor**  
  David Baum [david.baum(at)uni-leipzig.de]
 
-### A-Frame Output
+### Performance A-Frame
 * **Brief explanation**  
- Currently, 2D and 3D visualizations are generated in x3d and x3dom. Unfortunately they don't support HTC Vive. In contrast, Mozillas A-Frame supports this very well. To better support virtual and augmented reality, the generator should be capable of generating Unity as additional output format. We will try to provide you with a HTC Vice so you can test your implementation adequate. Further, it should be possibe to navigate within the VR model and interact with it. Finding suitable interaction and navigation concepts is a highly creative challenge where you can bring in your own ideas!
+Last year we added support for A-Frame as visualization framework. However, the performance of these visualization is still unsatisfactory. The problem is most likely, that the generated visualizations need too many drawcalls. The goal of this topic is to improve the performance of these visualizations. _BufferedGeometry_ and _instancing_ might be suitable approaches, but further research of you is required.
 
 * **Expected results**
-  * Every currently supported visualization metaphor can be generated in A-Frame
-  * Implementation of a basic interaction and navigation concept using HTC Vive controlers
+  * Improved implementation of the current A-Frame generation step
+  * Even very big models can be used without performance problems
 
 * **Involved Technologies**  
-Java, Xtend, Xtext, A-Frame, HTC Vive  
+Java, A-Frame
 * **Knowledge Prerequisite**  
-This project is suited for beginners. Experience with at least one high-level language, e.g. Java or C++. Experience with A-Frame is not necessary.  
+This project is suited for beginners. Experience with at least one high-level language, e.g. Java or C++. Experience with A-Frame is not necessary.
 * **Mentor**  
  David Baum [david.baum(at)uni-leipzig.de]
 
