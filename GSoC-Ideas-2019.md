@@ -215,7 +215,23 @@ Experience with JavaScript. Experience with A-Frame is not necessary.
 * **Mentor**  
  Pascal Kovacs [pkovacs(at)uni-leipzig.de]
 
+### Extend HTC Vive Support
+* **Brief explanation**  
+Last year, we implemented rudimentary support for HTC Vive using A-Frame. Currently, it is possible to view visualizations with it and navigate using the controllers. Besides that, it is not possible to interact with the visualization as it is on the desktop. If you choose this topic, you will extend the A-Frame support so Getaviz will provide the same features on desktop and HTC Vive. Finding suitable interaction concepts is a highly creative challenge where you can bring in your own ideas!
 
+* **Expected results**
+* show tooltips
+* ui element for filtering and highlighting elements
+* searchbar
+
+* **Involved Technologies**  
+JavaScript, A-Frame, HTC Vive
+
+* **Knowledge Prerequisite**  
+Experience with JavaScript. Experience with A-Frame or VR is not necessary. We can provide a HTC Vive to you.
+
+* **Mentor**  
+David Baum [david.baum(at)uni-leipzig.de]
 
 ### Porting to d3
 * **Brief explanation**  
