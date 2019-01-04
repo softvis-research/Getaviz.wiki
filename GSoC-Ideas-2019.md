@@ -4,8 +4,6 @@ Getaviz is a toolset for developers and researchers to better understand softwar
 * [Software Visualization](https://en.wikipedia.org/wiki/Software_visualization)  
 * [GETAVIZ: Generating Structural, Behavioral, and Evolutionary Views of Software Systems for Empirical Evaluation](http://ieeexplore.ieee.org/document/8091194/)  
 * [Getaviz Online Demo](http://home.uni-leipzig.de/svis/Showcases/)
-* [Getaviz Screencast](https://www.youtube.com/watch?v=OOEQNhyTrLo)
-* [Video "Seeing Software"](https://www.youtube.com/watch?v=jqkLojngPc8)
 
 If you still have questions, feel free to ask! Just write at softvis(at)uni-leipzig.de or open an issue.
 Anyway, please make sure to talk to your potential mentor before applying!
