@@ -44,24 +44,31 @@ This documents provides an overview over ideas for projects from [Google Summer 
 
 # Ideas
 
-## Generator
-
-### JavaScript-Support for jQAssistant
-* **Brief explenation**
-Currently, Getaviz visualizes Java, Ruby, and C# code. To support JavaScript, a jQAssistant-Plugin is needed that extracts the static structure and runtime behaviour and stores it in a neo4j database. Further, the generation process needs to be adopted to respect language-specific features.
+## Extraction
+### Scanner plugin for jQAssistant
+* **Brief explanation**   
+ [jQAssistant](https://jqassistant.org/) is an open source tool for scanning software artifacts. The scanned software artifacts are stored as a graph in a [neo4j](https://neo4j.com/) database and serve as a data basis for analyses and visualizations with [Getaviz](https://github.com/softvis-research/Getaviz) or the [jQA-dashboard](https://github.com/softvis-research/jqa-dashboard). There are scanners for different programming languages or data sources, for example [Java source code](https://github.com/softvis-research/jqa-javasrc-plugin), [Java bytecode](https://github.com/buschmais/jqa-java-plugin), [PHP source code](https://github.com/softvis-research/jqa-php-plugin), [Github issues](https://github.com/softvis-research/jqa-githubissues-plugin), [stack traces](https://github.com/softvis-research/jqa-kieker-plugin) and [others](https://www.wifa.uni-leipzig.de/iwi/se/lehre/wissenschaftliche-arbeiten-details/article/jqassistant-implementierung-eines-scanner-plugins.html).  In order to support further programming languages and data sources, a scanner for jQAssistant has to be developed. A graph model is designed and the parsed/read data is mapped to it. The scanner is implemented in Java similar to this [tutorial](https://101.jqassistant.org/implementation-of-a-scanner-plugin/index.html). This project can be assigned to several students where each student works on one scanner.
 
 * **Expected results**  
-It is *not* the primary goal to develop an own JavaScript parser or tracer. It is much better to use existing tools and adapt them to produce the required output.
-  * jQAssistant plugin for storing static information of a JavaScript program into a neo4j graph database
-  * jQAssistant plugin for storing runtime information of a JavaScript program into a neo4j graph database
+  * The goal of this project is to implement a scanner for one of the following programming languages or data sources that stores the information in a neo4j database.
+     * JavaScript (runtime behavior)
+     * .NET (C# and Visual Basic)
+     * Ruby
+     * [Jira](https://de.atlassian.com/software/jira)
+     * [ReqIF](https://en.wikipedia.org/wiki/Requirements_Interchange_Format)
+     * Your suggestion!
+  * It is *not* the primary goal to develop an own parser or tracer. It is much better to use existing tools and adapt them to produce the required output.
 
 * **Involved Technologies**  
-JavaScript, jQAssistant, neo4j
-* **Knowledge Prerequisite**  
-You should already have some experience with JavaScript and should be interested in the language. With this task you can deepen your knowledge and get in touch with almost every aspect of the language, even the unpopular ones.
-* **Mentor**  
- David Baum [david.baum(at)uni-leipzig.de]
+Java, jQAssistant, neo4j
 
+* **Knowledge Prerequisite**  
+You should already have some experience with Java and the chosen software artifact. With this project you can deepen your knowledge and get in touch with almost every aspect of the software artifact.
+
+* **Mentor**  
+Richard Müller [rmueller(at)wifa.uni-leipzig.de]
+
+## Generator
 ### HoloLens Support
 * **Brief explanation**  
  Currently, 2D and 3D visualizations are generated in x3d and x3dom. Unfortunately they don't support HoloLens. In contrast, unity supports this very well. To better support virtual and augmented reality, the generator should be capable of generating Unity as additional output format. We will try to provide you with a HoloLens so you can test your implementation adequate. Further, it should be possibe to navigate within the AR model and interact with it. Finding suitable interaction and navigation concepts is a highly creative challenge where you can bring in your own ideas!
@@ -247,20 +254,21 @@ The challenge in this project is the diversity of technologies you will get in t
 * **Mentor**  
  Pascal Kovacs [pkovacs(at)uni-leipzig.de]
 
-## Dashboard
+## Visualization
 
-### Software visualization components (d3)
+### Software visualization components
 * **Brief explanation**  
- The web-based software visualization dashboard supports software project managers in decision making. Its data source is an existing neo4j database with structural, behavioral, and evolutionary information of a software project. The dashboard consists of interactive react components where each component supports a certain task, e.g. hotspot, ownership, or test coverage analysis. Every component encapsulates a cypher query to fetch data from the existing neo4j database and d3 code for visualizing its results. This project can be assigned to several students where each student works on one component.
+The [jQA-dashboard](https://github.com/softvis-research/jqa-dashboard) supports software project managers in decision making. Its data source is an existing neo4j database with structural, behavioral, and evolutionary information of a software project. The dashboard consists of interactive react components where each component supports a certain task, for example hotspot, ownership, or test coverage analysis. Every component encapsulates a cypher query to fetch data from the  neo4j database and JavaScript code (e.g. [d3](https://d3js.org/)) for visualizing its results. Not all data from the database are yet displayed in the dashboard. These include for example code changes over time, call and dependency relationships, GitHub issues, and stack traces ([Kieker](http://kieker-monitoring.net/)). This project can be assigned to several students where each student works on one component.
 
-
-* **Expected results**  
-The software visualization dashboard is extended by a new component that supports a software project manager in decision making.
+* **Expected results**
+  * The goal of this project is to design a useful visualization, to implement it using d3 or another visualization framework such as [Popoto](http://www.popotojs.com/), [React-Vis](http://uber.github.io/react-vis/), [nivo](https://nivo.rocks/), [Semiotic](https://emeeks.github.io/semiotic/#/), [yFiles for HTML](https://www.yworks.com/products/yfiles-for-html) etc., and to integrate it into the dashboard as a react component. Especially graph visualizations are of interest.  
 
 * **Involved Technologies**  
 JavaScript, react, d3, neo4j
+
 * **Knowledge Prerequisite**  
-The challenge in this project is to find a suitable visualization that supports a software project manager and that can be build on the basis of the existing data in the neo4j database. You will have to write JavaScript and react code. You should already be familiar with JavaScript or react, ideally with both. Experience with d3 and/or neo4j cypher queries is not necessary, but helpful. You can either reuse existing d3 components or develop your own d3 visualization and you are supported with cypher queries by the mentor. It is important that you are willing to learning and want to dive into new technologies.
+The challenge in this project is to find a suitable visualization that supports a software project manager and that can be build on the basis of the existing data in the neo4j database. You will have to write JavaScript and react code. You should already be familiar with JavaScript or react, ideally with both. Experiences with d3 and/or neo4j cypher queries are not necessary, but helpful. You can either reuse existing d3 components or develop your own d3 visualization and you are supported with cypher queries by the mentor. It is important that you are willing to learning and want to dive into new technologies.
+
 * **Mentor**  
  Richard Müller [rmueller(at)wifa.uni-leipzig.de]
 
