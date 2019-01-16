@@ -239,21 +239,6 @@ Experience with JavaScript. Experience with A-Frame or VR is not necessary. We c
 * **Mentor**  
 David Baum [david.baum(at)uni-leipzig.de]
 
-### Porting to d3
-* **Brief explanation**  
- Currently, 2D and 3D visualizations are generated in x3d and x3dom. The user interface expects x3dom and cannot interact with other visualization framework. To better support user interaction and dynamic layouts, the generator should be capable of generating d3 as additional output format. It might be useful to use react components for this to increase reuse, but this needs further evaluation. Further, adaptors for the user interface have to be developed to be able to interact with d3 visualizations.
-
-* **Expected results**
-  * Every currently supported visualization metaphor can be generated in d3 using react components
-  * The user interface can interact with d3
-* **Involved Technologies**  
-Java, Xtend, Xtext, JavaScript, d3, react
-* **Knowledge Prerequisite**  
-The challenge in this project is the diversity of technologies you will get in touch with. You will have to write Java and JavaScript code. You should already be familiar with at least one of them, ideally with both. We don't expect you to know xtext or xtend. Experience with react and/or d3 is not necessary, but helpful. It is important that you are willing to learn and want to dive into new technologies.
-
-* **Mentor**  
- Pascal Kovacs [pkovacs(at)uni-leipzig.de]
-
 ## Visualization
 
 ### Software visualization components
