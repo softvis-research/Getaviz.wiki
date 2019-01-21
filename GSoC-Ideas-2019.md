@@ -52,6 +52,7 @@ This documents provides an overview over ideas for projects from [Google Summer 
 * **Expected results**  
   * The goal of this project is to implement a scanner for one of the following programming languages or data sources that stores the information in a neo4j database.
      * JavaScript (runtime behavior)
+     * Python
      * .NET (C# and Visual Basic)
      * Ruby
      * [Jira](https://de.atlassian.com/software/jira)
