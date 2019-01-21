@@ -76,19 +76,18 @@ This is a very chellenging and explorative project! You should have experience w
 * **Mentor:** David Baum [david.baum(at)uni-leipzig.de]
 
 ### Oculus Rift Support
-* Brief explanation
+* **Brief explanation**  
 Getaviz generates A-Frame visualizations. Currently, they can be viewed via browser or HTC Vive. To better support virual reality, the visualizations includung navigation and interaction should be adopted to Oculus Rift as well. We will provide you with an Oculus Rift so you can test your implementation adequate. Finding suitable interaction and navigation concepts is a highly creative challenge where you can bring in your own ideas!
 
-* Expected results
-
+* **Expected results**  
 Every currently supported visualization metaphor can be generated in Unity
 Implementation of a basic interaction and navigation concept
 Involved Technologies: Java, JavaScript, A-Frame, Oculus Rift
 
-*Knowledge Prerequisite
+* **Knowledge Prerequisite**  
 This is a very chellenging and explorative project! You should have experience with Java Script. It is very important that you are creative and bring in your own ideas, but also that you are willing to dive into new technologies and try out different solution approaches.
 
-Mentor: David Baum [david.baum(at)uni-leipzig.de]
+* **Mentor:** David Baum [david.baum(at)uni-leipzig.de]
 
 ### Performance A-Frame
 * **Brief explanation**  
