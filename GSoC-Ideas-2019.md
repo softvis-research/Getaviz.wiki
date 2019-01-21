@@ -46,6 +46,25 @@ You should already have some experience with Java and the chosen software artifa
 * **Mentor**  
 Richard Müller [rmueller(at)wifa.uni-leipzig.de]
 
+### Facilitation of Ruby Parsing
+* **Brief explanation**  
+Currently the Ruby behaviour parser of Getaviz needs the instrumentation of the ruby code to start the tracing at a specific point. It is desireable to provide a possibility for the user of the behaviour parser to determin the start and end of the tracing as an command line argument.
+
+* **Expected results**  
+  * Package structure, behavior and evolution parser as a gem with binaries
+  * Provide suitable command line options for all parsers for output files and for git repos as input
+  * Provide command line options to the behavior parser to determine either the source code file and line or the class an method where the tracing starts and where it should finish
+  * Provide suitable filter options for all parsers
+  * Create unit tests for all parsers
+
+* **Involved Technologies**  
+Ruby
+* **Knowledge Prerequisite**  
+Experience with at least one high-level language, e.g. Ruby or Java.
+
+* **Mentor**  
+Jan Schilbach [jan.schilbach(at)uni-leipzig.de]
+
 ## Generator
 ### HoloLens Support
 * **Brief explanation**  
@@ -247,27 +266,6 @@ The evaluation server displays the evaluated scene in an iframe and provides an 
 
 * **Involved Technologies**  
 Ruby, Rails, Javascript
-* **Knowledge Prerequisite**  
-Experience with at least one high-level language, e.g. Ruby or Java.
-
-* **Mentor**  
-Jan Schilbach [jan.schilbach(at)uni-leipzig.de]
- 
-## Ruby Extractor
-
-### Facilitation of Parsing
-* **Brief explanation**  
-Currently the Ruby behaviour parser of Getaviz needs the instrumentation of the ruby code to start the tracing at a specific point. It is desireable to provide a possibility for the user of the behaviour parser to determin the start and end of the tracing as an command line argument.
-
-* **Expected results**  
-  * Package structure, behavior and evolution parser as a gem with binaries
-  * Provide suitable command line options for all parsers for output files and for git repos as input
-  * Provide command line options to the behavior parser to determine either the source code file and line or the class an method where the tracing starts and where it should finish
-  * Provide suitable filter options for all parsers
-  * Create unit tests for all parsers
-
-* **Involved Technologies**  
-Ruby
 * **Knowledge Prerequisite**  
 Experience with at least one high-level language, e.g. Ruby or Java.
 
