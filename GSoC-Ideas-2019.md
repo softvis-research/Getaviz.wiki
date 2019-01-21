@@ -69,7 +69,7 @@ Experience with at least one high-level language, e.g. Ruby or Java.
   * Every currently supported visualization metaphor can be generated in Unity
   * Implementation of a basic interaction and navigation concept
 
-* **Involved Technologies:** Java, Xtend, Xtext, Unity, C#, Microsoft HoloLens
+* **Involved Technologies:** Java, Xtend, Unity, C#, Microsoft HoloLens
 * **Knowledge Prerequisite**  
 This is a very chellenging and explorative project! You should have experience with at least one high-level language, e.g. Java or C#. Augmented Reality is new to us too. So its very important that you are creative and bring in your own ideas, but also that you are willing to dive into new technologies and try out different solution approaches.
 
