@@ -10,33 +10,15 @@ Anyway, please make sure to talk to your potential mentor before applying!
 
 # About Google Summer of Code
 This documents provides an overview over ideas for projects from [Google Summer of Code 2019](https://summerofcode.withgoogle.com/). Every idea consists of a list of keywords representing the technologies you are most likely will get in touch with during the project. This does not mean you already have to be familiar with them, preconditions are listed separately. Getaviz is a very heterogenous project, containing different components which uses completely different technologies. The keywords will help you to find a project you are interested in, so you can work with the technologies you are enthousiastic about! Further, the focus of most projects can be shifted a bit according to your interests. Just talk to us! The following list gives you an overview which technologies we use in Getaviz: 
+
+**Hardware:** [HTC Vive](https://www.vive.com), [Oculus Rift](https://www.oculus.com/rift/), [Microsoft HoloLens](https://www.microsoft.com/en-us/hololens)
+
+**Visualization frameworks:** [A-Frame](https://aframe.io/), [x3d](http://www.web3d.org/x3d/what-x3d), [x3dom](https://www.x3dom.org/), [d3](https://d3js.org/), [Unity](https://unity3d.com/de)
  
-**Programming languages**
+**Programming languages:** [Java](https://www.java.com/de/), [Ruby](https://www.ruby-lang.org/), [JavaScript](https://www.javascript.com/), [Xtext](https://www.eclipse.org/Xtext/), [Xtend](https://www.eclipse.org/xtend/), [C#](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/)
 
-* [Java](https://www.java.com/de/)
-* [Ruby](https://www.ruby-lang.org/)
-* [JavaScript](https://www.javascript.com/)
-* [Xtext](https://www.eclipse.org/Xtext/) and [Xtend](https://www.eclipse.org/xtend/)
-* [C#](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/)
-
-**Frameworks and tools**
-* [react](https://reactjs.org/)
-* [Ruby on Rails](http://rubyonrails.org/)
-* [jQAssistant](https://jqassistant.org/)
+**Frameworks and tools:** [react](https://reactjs.org/), [Ruby on Rails](http://rubyonrails.org/), [jQAssistant](https://jqassistant.org/), [neo4j](https://neo4j.com/)
  
-**Visualization frameworks**
-* [A-Frame](https://aframe.io/)
-* [x3d](http://www.web3d.org/x3d/what-x3d) and [x3dom](https://www.x3dom.org/)
-* [d3](https://d3js.org/)
-* [Unity](https://unity3d.com/de)
-
-**Hardware**
-* [HTC Vive](https://www.vive.com)
-* [Microsoft HoloLens](https://www.microsoft.com/en-us/hololens)
-
-**Databases**
-* [neo4j](https://neo4j.com/)
-
 # Ideas
 
 ## Extraction
