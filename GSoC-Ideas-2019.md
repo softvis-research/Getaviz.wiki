@@ -37,14 +37,12 @@ This documents provides an overview over ideas for projects from [Google Summer 
      * Your suggestion!
   * It is *not* the primary goal to develop an own parser or tracer. It is much better to use existing tools and adapt them to produce the required output.
 
-* **Involved Technologies**  
-Java, jQAssistant, neo4j
+* **Involved Technologies:** Java, jQAssistant, neo4j
 
 * **Knowledge Prerequisite**  
 You should already have some experience with Java and the chosen software artifact. With this project you can deepen your knowledge and get in touch with almost every aspect of the software artifact.
 
-* **Mentor**  
-Richard Müller [rmueller(at)wifa.uni-leipzig.de]
+* **Mentor:** Richard Müller [rmueller(at)wifa.uni-leipzig.de]
 
 ### Facilitation of Ruby Parsing
 * **Brief explanation**  
@@ -57,13 +55,10 @@ Currently the Ruby behaviour parser of Getaviz needs the instrumentation of the 
   * Provide suitable filter options for all parsers
   * Create unit tests for all parsers
 
-* **Involved Technologies**  
-Ruby
+* **Involved Technologies:** Ruby
 * **Knowledge Prerequisite**  
 Experience with at least one high-level language, e.g. Ruby or Java.
-
-* **Mentor**  
-Jan Schilbach [jan.schilbach(at)uni-leipzig.de]
+* **Mentor:** Jan Schilbach [jan.schilbach(at)uni-leipzig.de]
 
 ## Generator
 ### HoloLens Support
@@ -74,13 +69,11 @@ Jan Schilbach [jan.schilbach(at)uni-leipzig.de]
   * Every currently supported visualization metaphor can be generated in Unity
   * Implementation of a basic interaction and navigation concept
 
-* **Involved Technologies**  
-Java, Xtend, Xtext, Unity, C#, Microsoft HoloLens
+* **Involved Technologies:** Java, Xtend, Xtext, Unity, C#, Microsoft HoloLens
 * **Knowledge Prerequisite**  
 This is a very chellenging and explorative project! You should have experience with at least one high-level language, e.g. Java or C#. Augmented Reality is new to us too. So its very important that you are creative and bring in your own ideas, but also that you are willing to dive into new technologies and try out different solution approaches.
 
-* **Mentor**  
- David Baum [david.baum(at)uni-leipzig.de]
+* **Mentor:** David Baum [david.baum(at)uni-leipzig.de]
 
 ### Performance A-Frame
 * **Brief explanation**  
@@ -90,12 +83,10 @@ Last year we added support for A-Frame as visualization framework. However, the 
   * Improved implementation of the current A-Frame generation step
   * Even very big models can be used without performance problems
 
-* **Involved Technologies**  
-Java, A-Frame
+* **Involved Technologies:** Java, A-Frame
 * **Knowledge Prerequisite**  
 This project is suited for beginners. Experience with at least one high-level language, e.g. Java or C++. Experience with A-Frame is not necessary.
-* **Mentor**  
- David Baum [david.baum(at)uni-leipzig.de]
+* **Mentor:** David Baum [david.baum(at)uni-leipzig.de]
 
 ### Visualization metaphors
 * **Brief explanation**  
@@ -110,14 +101,12 @@ This project is suited for beginners. Experience with at least one high-level la
   * Implement test cases
   * Visualization should be fully compitable with our user interface
 
-* **Involved Technologies**  
-Java, A-Frame
+* **Involved Technologies:** Java, A-Frame
 * **Knowledge Prerequisite**  
 Experience with at least one high-level language, e.g. Java or C++. Experience with A-Frame is not necessary. 
 Please be aware, that the difficulty highly depends on the selected visualization metaphors. For some visualizations it might be necessary to design visual components, such as an island or a building. For other visualizations it might be necessary to (re)implement layout algorithms. For other visualizations none of this is necessary. If you are unsure about the visualizations to select, please contact me. If you are mainly interested in designing visual objects but not into hard programming, we might find a solution too.
 
-* **Mentor**  
- David Baum [david.baum(at)uni-leipzig.de]
+* **Mentor:** David Baum [david.baum(at)uni-leipzig.de]
 
 ### Porting to neo4j
 * **Brief explanation** 
@@ -129,13 +118,11 @@ Please be aware, that the difficulty highly depends on the selected visualizatio
   * each component saves the model after the transformation to neo4j
   * the transformation itself does not change
 
-* **Involved Technologies**  
-neo4j, Java, Xtend, Xtext
+* **Involved Technologies:** neo4j, Java, Xtend, Xtext
 * **Knowledge Prerequisite**  
 This is advanced level! You should have experiences with (graph) databases and with at least one high-level language, e.g. Java or C++. The java/xtend coding should not be too complicated, but you will have to decide many things with implications for the future architecture. So you will have work close with the core team. Very important is the layout of the graph database, since this will have mayor influence on performance and usebility.
 
-* **Mentor**  
- David Baum [david.baum(at)uni-leipzig.de]
+* **Mentor:** David Baum [david.baum(at)uni-leipzig.de]
 
 ## User Interface
 
@@ -152,18 +139,14 @@ The related elements are temporarily arranged in a circle around the starting el
 Leaving this circle with the mouse resets the position of the related elements and the relation is displayed otherwise.
 Clicking on a related element navigates to the originally position.
 
-* **Involved Technologies**  
-JavaScript, A-Frame
+* **Involved Technologies:** JavaScript, A-Frame
 
 * **Knowledge Prerequisite**  
 Experience with JavaScript. Experience with A-Frame is not necessary but will be helpful.
 
-* **Mentor**  
- Pascal Kovacs [pkovacs(at)uni-leipzig.de]
+* **Mentor:** Pascal Kovacs [pkovacs(at)uni-leipzig.de]
  
- 
-
-### Magnifiers and previews 
+ ### Magnifiers and Previews 
 * **Brief explanation**  
 To detect single elements in a complex visualization is sometimes very tough, because of the huge amount of very small displayed elements.
 Navigation, like zooming or panning, becomes exhausting over time and come along with losing the overview.
@@ -174,14 +157,12 @@ For related elements a preview of their representations as an additional window 
 The user can display a magnifier over the current mouse position to detect and select small displayed elements.
 He can also display previews of related elements in additional windows, that also allows navigating to the element by clicking on it. 
 
-* **Involved Technologies**  
-JavaScript, A-Frame
+* **Involved Technologies:** JavaScript, A-Frame
 
 * **Knowledge Prerequisite**  
 Experience with JavaScript. Experience with A-Frame is not necessary but will be helpful.
 
-* **Mentor**  
- Pascal Kovacs [pkovacs(at)uni-leipzig.de]
+* **Mentor:** Pascal Kovacs [pkovacs(at)uni-leipzig.de]
   
   
 ### User-driven decorative animations
@@ -192,14 +173,12 @@ Decorative animations, like pulsing glow effects, are one way to highlight speci
 * **Expected results**  
 The user can decide, which decorating animation or which combination of them represents which property of the elements.
 
-* **Involved Technologies**  
-JavaScript, A-Frame
+* **Involved Technologies:** JavaScript, A-Frame
 
 * **Knowledge Prerequisite**  
 Experience with JavaScript. Experience with A-Frame is not necessary but will be helpful.
 
-* **Mentor**  
- Pascal Kovacs [pkovacs(at)uni-leipzig.de]
+* **Mentor:** Pascal Kovacs [pkovacs(at)uni-leipzig.de]
 
 ### Multiple visualizations in the same UI
 * **Brief explanation**  
@@ -209,14 +188,12 @@ So far, only a single view of a model is visualized at the same time. However, f
 The main result of this idea is, that the UI can handle multiple views of the same model or different models.
 As a second result it should be possible to couple this views, so an user event in one view has also affects to the other view. For example the selection of one element in the first view selects the same element at the second view, when it exists and when it is visible.
 
-* **Involved Technologies**  
-JavaScript, A-Frame
+* **Involved Technologies:** JavaScript, A-Frame
 
 * **Knowledge Prerequisite**  
 Experience with JavaScript. Experience with A-Frame is not necessary.  
 
-* **Mentor**  
- Pascal Kovacs [pkovacs(at)uni-leipzig.de]
+* **Mentor:** Pascal Kovacs [pkovacs(at)uni-leipzig.de]
 
 ### Extend HTC Vive Support
 * **Brief explanation**  
@@ -227,14 +204,12 @@ Last year, we implemented rudimentary support for HTC Vive using A-Frame. Curren
 * ui element for filtering and highlighting elements
 * searchbar
 
-* **Involved Technologies**  
-JavaScript, A-Frame, HTC Vive
+* **Involved Technologies:** JavaScript, A-Frame, HTC Vive
 
 * **Knowledge Prerequisite**  
 Experience with JavaScript. Experience with A-Frame or VR is not necessary. We can provide a HTC Vive to you.
 
-* **Mentor**  
-David Baum [david.baum(at)uni-leipzig.de]
+* **Mentor:** David Baum [david.baum(at)uni-leipzig.de]
 
 ## Visualization
 
@@ -245,14 +220,12 @@ The [jQA-dashboard](https://github.com/softvis-research/jqa-dashboard) supports 
 * **Expected results**
   * The goal of this project is to design a useful visualization, to implement it using d3 or another visualization framework such as [Popoto](http://www.popotojs.com/), [React-Vis](http://uber.github.io/react-vis/), [nivo](https://nivo.rocks/), [Semiotic](https://emeeks.github.io/semiotic/#/), [yFiles for HTML](https://www.yworks.com/products/yfiles-for-html) etc., and to integrate it into the dashboard as a react component. Especially graph visualizations are of interest.  
 
-* **Involved Technologies**  
-JavaScript, react, d3, neo4j
+* **Involved Technologies: ** JavaScript, react, d3, neo4j
 
 * **Knowledge Prerequisite**  
 The challenge in this project is to find a suitable visualization that supports a software project manager and that can be build on the basis of the existing data in the neo4j database. You will have to write JavaScript and react code. You should already be familiar with JavaScript or react, ideally with both. Experiences with d3 and/or neo4j cypher queries are not necessary, but helpful. You can either reuse existing d3 components or develop your own d3 visualization and you are supported with cypher queries by the mentor. It is important that you are willing to learning and want to dive into new technologies.
 
-* **Mentor**  
- Richard Müller [rmueller(at)wifa.uni-leipzig.de]
+* **Mentor:** Richard Müller [rmueller(at)wifa.uni-leipzig.de]
 
 ## Evaluation Server
 
@@ -264,10 +237,8 @@ The evaluation server displays the evaluated scene in an iframe and provides an 
   * Generalization of the API to facilitate the persistence of all browser interaction events like mouse movement, mouse click, and key press 
   * Javascript-Script to track all the interactions and to send the informations to the API
 
-* **Involved Technologies**  
-Ruby, Rails, Javascript
+* **Involved Technologies:** Ruby, Rails, Javascript
 * **Knowledge Prerequisite**  
 Experience with at least one high-level language, e.g. Ruby or Java.
 
-* **Mentor**  
-Jan Schilbach [jan.schilbach(at)uni-leipzig.de]
+* **Mentor:** Jan Schilbach [jan.schilbach(at)uni-leipzig.de]
