@@ -234,7 +234,7 @@ The [jQA-dashboard](https://github.com/softvis-research/jqa-dashboard) supports 
 * **Expected results**
   * The goal of this project is to design a useful visualization, to implement it using d3 or another visualization framework such as [Popoto](http://www.popotojs.com/), [React-Vis](http://uber.github.io/react-vis/), [nivo](https://nivo.rocks/), [Semiotic](https://emeeks.github.io/semiotic/#/), [yFiles for HTML](https://www.yworks.com/products/yfiles-for-html) etc., and to integrate it into the dashboard as a react component. Especially graph visualizations are of interest.  
 
-* **Involved Technologies: ** JavaScript, react, d3, neo4j
+* **Involved Technologies:** JavaScript, react, d3, neo4j
 
 * **Knowledge Prerequisite**  
 The challenge in this project is to find a suitable visualization that supports a software project manager and that can be build on the basis of the existing data in the neo4j database. You will have to write JavaScript and react code. You should already be familiar with JavaScript or react, ideally with both. Experiences with d3 and/or neo4j cypher queries are not necessary, but helpful. You can either reuse existing d3 components or develop your own d3 visualization and you are supported with cypher queries by the mentor. It is important that you are willing to learning and want to dive into new technologies.
