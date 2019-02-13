@@ -13,7 +13,7 @@
 * [Xtend Coding Guidelines](../wiki/Xtend%20Coding%20Guidelines)
 
 ## Documentation UI
-* [Migration to A-Frame](../wiki/A-Frame)
+* [Migration to A-Frame](../wiki/Migration-to-A-Frame)
 
 ## Funding
 * [Google Summer of Code 2018](../wiki/GSoC-Ideas-2018)
