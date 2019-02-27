@@ -5,6 +5,8 @@ We don't provide a special template for your application. But please make sure t
 * What are your experiences? (programming languages/frameworks, jobs, part of an open source community …)
 * What are your expectations? Why have you chosen this project? (personal interests, specializations …)
 
+Besides that, your application should contain a project plan, consisting of tasks and milestones. Please make sure that your project plan is coordinated with your mentor.
+
 If you have any question, feel free to ask! Just write at softvis(at)uni-leipzig.de or open an issue.
 Anyway, please make sure to talk to your potential mentor before applying!
 
