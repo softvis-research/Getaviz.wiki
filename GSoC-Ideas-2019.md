@@ -27,11 +27,11 @@ This documents provides an overview over ideas for projects from [Google Summer 
 
 * **Expected results**  
   * The goal of this project is to implement a scanner for one of the following programming languages or data sources that stores the information in a neo4j database.
+     * [Jira](https://de.atlassian.com/software/jira)
      * JavaScript (runtime behavior)
      * Python
      * .NET (C# and Visual Basic)
      * Ruby
-     * [Jira](https://de.atlassian.com/software/jira)
      * [ReqIF](https://en.wikipedia.org/wiki/Requirements_Interchange_Format)
      * Your suggestion!
   * It is *not* the primary goal to develop an own parser or tracer. It is much better to use existing tools and adapt them to produce the required output.
