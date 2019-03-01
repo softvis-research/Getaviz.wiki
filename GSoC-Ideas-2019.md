@@ -18,7 +18,7 @@ This documents provides an overview over ideas for projects from [Google Summer 
 
 **Frameworks and tools:** [react](https://reactjs.org/), [Ruby on Rails](http://rubyonrails.org/), [jQAssistant](https://jqassistant.org/), [neo4j](https://neo4j.com/)
  
-# Ideas
+# Projects
 
 ## Extraction
 ### Scanner plugin for jQAssistant
