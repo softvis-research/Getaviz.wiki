@@ -1,3 +1,5 @@
+## **This page is out of date! It applies only to _generator_ but not to _generator2_.**
+
 # General 
 * The different visualizations of metaphors are generated in three steps
 * These three steps are included in packages which belong to the org.svis.generator project
