@@ -1,7 +1,7 @@
 # Welcome to our Wiki!
 
 ## Documentation Getaviz
-* [Installation & Setup](../wiki/Installation-&-Setup)
+* [Installation](../wiki/Installation)
 * [Usage](../wiki/Usage)
 
 ## Documentation Generator2
