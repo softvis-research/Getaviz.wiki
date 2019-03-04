@@ -1,9 +1,8 @@
-# Welcome to our Wiki!
-
-## Documentation Getaviz
+# Documentation Getaviz
 * [Installation](../wiki/Installation)
 * [Usage](../wiki/Usage)
 
+# Documentation for Developers
 ## Documentation Generator2
 
 ## Documentation UI
