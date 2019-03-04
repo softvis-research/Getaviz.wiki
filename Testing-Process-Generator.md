@@ -1,3 +1,5 @@
+## **This page is out of date! It applies only to _generator_ but not to _generator2_.**
+
 # Software tests #
 
 All generator test cases are defined in the project *org.svis.generator.tests*. Currenlty there exists at least one regression test for every workflow but only a few unit tests. Feel free to add new test cases! The projects org.svis.metrics and org.svis.hismo.extractors have a separate test folder that contains some tests as well.
