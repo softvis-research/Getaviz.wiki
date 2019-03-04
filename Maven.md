@@ -1,3 +1,5 @@
+## **This page is out of date! It applies only to _generator_ but not to _generator2_.**
+
 Maven is used the build and run the generator component. This page explains the maven configurations that are shipped with Getaviz. They are availabel as Eclipse Launch files.
 
 ## Build everything ##
