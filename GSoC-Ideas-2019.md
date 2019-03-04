@@ -97,22 +97,6 @@ Please be aware, that the difficulty highly depends on the selected visualizatio
 
 * **Mentor:** David Baum [david.baum(at)uni-leipzig.de]
 
-### Porting to neo4j
-* **Brief explanation** 
- Currently, the old generator v1 uses model transformations and heavily depends on Xtext and mwe2 workflows. This solution is very inflexible and has many problems. The new generator v1 uses modul transformations too, but on top of a neo4j graph database. However, v2 has not the full functionality of v1. v2 only supports structural information, but processing evolutionary or behavioural data is currently not supported. Therefore, the goal is to extend v2 to provide the same features as v1, but with a better technology stack.
-* **Expected results**  
-  * support for evolutionary and behavioural data in v2
-  * no more mwe2 workflows
-  * each component loads the model from neo4j
-  * each component saves the model after the transformation to neo4j
-  * the transformation itself does not change
-
-* **Involved Technologies:** neo4j, Java, Xtend, Xtext
-* **Knowledge Prerequisite**  
-This is advanced level! You should have experiences with (graph) databases and with at least one high-level language, e.g. Java or C++. The java/xtend coding should not be too complicated, but you will have to decide many things with implications for the future architecture. So you will have work close with the core team. Very important is the layout of the graph database, since this will have mayor influence on performance and usebility.
-
-* **Mentor:** David Baum [david.baum(at)uni-leipzig.de]
-
 ## User Interface
 
 ### Circle of related elements 
