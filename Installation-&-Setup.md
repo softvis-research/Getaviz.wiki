@@ -1,17 +1,14 @@
-# Prerequisites
+## Prerequisites
 
 Please install [docker](https://www.docker.com/get-started) including [docker-compose](https://docs.docker.com/compose/install/) and [JDK 1.8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 
-# Installation
-In order to use GETAVIZ make sure you have installed the the required software for each component.
-## Generator
-###  Prerequisites
-* [JDK 1.8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
-* [Eclipse](https://www.eclipse.org/downloads/)
-* [Instant Player](http://www.instantreality.org/downloads/)
-### Setup
-* Import all projects from the directory `generator` to your eclipse workspace
-* Run the preconfigered eclipse launcher `Build everything`
+## Setup
+
+Navigate to the root directory of the repostiroy and run `docker-compose up`. Once the process is finished, the   different components of Getaviz can be called at the following addresses:
+* UI: http://localhost:8082/ui/index.html
+* Generator2: http://localhost:8083
+* Evaluation Server: http://localhost:8081
+
 
 <!--
 ## Extractor (Ruby)
