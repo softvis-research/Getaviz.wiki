@@ -1,3 +1,5 @@
+## **This page is out of date! It applies only to _generator_ but not to _generator2_.**
+
 # 1 App #
 
 Standalone applications which can be run independently
