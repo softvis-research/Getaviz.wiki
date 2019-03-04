@@ -10,7 +10,6 @@
 * [Settings](../wiki/Settings)
 * [Maven](../wiki/Maven)
 * [Testing Process](../wiki/Testing%20Process%20Generator)
-* [Xtend Coding Guidelines](../wiki/Xtend%20Coding%20Guidelines)
 
 ## Documentation UI
 * [Migration to A-Frame](../wiki/Migration-to-A-Frame)
