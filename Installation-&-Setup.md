@@ -1,3 +1,7 @@
+# Prerequisites
+
+Please install [docker](https://www.docker.com/get-started) including [docker-compose](https://docs.docker.com/compose/install/)
+
 # Installation
 In order to use GETAVIZ make sure you have installed the the required software for each component.
 ## Generator
