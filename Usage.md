@@ -1,6 +1,4 @@
-# Visualizing a Java Application
-
-This scenario shows how to visualize a Java application with Getaviz. Make sure you have successfully finished the [Installation](../Installation) guide.
+This scenario describes how to visualize a Java application with Getaviz. Make sure you have successfully finished the [Installation](../Installation) guide.
 
 # TODO
 * formular
