@@ -1,4 +1,4 @@
-## **This page is out of date! It applies only to _generator_ but not to _generator2_.**
+<h1> This page is out of date! It applies only to _generator_ but not to _generator2_.<h1>
 
 <h1>General Settings</h1>
 <table>
