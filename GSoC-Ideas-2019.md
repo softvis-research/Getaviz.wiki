@@ -201,16 +201,20 @@ Experience with JavaScript. Experience with A-Frame or VR is not necessary. We c
 * **Mentor:** David Baum [david.baum(at)uni-leipzig.de]
 
 ### HoloLens Support
-* **Brief explanation**  
- Currently, 2D and 3D visualizations are generated in x3d and x3dom. Unfortunately they don't support HoloLens. In contrast, unity supports this very well. To better support virtual and augmented reality, the generator should be capable of generating Unity as additional output format. We will try to provide you with a HoloLens so you can test your implementation adequate. Further, it should be possibe to navigate within the AR model and interact with it. Finding suitable interaction and navigation concepts is a highly creative challenge where you can bring in your own ideas!
+* **Brief explanation**
+Our visualizations are generated in A-Frame at the moment and can be viewed via webbrowser. A-Frame supports the WebVR interface and therefore also runs on HoloLens and HTC Vive out of the box. But at the moment it is not possible to navigate through the visualization or interact with it as it is on the desktop. If you choose this topic, you will extend the A-Frame support so Getaviz will provide the same features on desktop and HoloLens. Finding suitable interaction concepts is a highly creative challenge where you can bring in your own ideas!
+
+We try to provide a HoloLens, but at the moment the chances are rather bad. If you have access to a Hololens, for example at your university, this would simplify a lot.
 
 * **Expected results**
-  * Every currently supported visualization metaphor can be generated in Unity
-  * Implementation of a basic interaction and navigation concept
+* show tooltips
+* ui element for filtering and highlighting elements
+* searchbar
 
-* **Involved Technologies:** Java, Xtend, Unity, C#, Microsoft HoloLens
+* **Involved Technologies:** Java, Xtend, A-Frame, Microsoft HoloLens
 * **Knowledge Prerequisite**  
-This is a very chellenging and explorative project! You should have experience with at least one high-level language, e.g. Java or C#. Augmented Reality is new to us too. So its very important that you are creative and bring in your own ideas, but also that you are willing to dive into new technologies and try out different solution approaches.
+Experience with JavaScript. Experience with A-Frame or AR is not necessary.
+
 
 * **Mentor:** David Baum [david.baum(at)uni-leipzig.de]
 
