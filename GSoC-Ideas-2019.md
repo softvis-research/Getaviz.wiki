@@ -188,15 +188,15 @@ Experience with JavaScript. Experience with A-Frame is not necessary.
 * **Brief explanation**  
 Last year, we implemented rudimentary support for HTC Vive using A-Frame. Currently, it is possible to view visualizations with it and navigate using the controllers. Besides that, it is not possible to interact with the visualization as it is on the desktop. If you choose this topic, you will extend the A-Frame support so Getaviz will provide the same features on desktop and HTC Vive. Finding suitable interaction concepts is a highly creative challenge where you can bring in your own ideas!
 
+We can provide a HTC Vive to you, but only at our local virtual reality laboratory. If you can't work here, you'll have to find a HTC Vive yourself, for example at your local university. If possible, we will be happy to help.
+
 * **Expected results**
-* show tooltips
-* ui element for filtering and highlighting elements
-* searchbar
+It should be possible to navigae somehow and some basic interaction concepts should be implemented, e.g., search bar, filtering elements, highlighting elements
 
 * **Involved Technologies:** JavaScript, A-Frame, HTC Vive
 
 * **Knowledge Prerequisite**  
-Experience with JavaScript. Experience with A-Frame or VR is not necessary. We can provide a HTC Vive to you.
+Experience with JavaScript. Experience with A-Frame or VR is not necessary. 
 
 * **Mentor:** David Baum [david.baum(at)uni-leipzig.de]
 
@@ -205,9 +205,7 @@ Experience with JavaScript. Experience with A-Frame or VR is not necessary. We c
 Our visualizations are generated in A-Frame at the moment and can be viewed via webbrowser. A-Frame supports the WebVR interface and therefore also runs on HoloLens and HTC Vive out of the box. But at the moment it is not possible to navigate through the visualization or interact with it as it is on the desktop. If you choose this topic, you will extend the A-Frame support so Getaviz will provide the same features on desktop and HoloLens. Finding suitable interaction concepts is a highly creative challenge where you can bring in your own ideas! We try to provide a HoloLens, but at the moment the chances are rather bad. If you have access to a Hololens, for example at your university, this would simplify a lot.
 
 * **Expected results**
-* show tooltips
-* ui element for filtering and highlighting elements
-* searchbar
+The visualization should be depicted properly using the features of AR. It should be possible to navigae somehow and some basic interaction concepts should be implemented, e.g., search bar, filtering elements, highlighting elements
 
 * **Involved Technologies:** Java, Xtend, A-Frame, Microsoft HoloLens
 * **Knowledge Prerequisite**  
@@ -218,7 +216,9 @@ Experience with JavaScript. Experience with A-Frame or AR is not necessary.
 
 ### Oculus Rift Support
 * **Brief explanation**  
-Getaviz generates A-Frame visualizations. Currently, they can be viewed via browser or HTC Vive. To better support virual reality, the visualizations includung navigation and interaction should be adopted to Oculus Rift as well. We will provide you with an Oculus Rift so you can test your implementation adequate. Finding suitable interaction and navigation concepts is a highly creative challenge where you can bring in your own ideas!
+Getaviz generates A-Frame visualizations. Currently, they can be viewed via browser or HTC Vive. To better support virual reality, the visualizations includung navigation and interaction should be adopted to Oculus Rift as well. Finding suitable interaction and navigation concepts is a highly creative challenge where you can bring in your own ideas!
+
+We can provide an Oculus Rift to you, but only at our local virtual reality laboratory. If you can't work here, you'll have to find an Oculus Rift yourself, for example at your local university. If possible, we will be happy to help.
 
 * **Expected results**  
 Every currently supported visualization metaphor can be generated in Unity
