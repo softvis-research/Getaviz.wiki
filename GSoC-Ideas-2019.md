@@ -1,5 +1,7 @@
 # Application Instructions
 
+Please make sure to inform yourself about Getaviz and software visualization in general before applying. Have a look at our online demo and publications. Both is linked in the [README](https://github.com/softvis-research/Getaviz/blob/master/README.md) of this project.
+
 We don't provide a special template for your application. But please make sure to answer the following questions:
 * Who are you and what is your background? (university, studies, hobbies …)
 * What are your experiences? (programming languages/frameworks, jobs, part of an open source community …)
