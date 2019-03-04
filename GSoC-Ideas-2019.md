@@ -216,15 +216,11 @@ Experience with JavaScript. Experience with A-Frame or AR is not necessary.
 
 ### Oculus Rift Support
 * **Brief explanation**  
-Getaviz generates A-Frame visualizations. Currently, they can be viewed via browser or HTC Vive. To better support virual reality, the visualizations includung navigation and interaction should be adopted to Oculus Rift as well. Finding suitable interaction and navigation concepts is a highly creative challenge where you can bring in your own ideas!
-
-We can provide an Oculus Rift to you, but only at our local virtual reality laboratory. If you can't work here, you'll have to find an Oculus Rift yourself, for example at your local university. If possible, we will be happy to help.
+Getaviz generates A-Frame visualizations. Currently, they can be viewed via browser or HTC Vive. To better support virual reality, the visualizations includung navigation and interaction should be adopted to Oculus Rift as well. Finding suitable interaction and navigation concepts is a highly creative challenge where you can bring in your own ideas! We can provide an Oculus Rift to you, but only at our local virtual reality laboratory. If you can't work here, you'll have to find an Oculus Rift yourself, for example at your local university. If possible, we will be happy to help.
 
 * **Expected results**  
-Every currently supported visualization metaphor can be generated in Unity
-Implementation of a basic interaction and navigation concept
-Involved Technologies: Java, JavaScript, A-Frame, Oculus Rift
-
+Implementation of a basic interaction (search bar, filter elements, highlight elements, view detail information) and navigation concept 
+* **Involved Technologies**: Java, JavaScript, A-Frame, Oculus Rift
 * **Knowledge Prerequisite**  
 This is a very chellenging and explorative project! You should have experience with Java Script. It is very important that you are creative and bring in your own ideas, but also that you are willing to dive into new technologies and try out different solution approaches.
 
