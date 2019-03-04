@@ -13,6 +13,7 @@ In order to use GETAVIZ make sure you have installed the the required software f
 * Import all projects from the directory `generator` to your eclipse workspace
 * Run the preconfigered eclipse launcher `Build everything`
 
+<!--
 ## Extractor (Ruby)
 * [Ruby](https://rubyinstaller.org/downloads/) 
 * Start Ruby command prompt and install these gems
@@ -25,3 +26,4 @@ In order to use GETAVIZ make sure you have installed the the required software f
 
 ## Evaluation Server
 * [Docker](https://www.docker.com/get-docker)
+-->
