@@ -1,6 +1,6 @@
 # Prerequisites
 
-Please install [docker](https://www.docker.com/get-started) including [docker-compose](https://docs.docker.com/compose/install/)
+Please install [docker](https://www.docker.com/get-started) including [docker-compose](https://docs.docker.com/compose/install/) and [JDK 1.8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 
 # Installation
 In order to use GETAVIZ make sure you have installed the the required software for each component.
