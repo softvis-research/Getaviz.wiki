@@ -426,31 +426,5 @@
         <td>true | <b>false</b></td>
         <td>If true visualization will be based on the method type</td>
     </tr>
-    <tr>
-        <td>rd.metric_representation</td>
-        <td><b>none</b> | height | luminance | frequency</td>
-        <td>
-            Depending on the value set metrics will not represented, by height or in a dynamic way
-            which can either be luminance or frequency.
-        </td>
-    </tr>
-    <tr>
-        <td>rd.invocation_representation</td>
-        <td><b>none</b> | moving_spheres | flashing_methods | moving_flashing</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>rd.evolution_representation</td>
-        <td><b>time_line</b> | dynamic_evolution | multiple_time_line | multiple_dynamic_evolution</td>
-        <td>
-            Sets in which way the Historic Evolution of the analyzed Software should be represented,
-            it can either be in a static or dynamic way.
-        </td>
-    </tr>
-    <tr>
-        <td>rd.variant</td>
-        <td><b>static</b> | dynamic</td>
-        <td></td>
-    </tr>
 </table>
 </table>
