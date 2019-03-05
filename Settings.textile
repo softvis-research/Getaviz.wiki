@@ -5,6 +5,11 @@
         <td><b>Values</b></td>
         <td><b>Description</b></td>
     </tr>
+    <tr>
+        <td>input.files</td>
+        <td>String</td>
+        <td>Comma separated list of URLs to jar or war files</td>
+    </tr>
 </table>
 <h2>Output Settings</h2>
 <table>
