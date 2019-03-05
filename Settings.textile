@@ -2,9 +2,9 @@
 <h2>Output Settings</h2>
 <table>
     <tr>
-        <td>key</td>
-        <td>Values</td>
-        <td>Description</td>
+        <td><b>Key</b></td>
+        <td><b>Values</b></td>
+        <td><b>Description</b></td>
     </tr>
     <tr>
         <td>output_format</td>
@@ -46,9 +46,9 @@
 <h2> City Settings</h2>
 <table>
     <tr>
-        <td>key</td>
-        <td>Values</td>
-        <td>Description</td>
+        <td><b>Key</b></td>
+        <td><b>Values</b></td>
+        <td><b>Description</b></td>
     </tr>
     <tr>
         <td>city.building_type</td>
@@ -315,9 +315,9 @@
 <h2>Recursive Disk Settings</h2>
 <table>
     <tr>
-        <td>key</td>
-        <td>Values</td>
-        <td>Description</td>
+        <td><b>Key</b></td>
+        <td><b>Values</b></td>
+        <td><b>Description</b></td>
     </tr>
     <tr>
         <td>rd.data_factor</td>
