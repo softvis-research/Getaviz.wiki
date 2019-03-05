@@ -15,6 +15,6 @@
 ## Documentation Generator (deprecated)
 * [Overview](../wiki/Generator%20Overview)
 * [Generation Process](../wiki/Generation%20Process)
-* [Settings](../wiki/Settings)
+* [Settings](../wiki/Settings-Generator)
 * [Maven](../wiki/Maven)
 * [Testing Process](../wiki/Testing%20Process%20Generator)
