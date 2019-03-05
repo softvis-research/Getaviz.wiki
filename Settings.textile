@@ -83,7 +83,7 @@
             with high numbers of statements to the bottom.</td>
     </tr>
     <tr>
-        <td>city.class_elements_sort_mode_fine_direction_reversed</td>
+        <td>city.class_elements_sort_ mode_fine_direction_reversed</td>
         <td> true | <b>false</b></td>
         <td>If set true, the order of the sorting, defined in class_elements_sort_mode_fide is reversed.
             If class_elements_sort_mode_fide is set to scheme, a secondary sorting is performed to place
