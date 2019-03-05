@@ -1,3 +1,5 @@
+This pages describes the available configuration options for generating visualizations. Just edit the settings.properties file in the root directory according to your needs.
+
 <h2>Input Settings</h2>
 <table>
     <tr>
