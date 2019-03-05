@@ -1,4 +1,11 @@
 <h2>Input Settings</h2>
+<table>
+    <tr>
+        <td><b>Key</b></td>
+        <td><b>Values</b></td>
+        <td><b>Description</b></td>
+    </tr>
+</table>
 <h2>Output Settings</h2>
 <table>
     <tr>
