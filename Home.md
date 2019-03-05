@@ -1,9 +1,9 @@
-# Documentation Getaviz
+# User Documentation Getaviz
 * [Installation](../wiki/Installation)
 * [Usage](../wiki/Usage)
+* [Settings](../wiki/Settings)
 
 # Documentation for Developers
-## Documentation Generator2
 
 ## Documentation UI
 * [Migration to A-Frame](../wiki/Migration-to-A-Frame)
