@@ -30,7 +30,7 @@
     </tr>
     <tr>
         <td>output.path</td>
-        <td><b>/var/lib/jetty/output/</b> | String</td>
+        <td><b>/var/lib/jetty/output/</b></td>
         <td></td>
     </tr>
     <tr>
@@ -40,34 +40,8 @@
     </tr>
     <tr>
         <td>database_name</td>
-        <td><b>../databases/graph.db</b></td>
+        <td><b>/var/lib/jetty/databases/graph.db</b></td>
         <td></td>
-    </tr>
-    <tr>
-        <td>structure.merge_packages</td>
-        <td>true | <b>false</b></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>structure.master_root</td>
-        <td>true | <b>false</b></td>
-        <td>Create one artificial root package which contains all the other root packages</td>
-    </tr>
-    <tr>
-        <td>structure.hide_private_elements</td>
-        <td>true | <b>false</b></td>
-        <td> If set true all private elements will not be shown in visualization.
-            This includes methods, attributes and structures</td>
-    </tr>
-    <tr>
-        <td>structure.attribute_sort_size</td>
-        <td> true | <b>false</b></td>
-        <td>If set true attributes will be sorted lengthwise, longest value first in descending order</td>
-    </tr>
-    <tr>
-        <td>structure.parser </td>
-        <td><b>verveinej</b> | jdt2famix</td>
-        <td>The parser that created the famix model</td>
     </tr>
 </table>
 <h2> City Settings</h2>
