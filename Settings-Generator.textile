@@ -1,0 +1,778 @@
+<h1> This page is out of date! It applies only to _generator_ but not to _generator2_.<h1>
+
+<h1>General Settings</h1>
+<table>
+    <tr>
+        <td>key</td>
+        <td>Values</td>
+        <td>Description</td>
+    </tr>
+    <tr>
+        <td>output_format</td>
+        <td><b>x3d</b> | x3dom | x3d_compressed | aframe | simple_glyphs_json</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>database_name</td>
+        <td><b>../databases/graph.db</b></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>structure.merge_packages</td>
+        <td>true | <b>false</b></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>structure.master_root</td>
+        <td>true | <b>false</b></td>
+        <td>Create one artificial root package which contains all the other root packages</td>
+    </tr>
+    <tr>
+        <td>structure.hide_private_elements</td>
+        <td>true | <b>false</b></td>
+        <td> If set true all private elements will not be shown in visualization.
+            This includes methods, attributes and structures</td>
+    </tr>
+    <tr>
+        <td>structure.attribute_sort_size</td>
+        <td> true | <b>false</b></td>
+        <td>If set true attributes will be sorted lengthwise, longest value first in descending order</td>
+    </tr>
+    <tr>
+        <td>structure.parser </td>
+        <td><b>verveinej</b> | jdt2famix</td>
+        <td>The parser that created the famix model</td>
+    </tr>
+    <tr>
+        <td>history.show_histories</td>
+        <td><b>true</b> | false</td>
+        <td></td>
+    </tr>
+<tr>
+        <td>history.repository_name</td>
+        <td><i>String</i></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>history.repository_owner</td>
+        <td><i>String</i></td>
+        <td></td>
+    </tr>
+</table>
+<h1> City Settings</h1>
+<table>
+    <tr>
+        <td>key</td>
+        <td>Values</td>
+        <td>Description</td>
+    </tr>
+    <tr>
+        <td>city.building_type</td>
+        <td><b>original</b> | panels | bricks | floor | dynamic</td>
+    </tr>
+    <tr>
+        <td>city.scheme</td>
+        <td><b>types</b> | visiblity</td>
+        <td>The active mode to structure and color the methods and attributes.<br/>
+            types: The class elements are sorted and colored associated to type/functionality of the method.
+            visibility: The class elements are sorted and colored corresponding to there visibility modifiers.
+        </td>
+    </tr>
+    <tr>
+        <td>city.class_elements_mode</td>
+        <td><b>methods_and_attributes</b> | methods_only | attributes_only</td>
+        <td>Switch to control the elements of the classes to show</td>
+    </tr>
+    <tr>
+        <td>city.class_elements_sort_mode_coarse</td>
+        <td><b>methods_first</b> | unsorted | attributes_first</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>city.class_elements_sort_mode_fine</td>
+        <td><b>scheme</b> | unsorted | alphabetically | nos</td>
+        <td>The active mode, how to sort the methods or attributes separately among each other.
+            This means a method is only compared to another method and an attribute is only
+            compared to another attribute in this comparison, according their values.
+            If it is set to scheme, a secondary sorting is performed to place methods
+            with high numbers of statements to the bottom.</td>
+    </tr>
+    <tr>
+        <td>city.class_elements_sort_mode_fine_direction_reversed</td>
+        <td> true | <b>false</b></td>
+        <td>If set true, the order of the sorting, defined in class_elements_sort_mode_fide is reversed.
+            If class_elements_sort_mode_fide is set to scheme, a secondary sorting is performed to place
+            #methods with high numbers of statements to the bottom. This behavior isn't influenced by this switch.</td>
+    </tr>
+    <tr>
+        <td>city.show_building_base</td>
+        <td><b>true</b> | false</td>
+        <td>Switch to show or hide building base in panels or bricks mode.
+            If set to false, only districts and buildingSegments are visible.</td>
+    </tr>
+    <tr>
+        <td>city.show_attributes_as_cylinders</td>
+        <td><b>true</b> | false</td>
+        <td>Switch for showing attributes as cylinders instead of boxes.
+            This setting has only an affect in panels-mode.</td>
+    </tr>
+    <tr>
+        <td>city.brick.layout</td>
+        <td><b>progressive</b> | straight | balanced</td>
+        <td>The active mode for the layout of the bricks/methods.
+            This setting has only an affect in brick-mode.</td>
+    </tr>
+    <tr>
+        <td>city.brick.size</td>
+        <td><b>1.0</b> | <i>Double</i></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>city.brick.horizontal_margin</td>
+        <td><b>0.5</b> | <i>Double</i></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>city.brick.horizontal_gap</td>
+        <td><b>0.2</b> | <i>Double</i></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>city.brick.vertical_margin</td>
+        <td><b>0.2</b> | <i>Double</i></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>city.brick.vertical_gap</td>
+        <td><b>0.2</b> | <i>Double</i></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>city.panel.separator_mode</td>
+        <td><b>separator</b> | none | gap</td>
+        <td>The active mode for the area between panels/methods</td>
+    </tr>
+    <tr>
+        <td>city.panel.height_treshold_nos</td>
+        <td><b>3, 6, 12, 24, 48, 96, 144, 192, 240</b></td>
+        <td>
+            Multiplier for height of a panel, declared in panel.height_unit. The elements of this array
+            are threshold values for the number of statements inside the method and are multiplied with the
+            index+1, so the product will be the actual height of the panel.
+        </td>
+    </tr>
+    <tr>
+        <td>city.panel.height_unit</td>
+        <td><b>0.5</b> | <i>Double</i></td>
+        <td>Height is multiplied by city.panel.height_treshold_nos</td>
+    </tr>
+    <tr>
+        <td>city.panel.horizontal_margin</td>
+        <td><b>0.5</b> | <i>Double</i></td>
+    </tr>
+    <tr>
+        <td>city.panel.vertical_margin</td>
+        <td><b>0.25</b> | <i>Double</i></td>
+    </tr>
+    <tr>
+        <td>city.panel.vertical_gap </td>
+        <td><b>0.125</b> | <i>Double</i></td>
+    </tr>
+    <tr>
+        <td>city.panel.separator_height</td>
+        <td><b>0.125</b> | <i>Double</i></td>
+    </tr>
+    <tr>
+        <td>city.original_building_metric</td>
+        <td><b>none</b> | nos</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>city.width_min</td>
+        <td><b>1</b> | <i>Double</i></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>city.height_min</td>
+        <td><b>1</b> | <i>Double</i></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>city.building.horizontal_margin</td>
+        <td><b>3.0</b> | <i>Double</i></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>city.building.horizontal_gap</td>
+        <td><b>3.0</b> | <i>Double</i></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>city.building.vertical_margin</td>
+        <td><b>1.0</b> | <i>Double</i></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>city.package.color_start</td>
+        <td><b>#969696</b> | <i>Hex Color</i></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>city.package.color_end</td>
+        <td><b>#f0f0f0</b> | <i>Hex Color</i></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>city.class.color_start</td>
+        <td><b>#131615</b> | <i>Hex Color</i></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>city.class.color_end</td>
+        <td><b>#00ff00</b> | <i>Hex Color</i></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>city.class.color</td>
+        <td><b>#353559</b> | <i>Hex Color</i></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>city.dynamic.class.color_start</td>
+        <td><b>#fa965</b> | <i>Hex Color</i></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>city.dynamic.class.color_end</td>
+        <td><b>#feb280</b> | <i>Hex Color</i></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>city.dynamic.method.color</td>
+        <td><b>#735eb9</b> | <i>Hex Color</i></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>city.dynamic.package.color_start</td>
+        <td><b>#23862c</b> | <i>Hex Color</i></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>city.dynamic.package.color_end</td>
+        <td><b>#7bcd8d</b> | <i>Hex Color</i></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>city.color.blue</td>
+        <td><b>#99FFCC</b> | <i>Hex Color</i></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>city.color.aqua</td>
+        <td><b>#99CCFF</b> | <i>Hex Color</i></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>city.color.light_green</td>
+        <td><b>#CCFF99</b> | <i>Hex Color</i></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>city.color.dark_green</td>
+        <td><b>#99FF99</b> | <i>Hex Color</i></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>city.color.yellow</td>
+        <td><b>#ffff99</b> | <i>Hex Color</i></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>city.color.orange</td>
+        <td><b>#FFCC99</b> | <i>Hex Color</i></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>city.color.red</td>
+        <td><b>#FF9999</b> | <i>Hex Color</i></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>city.color.pink</td>
+        <td><b>#FF99FF</b> | <i>Hex Color</i></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>city.color.violet</td>
+        <td><b>#9999FF</b> | <i>Hex Color</i></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>city.color.light_grey</td>
+        <td><b>#CCCCCC</b> | <i>Hex Color</i></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>city.color.dark_grey</td>
+        <td><b>#999999</b> | <i>Hex Color</i></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>city.color.white</td>
+        <td><b>#FFFFFF</b> | <i>Hex Color</i></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>city.color.black</td>
+        <td><b>#000000</b> | <i>Hex Color</i></td>
+        <td></td>
+    </tr>
+</table>
+<h1>Recursive Disk Settings</h1>
+<table>
+    <tr>
+        <td>key</td>
+        <td>Values</td>
+        <td>Description</td>
+    </tr>
+    <tr>
+        <td>rd.data_factor</td>
+        <td><b>4.0</b> | <i>Double</i></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>rd.method_factor</td>
+        <td><b>1.0</b> | <i>Double</i></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>rd.height</td>
+        <td><b>1.0</b> | <i>Double</i></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>rd.height_boost</td>
+        <td><b>1.0</b> | <i>Double</i></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>rd.height_multiplicator</td>
+        <td><b>50.0</b> | <i>Double</i></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>rd.ring_width</td>
+        <td><b>2.0</b> | <i>Double</i></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>rd.ring_width_md</td>
+        <td><b>0</b> | <i>Double</i></td>
+        <td>Sets the ring width of the method disks. Only relevant if disk of type FAMIX.Method exist</td>
+    </tr>
+
+    <tr>
+        <td>rd.ring_width_ad</td>
+        <td><b>0</b> | <i>Double</i></td>
+        <td>Equally to rd.ring_width_md but for attribute disks</td>
+    </tr>
+    <tr>
+        <td>rd.min_area</td>
+        <td><b>10.0</b> | <i>Double</i></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>rd.namespace_transparency</td>
+        <td><b>0</b> | <i>Double</i></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>rd.class_transparency</td>
+        <td><b>0</b> | <i>Double</i></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>rd.method_transparency</td>
+        <td><b>0</b> | <i>Double</i></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>rd.data_transparency</td>
+        <td><b>0</b> | <i>Double</i></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>rd.color.class</td>
+        <td><b>#353559</b> | <i>Hex Color</i></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>rd.color.data</td>
+        <td><b>#fffc19</b> | <i>Hex Color</i></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>rd.color.method</td>
+        <td><b>#1485cc</b> | <i>Hex Color</i></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>rd.color.namespace</td>
+        <td><b>#969696</b> | <i>Hex Color</i></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>rd.color.method_invocation</td>
+        <td><b>#780a320</b> | <i>Hex Color</i></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>rd.method_disks</td>
+        <td>true | <b>false</b></td>
+        <td>If true the Methods will be visualized as Disks instead of DiskSegments</td>
+    </tr>
+    <tr>
+        <td>rd.data_disks</td>
+        <td>true | <b>false</b></td>
+        <td>If true Attributes will be visualized as disks</td>
+    </tr>
+    <tr>
+        <td>rd.method_type_mode</td>
+        <td>true | <b>false</b></td>
+        <td>If true visualization will be based on the method type</td>
+    </tr>
+    <tr>
+        <td>rd.metric_representation</td>
+        <td><b>none</b> | height | luminance | frequency</td>
+        <td>
+            Depending on the value set metrics will not represented, by height or in a dynamic way
+            which can either be luminance or frequency.
+        </td>
+    </tr>
+    <tr>
+        <td>rd.invocation_representation</td>
+        <td><b>none</b> | moving_spheres | flashing_methods | moving_flashing</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>rd.evolution_representation</td>
+        <td><b>time_line</b> | dynamic_evolution | multiple_time_line | multiple_dynamic_evolution</td>
+        <td>
+            Sets in which way the Historic Evolution of the analyzed Software should be represented,
+            it can either be in a static or dynamic way.
+        </td>
+    </tr>
+    <tr>
+        <td>rd.variant</td>
+        <td><b>static</b> | dynamic</td>
+        <td></td>
+    </tr>
+</table>
+<h1>Plant Settings</h1>
+<table>
+    <tr>
+        <td>key</td>
+        <td>Values</td>
+        <td>Description</td>
+    </tr>
+    <tr>
+        <td>plant.switch_attribute_method_mapping</td>
+        <td><b>petal_pollstem</b> | pollstem_petal</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>plant.area_height</td>
+        <td><b>3.5</b> | <i>Double</i></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>plant.stem.thickness</td>
+        <td><b>3.0</b> | <i>Double</i></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>plant.stem.height</td>
+        <td><b>6.0</b> | <i>Double</i></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>plant.cron.height</td>
+        <td><b>2.0</b> | <i>Double</i></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>plant.cron.head_height</td>
+        <td><b>0.5</b> | <i>Double</i></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>plant.petal.angle</td>
+        <td><b>0.5236</b> | <i>Double</i></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>plant.petal.distance_multiplier</td>
+        <td><b>3.0</b> | <i>Double</i></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>plant.pollstem.angle</td>
+        <td><b>0.05</b> | <i>Double</i></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>plant.pollstem.angle_distance_multiplier</td>
+        <td><b>0.3</b> | <i>Double</i></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>plant.pollstem.ball_multiplier</td>
+        <td><b>1.57</b> | <i>Double</i></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>plant.junction.angle</td>
+        <td><b>1.3</b> | <i>Double</i></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>plant.junction.distance_multiplier</td>
+        <td><b>8.0</b> | <i>Double</i></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>plant.junction.pollstem.ball_multiplier</td>
+        <td><b>0.10</b> | <i>Double</i></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>plant.width_min</td>
+        <td><b>1.0</b> | <i>Double</i></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>plant.height_min</td>
+        <td><b>1.0</b> | <i>Double</i></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>plant.building.horizontal_margin</td>
+        <td><b>3.0</b> | <i>Double</i></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>plant.building.horizontal_gap</td>
+        <td><b>7.0</b> | <i>Double</i></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>plant.building.vertical_margin</td>
+        <td><b>1.0</b> | <i>Double</i></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>plant.package.shape</td>
+        <td><b>default</b> | cylinder</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>plant.package.use_textures</td>
+        <td><b>true</b> | false</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>plant.package.odd_texture</td>
+        <td><b>&lt;ImageTexture url='pics/ground.png' scale='false' /></b></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>plant.package.even_texture</td>
+        <td><b>&lt;ImageTexture url='pics/freeGrass.png' scale='false' /></b></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>plant.package.odd_color</td>
+        <td><b>#964327</b> | <i>Hex Color</i></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>plant.package.even_color</td>
+        <td><b>#30ba43</b> | <i>Hex Color</i></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>plant.class.shape</td>
+        <td><b>default</b> | realistic | without_head</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>plant.class.size</td>
+        <td><b>count_attributes_and_methods</b></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>plant.class.use_textures</td>
+        <td>true | <b>false</b></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>plant.class.textures</td>
+        <td><b>&lt;ImageTexture url='pics/plant.png' scale='true' /></b></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>plant.class.texture_head_brown</td>
+        <td><b>&lt;ImageTexture url='pics/plantHeadBrown.png' scale='false' /></b></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>plant.class.texture_bloom</td>
+        <td><b>&lt;ImageTexture url='pics/bloom.png' scale='false' /></b></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>plant.class.color</td>
+        <td><b>#34663b</b> | <i>Hex Color</i></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>plant.class.color02</td>
+        <td><b>#8b4413</b> | <i>Hex Color</i></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>plant.class.color03</td>
+        <td><b>#ffff00</b> | <i>Hex Color</i></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>plant.inner_class.shape</td>
+        <td><b>default</b> | realistic</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>plant.inner_class.use_textures</td>
+        <td>true | <b>false</b></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>plant.inner_class.texture</td>
+        <td><b>&lt;ImageTexture url='pics/plant.png' scale='true' /></b></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>plant.inner_class.texture_junction_head_top_part</td>
+        <td><b>&lt;ImageTexture url='pics/junctionHeadTopPart.png' scale='false' /></b></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>plant.inner_class.texture_bloom</td>
+        <td><b>&lt;ImageTexture url='pics/bloom.png' scale='false' /></b></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>plant.inner_class.color</td>
+        <td><b>#329c3c</b> | <i>Hex Color</i></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>plant.inner_class.color02</td>
+        <td><b>#8b4413</b> | <i>Hex Color</i></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>plant.inner_class.color03</td>
+        <td><b>#ffff00</b> | <i>Hex Color</i></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>plant.attribute.shape</td>
+        <td><b>realistic_petal</b> | default | default_with_cylinder</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>plant.attribute.show</td>
+        <td><b>true</b> | false</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>plant.attribute.use_textures</td>
+        <td><b>true</b> | false</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>plant.attribute.texture</td>
+        <td><b>&lt;ImageTexture url='pics/lilacPetal.png' scale='false' /></b></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>plant.attribute.color</td>
+        <td><b>#8a3398</b> | <i>Hex Color</i></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>plant.inner_class_attribute.shape</td>
+        <td>realistic_petal | <b>default</b> | default_with_cylinder</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>plant.inner_class_attribute.texture</td>
+        <td><b>&lt;ImageTexture url='pics/lilacPetal.png' scale='false' /></b></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>plant.inner_class_attribute.color</td>
+        <td><b>#ab2626</b> | <i>Hex Color</i></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>plant.method.shape</td>
+        <td><b>default</b> | stick | sphere | pollpetal</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>plant.method.show</td>
+        <td><b>true</b> | false</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>plant.method.use_textures</td>
+        <td><b>true</b> | false</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>plant.method.texture</td>
+        <td><b>&lt;ImageTexture url='pics/junctionGreen.png' scale='false' /></b></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>plant.method.texture_pollball</td>
+        <td><b>&lt;ImageTexture url='pics/pollball.png' scale='false' /></b></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>plant.method.color</td>
+        <td><b>#00FF00</b> | <i>Hex Color</i></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>plant.method.color02</td>
+        <td><b>#FFFF00</b> | <i>Hex Color</i></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>plant.inner_class_method.shape</td>
+        <td><b>default</b> | stick | sphere | pollpetal</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>plant.inner_class_method.texture</td>
+        <td><b>&lt;ImageTexture url='pics/bloom.png' scale='false' /></b></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>plant.inner_class_method.color</td>
+        <td><b>#8b4413</b> | <i>Hex Color</i></td>
+        <td></td>
+    </tr>
+</table>
