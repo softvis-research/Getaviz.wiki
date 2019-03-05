@@ -1,8 +1,15 @@
 This scenario describes how to visualize a Java application with Getaviz. Make sure you have successfully finished the [Installation](../Installation) guide.
 
-# TODO
-* formular
-* After successful completion the newly created files can be found in the directory `generator2/output`  
-* Copy the generated files to `ui/data/RD bank/model`
-* Execute `ui/data/RD bank/model/aopt-idmap-sapd.bat`
-* Open http://localhost:8082/ui/index.html
+## Generating a visualization
+
+1. Go to the root directory of the repostiory and open the settings.properties file. Add a link to a jar or war file to to line starting with `input.files = `, e.g., `input.files = http://central.maven.org/maven2/junit/junit/4.12/junit-4.12.jar`
+
+2. Go to http://localhost:8083 to start the generation process
+
+## Preparing the user interface
+
+This step has to be done manually but will be automated in the near future.
+
+1. Copy the generated files from the `generator2/output` directory to `ui/data/City bank aframe/model`
+2. Open http://localhost:8082/ui/aframe.html
+3. Done
