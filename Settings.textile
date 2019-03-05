@@ -19,8 +19,23 @@
         <td><b>Description</b></td>
     </tr>
     <tr>
-        <td>output_format</td>
-        <td><b>x3d</b> | x3dom | x3d_compressed | aframe | simple_glyphs_json</td>
+        <td>output.format</td>
+        <td><b>aframe</b> | x3d</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>metaphor</td>
+        <td><b>rd</b> | city</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>output.path</td>
+        <td><b>/var/lib/jetty/output/</b> | String</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>convert_to_multipart</td>
+        <td>true | <b>false</b></td>
         <td></td>
     </tr>
     <tr>
