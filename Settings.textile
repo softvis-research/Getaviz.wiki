@@ -409,11 +409,6 @@ This pages describes the available configuration options for generating visualiz
         <td></td>
     </tr>
     <tr>
-        <td>rd.color.method_invocation</td>
-        <td><b>#780a320</b> | <i>Hex Color</i></td>
-        <td></td>
-    </tr>
-    <tr>
         <td>rd.method_disks</td>
         <td>true | <b>false</b></td>
         <td>If true the Methods will be visualized as Disks instead of DiskSegments</td>
