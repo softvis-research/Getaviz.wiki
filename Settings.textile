@@ -55,7 +55,7 @@ This pages describes the available configuration options for generating visualiz
     </tr>
     <tr>
         <td>city.building_type</td>
-        <td><b>original</b> | panels | bricks | floor | dynamic</td>
+        <td><b>original</b> | panels | bricks | floor</td>
     </tr>
     <tr>
         <td>city.scheme</td>
