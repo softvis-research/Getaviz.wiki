@@ -3,37 +3,37 @@ This Site documents the migration from X3D to A-Frame
 # Current state of migration
 | Feature | State | Priority | Comments |
 | ------- | ----- | -------- | -------- |
-| ActionController| working || uses workarounds for click events |
-| Application| working || might also be done without any 3d-framework specific code |
-| CanvasManipulator | working | high ||
-| Events | working |||
-| Model | working |||
-| DefaultLogger | working |||
-| CanvasFilter | working |||
-| CanvasFlyTo | working | high ||
+| ActionController| done || uses workarounds for click events |
+| Application| done || might also be done without any 3d-framework specific code |
+| CanvasManipulator | done | high ||
+| Events | done |||
+| Model | done |||
+| DefaultLogger | done |||
+| CanvasFilter | done |||
+| CanvasFlyTo | done | high ||
 | CanvasGrid | To do | low ||
-| CanvasHover | working | high ||
-| CanvasMark | working |||
-| CanvasResetView | working | middle||
-| CanvasSelect | working | high ||
-| Configuration | working |||
-| Email | working |||
-| Experiment | working | middle ||
+| CanvasHover | done | high ||
+| CanvasMark | done |||
+| CanvasResetView | done | middle||
+| CanvasSelect | done | high ||
+| Configuration | done |||
+| Email | done |||
+| Experiment | done | middle ||
 | Filter | To do | middle ||
 | InteractionLogger | To do |||
 | IssueExplorer | To do | irrelevant||
-| Legend | working |||
-| Menu | working |||
-| PackageExplorer | working |||
+| Legend | done |||
+| Menu | done |||
+| PackageExplorer | done |||
 | PatternConnector | To do |irrelevant||
 | PatternExplorer | To do |irrelevant||
 | PatternTransparency | To do | irrelevant||
-| RelationConnector | working | high ||
-| RelationHighlight | working | high ||
-| RelationTransparency | working | high ||
-| Search | working |||
-| SourceCode | working | middle ||
-| Systeminfo | working | middle ||
+| RelationConnector | done | high ||
+| RelationHighlight | done | high ||
+| RelationTransparency | done | high ||
+| Search | done |||
+| SourceCode | done | middle ||
+| Systeminfo | done | middle ||
 | VersionExplorer | To do |irrelevant||
 
 # AframeActionController Workarounds
