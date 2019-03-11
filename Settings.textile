@@ -339,7 +339,7 @@ This pages describes the available configuration options for generating visualiz
     </tr>
     <tr>
         <td>rd.height_boost</td>
-        <td><b>1.0</b> | <i>Double</i></td>
+        <td><b>8.0</b> | <i>Double</i></td>
         <td></td>
     </tr>
     <tr>
