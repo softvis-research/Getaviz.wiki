@@ -225,31 +225,6 @@ This pages describes the available configuration options for generating visualiz
         <td></td>
     </tr>
     <tr>
-        <td>city.dynamic.class.color_start</td>
-        <td><b>#fa965</b> | <i>Hex Color</i></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>city.dynamic.class.color_end</td>
-        <td><b>#feb280</b> | <i>Hex Color</i></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>city.dynamic.method.color</td>
-        <td><b>#735eb9</b> | <i>Hex Color</i></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>city.dynamic.package.color_start</td>
-        <td><b>#23862c</b> | <i>Hex Color</i></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>city.dynamic.package.color_end</td>
-        <td><b>#7bcd8d</b> | <i>Hex Color</i></td>
-        <td></td>
-    </tr>
-    <tr>
         <td>city.color.blue</td>
         <td><b>#99FFCC</b> | <i>Hex Color</i></td>
         <td></td>
