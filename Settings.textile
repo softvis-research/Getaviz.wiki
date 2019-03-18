@@ -12,6 +12,11 @@ This pages describes the available configuration options for generating visualiz
         <td>String</td>
         <td>Comma separated list of URLs to jar or war files</td>
     </tr>
+ <tr>
+        <td>input.name</td>
+        <td><b>default</b> | String</td>
+        <td>Name of the visualized system</td>
+    </tr>
 </table>
 <h2>Output Settings</h2>
 <table>
