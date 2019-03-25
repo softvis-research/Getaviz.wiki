@@ -9,7 +9,7 @@ Navigate to the root directory of the repostiroy and run `docker-compose up`. On
 * Generator2: http://localhost:8083
 * Evaluation Server: http://localhost:8081
 
-Please proceed with the instructions under [Usage](../Usage) to visualize your first software system.
+Please proceed with the instructions under [Usage](https://github.com/softvis-research/Getaviz/wiki/Usage) to visualize your first software system.
 
 <!--
 ## Extractor (Ruby)
