@@ -67,7 +67,7 @@ This pages describes the available configuration options for generating visualiz
         <td><b>types</b> | visiblity</td>
         <td>The active mode to structure and color the methods and attributes.<br/>
             types: The class elements are sorted and colored associated to type/functionality of the method.
-            visibility: The class elements are sorted and colored corresponding to there visibility modifiers.
+            visibility: The class elements are sorted and colored corresponding to their visibility modifiers.
         </td>
     </tr>
     <tr>
@@ -85,16 +85,16 @@ This pages describes the available configuration options for generating visualiz
         <td><b>scheme</b> | unsorted | alphabetically | nos</td>
         <td>The active mode, how to sort the methods or attributes separately among each other.
             This means a method is only compared to another method and an attribute is only
-            compared to another attribute in this comparison, according their values.
+            compared to another attribute in this comparison, according to their values.
             If it is set to scheme, a secondary sorting is performed to place methods
-            with high numbers of statements to the bottom.</td>
+            with high numbers of statements at the bottom.</td>
     </tr>
     <tr>
         <td>city.class_elements_sort_ mode_fine_direction_reversed</td>
         <td> true | <b>false</b></td>
-        <td>If set true, the order of the sorting, defined in class_elements_sort_mode_fide is reversed.
-            If class_elements_sort_mode_fide is set to scheme, a secondary sorting is performed to place
-            #methods with high numbers of statements to the bottom. This behavior isn't influenced by this switch.</td>
+        <td>If set true, the order of the sorting, defined in class_elements_sort_mode_fine is reversed.
+            If class_elements_sort_mode_fine is set to scheme, a secondary sorting is performed to place
+            #methods with high numbers of statements at the bottom. This behavior isn't influenced by this switch.</td>
     </tr>
     <tr>
         <td>city.show_building_base</td>
