@@ -2,11 +2,13 @@ This scenario describes how to visualize a Java application with Getaviz. Make s
 
 ## Generating a visualization
 
-1. Go to the root directory of the repostiory and open the settings.properties file. Add a link to a jar or war file to to line starting with `input.files = `, e.g., `input.files = http://central.maven.org/maven2/junit/junit/4.12/junit-4.12.jar`
+1. Go to the http://localhost:8082/ui/index.php. You see a small Recursive Disk visualization that is shipped together with Getaviz.
 
-2. Go to http://localhost:8083 to start the generation process
+2. To visualize any other system, open the generation dialog via Visualizations → New visualization
 
-3. Done. Once the generation is finished you will be redirected automatically to the user interface to work with the visualization.
+3. In the field input.files enter a link to a jar or war file, e.g.`http://central.maven.org/maven2/com/android/tools/build/gradle/0.1/gradle-0.1.jar`, choose a visualization metaphor (City or Recursive Disk) and submit the form
+
+4. Please wait, depending on your machine and the size of the system the generation process can take several minutes. Once the generation is finished you will be redirected automatically to the user interface to work with the visualization.
 
 <!--
 ## Preparing the user interface
