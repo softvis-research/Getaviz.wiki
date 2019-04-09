@@ -1,6 +1,6 @@
 ## Prerequisites
 
-Please install [docker](https://www.docker.com/get-started) including [docker-compose](https://docs.docker.com/compose/install/) and [JDK 1.8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html). If you are using Windows Home, you have to install Docker Toolbox](https://docs.docker.com/toolbox/toolbox_install_windows/) instead of docker, as it does not support Windows Home.
+Please install [docker](https://www.docker.com/get-started) including [docker-compose](https://docs.docker.com/compose/install/) and [JDK 1.8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html). If you are using Windows Home, you have to install [Docker Toolbox](https://docs.docker.com/toolbox/toolbox_install_windows/) instead of docker, as it does not support Windows Home.
 
 ## Setup
 
