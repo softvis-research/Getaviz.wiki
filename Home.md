@@ -11,6 +11,8 @@
 ## Funding
 * [Google Summer of Code 2018](../wiki/GSoC-Ideas-2018)
 * [Google Summer of Code 2019](../wiki/GSoC-Ideas-2019)
+* [Google Seison of Docs 2019](../wiki/GSoD-Ideas-2019)
+
 
 ## Documentation Generator (deprecated)
 * [Overview](../wiki/Generator%20Overview)
