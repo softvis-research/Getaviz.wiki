@@ -1,22 +1,24 @@
-# User Documentation Getaviz
+# Documentation
+## Users
 * [Installation](../wiki/Installation)
 * [Usage](../wiki/Usage)
 * [Settings](../wiki/Settings)
 
-# Documentation for Developers
+## Developers
 
-## Documentation UI
+## UI
 * [Migration to A-Frame](../wiki/Migration-to-A-Frame)
 
-## Funding
-* [Google Summer of Code 2018](../wiki/GSoC-Ideas-2018)
-* [Google Summer of Code 2019](../wiki/GSoC-Ideas-2019)
-* [Google Seison of Docs 2019](../wiki/GSoD-Ideas-2019)
-
-
-## Documentation Generator (deprecated)
+## Generator (deprecated)
 * [Overview](../wiki/Generator%20Overview)
 * [Generation Process](../wiki/Generation%20Process)
 * [Settings](../wiki/Settings-Generator)
 * [Maven](../wiki/Maven)
 * [Testing Process](../wiki/Testing%20Process%20Generator)
+
+# Funding
+* [Google Summer of Code 2018](../wiki/GSoC-Ideas-2018)
+* [Google Summer of Code 2019](../wiki/GSoC-Ideas-2019)
+* [Google Seison of Docs 2019](../wiki/GSoD-Ideas-2019)
+
+
