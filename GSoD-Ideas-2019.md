@@ -1,7 +1,5 @@
 # About Google Season of Docs
-This documents provides an overview of ideas for projects from [Google Season of Docs 2019](https://developers.google.com/season-of-docs/). Getaviz is a very heterogenous project, containing different components which use completely different technologies. The keywords will help you to find a project you are interested in, so you can work with the technologies you are enthousiastic about. Further, the focus of most projects can be shifted a bit according to your interests. Just talk to us! The following list gives you an overview which technologies we use in Getaviz: 
-
-Please make sure to inform yourself about Getaviz and software visualization in general before applying. Have a look at our online demo and publications. Both is linked in the [README](https://github.com/softvis-research/Getaviz/blob/master/README.md) of this project.
+This documents provides an overview of ideas for projects from [Google Season of Docs 2019](https://developers.google.com/season-of-docs/). Getaviz is a very heterogenous project, containing different components which use completely different technologies. Please make sure to inform yourself about Getaviz and software visualization in general before applying. Have a look at our online demo and publications. Both is linked in the [README](https://github.com/softvis-research/Getaviz/blob/master/README.md) of this project.
 
 # Projects
 
