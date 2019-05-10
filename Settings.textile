@@ -308,23 +308,8 @@ This pages describes the available configuration options for generating visualiz
         <td></td>
     </tr>
     <tr>
-        <td>rd.method_factor</td>
-        <td><b>1.0</b> | <i>Double</i></td>
-        <td></td>
-    </tr>
-    <tr>
         <td>rd.height</td>
         <td><b>1.0</b> | <i>Double</i></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>rd.height_boost</td>
-        <td><b>8.0</b> | <i>Double</i></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>rd.height_multiplicator</td>
-        <td><b>50.0</b> | <i>Double</i></td>
         <td></td>
     </tr>
     <tr>
@@ -333,15 +318,9 @@ This pages describes the available configuration options for generating visualiz
         <td></td>
     </tr>
     <tr>
-        <td>rd.ring_width_md</td>
-        <td><b>0</b> | <i>Double</i></td>
-        <td>Sets the ring width of the method disks. Only relevant if disk of type FAMIX.Method exist</td>
-    </tr>
-
-    <tr>
         <td>rd.ring_width_ad</td>
         <td><b>0</b> | <i>Double</i></td>
-        <td>Equally to rd.ring_width_md but for attribute disks</td>
+        <td></td>
     </tr>
     <tr>
         <td>rd.min_area</td>
