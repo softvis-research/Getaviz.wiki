@@ -4,7 +4,7 @@ Please install [docker](https://www.docker.com/get-started) including [docker-co
 
 ## Setup
 
-Navigate to the root directory of the repostiroy and run `docker-compose up`. Once the process is finished, the   different components of Getaviz can be called at the following addresses:
+Navigate to the root directory of this repository and run `docker-compose up`. Once the process is finished, the   different components of Getaviz can be called at the following addresses:
 * UI: http://localhost:8082/ui/index.php
 * Evaluation Server: http://localhost:8081
 
