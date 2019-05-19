@@ -5,6 +5,7 @@
 * [Settings](../wiki/Settings)
 
 ## Developers
+* [Local Development](../wiki/Local%20Development)
 
 ## UI
 * [Migration to A-Frame](../wiki/Migration-to-A-Frame)
