@@ -1,5 +1,6 @@
-Follow these steps to prepare your local environment for the development of Getaviz. If you are using Windows Home please read the notes below.
+**This side is under construction and incomplete. If something doesn't work, chances are good the mistake isn't yours. If you encounter any problems, please open an issue and we'll have a look at it.**
 
+Follow these steps to prepare your local environment for the development of Getaviz. Currently, they do not work for Windows Home. 
 
 # Docker Settings
 1. Install [maven](https://maven.apache.org/)
@@ -13,4 +14,4 @@ You can now make changes to the user interface that will be applied immediately 
 After you make changes to the generator you have to run `mvn package` (or use the preconfigured `Build Generator` Eclipse configuration). Then your changes will be applied when starting the generator through http://localhost:8083/
 
 # General Hints
-* When you just need the generator and the ui you can safely uncomment the `db` service and the `eval` service from `docker-compose.yml`. This will increase the starting time of the containers.
+* When you just need the generator and the ui you can safely uncomment the `db` service and the `eval` service from `docker-compose.yml`. This will reduce the starting time of the containers.
