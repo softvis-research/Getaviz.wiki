@@ -19,4 +19,4 @@ After you make changes to the generator you have to run `mvn package` (or use th
 You can now make changes to the user interface that will be applied immediately when accessing http://localhost:8082/ui/index.php
 
 # General Hints
-* When you just need the generator and the ui you can safely uncomment the `db` service and the `eval` service from `docker-compose.yml`. This will reduce the starting time of the containers.
+* When you just need the generator and the ui you can safely comment out the `db` service and the `eval` service from `docker-compose.yml`. This will reduce the starting time of the containers.
