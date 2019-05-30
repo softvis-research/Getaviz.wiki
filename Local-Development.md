@@ -14,7 +14,9 @@ After you make changes to the generator you have to run `mvn package` (or use th
 # UI Development
 1. Run `docker-compose down` in the root directory to stop all Getaviz containers.
 2. Open the file `docker-compose.yml` in the root directory and uncomment all lines marked with `uncomment only for ui development`. This will mount the local files into the respective container. This means that not all containers have to be rebuilt after local changes have been made.
-3. Run `docker-compose up` to start the containers again
+4. Install [Node.js](https://nodejs.org/en/)
+5. Run `npm install` in the ui directory
+6. Run `docker-compose up` from the root directory to start the containers again
 
 You can now make changes to the user interface that will be applied immediately when accessing http://localhost:8082/ui/index.php
 
