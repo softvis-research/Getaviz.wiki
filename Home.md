@@ -7,8 +7,9 @@
 ## Developers
 * [Local Development](../wiki/Local%20Development)
 
-## UI
+### UI
 * [Migration to A-Frame](../wiki/Migration-to-A-Frame)
+* [Architecture](../wiki/Architecture%20UI)
 
 ## Generator (deprecated)
 * [Overview](../wiki/Generator%20Overview)
