@@ -19,6 +19,7 @@ TODO
 # Funding
 * [Google Summer of Code 2018](../wiki/GSoC-Ideas-2018)
 * [Google Summer of Code 2019](../wiki/GSoC-Ideas-2019)
+* [Google Summer of Code 2020](../wiki/GSoC-Ideas-2020)
 * [Google Season of Docs 2019](../wiki/GSoD-Ideas-2019)
 
 ## Generator (deprecated)
