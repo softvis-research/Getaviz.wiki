@@ -6,6 +6,7 @@
 
 ## Developers
 * [Local Development](../wiki/Local%20Development)
+* [Ubiquitous Language](../wiki/Ubiquitous%20Language)
 
 ### UI
 * [Migration to A-Frame](../wiki/Migration-to-A-Frame)
