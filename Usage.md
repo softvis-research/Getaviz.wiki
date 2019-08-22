@@ -1,6 +1,6 @@
 This scenario describes how to visualize a Java application with Getaviz. Make sure you have successfully finished the [Installation](../wiki/Installation) guide.
 
-## Generating a visualization from the User Interface (Linux)
+## Generating a visualization from the User Interface
 
 1. Go to the http://localhost:8082/ui/index.php. You see a small Recursive Disk visualization that is shipped together with Getaviz.
 
@@ -10,7 +10,7 @@ This scenario describes how to visualize a Java application with Getaviz. Make s
 
 4. Please wait, depending on your machine and the size of the system the generation process can take several minutes. Once the generation is finished you will be redirected automatically to the user interface to work with the visualization.
 
-## Generating a visualization manually (all platforms)
+## Generating a visualization manually
 
 1. Follow these steps described [here](../wiki/Local%20Development) to prepare your local environment for the development of Getaviz
 2. The file `settings.properties` in the directory `generator2/org.getaviz.generator` configures the generation process. The configuration options are described [here](Settings). Add `http://central.maven.org/maven2/com/android/tools/build/gradle/0.1/gradle-0.1.jar` to the option `input.files`
