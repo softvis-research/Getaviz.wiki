@@ -14,8 +14,8 @@ This scenario describes how to visualize a Java application with Getaviz. Make s
 
 1. Follow these steps described [here](../wiki/Local%20Development) to prepare your local environment for the development of Getaviz
 2. The file `settings.properties` in the directory `generator2/org.getaviz.generator` configures the generation process. The configuration options are described [here](Settings). Add `http://central.maven.org/maven2/com/android/tools/build/gradle/0.1/gradle-0.1.jar` to the option `input.files`
-3. Set `output.path` to `/var/lib/jetty/output/`
-4. Go to http://localhost:8083 to start the generation process. The output directory is `generator2/output`
+3. Go to http://localhost:8083 to start the generation process. 
+4. The files are generated to `/var/lib/jetty/data-gen/default/` in the backend container.
 
 <!--
 ## Preparing the user interface
