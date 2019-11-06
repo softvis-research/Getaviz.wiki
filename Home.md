@@ -11,6 +11,7 @@
 ### UI
 * [Migration to A-Frame](../wiki/Migration-to-A-Frame)
 * [Architecture](../wiki/Architecture%20UI)
+* [Human Interface Guidelines](../wiki/Human%20Interface%20Guidelines)
 
 ### Generator2
 TODO
