@@ -9,5 +9,4 @@
 * **UI**
   * [Migration to A-Frame](../wiki/Migration-to-A-Frame)
   * [Architecture](../wiki/Architecture%20UI)
-  <!--* [Visualize a Ruby Application](../wiki/Visualize-a-Ruby-Application)-->
-  <!--* [Start Evaluation Server](../wiki/Start-Evaluation-Server)-->
+  * [Human Interface Guidelines](../wiki/Human%20Interface%20Guidelines)
