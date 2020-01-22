@@ -61,42 +61,6 @@ Currently the Ruby behaviour parser of Getaviz needs the instrumentation of the 
 Experience with at least one high-level language, e.g. Ruby or Java.
 * **Mentor:** Jan Schilbach [jan.schilbach(at)uni-leipzig.de]
 
-## Generator
-
-
-### Performance A-Frame
-* **Brief explanation**  
-Last year we added support for A-Frame as visualization framework. However, the performance of these visualization is still unsatisfactory. The problem is most likely, that the generated visualizations need too many drawcalls. The goal of this topic is to improve the performance of these visualizations. _BufferedGeometry_ and _instancing_ might be suitable approaches, but further research of you is required.
-
-* **Expected results**
-  * Improved implementation of the current A-Frame generation step
-  * Even very big models can be used without performance problems
-
-* **Involved Technologies:** Java, A-Frame
-* **Knowledge Prerequisite**  
-This project is suited for beginners. Experience with at least one high-level language, e.g. Java or C++. Experience with A-Frame is not necessary.
-* **Mentor:** David Baum [david.baum(at)uni-leipzig.de]
-
-### Visualization metaphors
-* **Brief explanation**  
- Currently, many software visualization metaphors are proposed in the scientific community. But most of them never get implemented or only in limited prototypes. We'd like to change that and implement as many existing visualizations in Getaviz as possible. Some suggestions:  
-  * [Hierarchy based Visualization of Large Software Structures](http://kops.uni-konstanz.de/bitstream/handle/123456789/6089/Hierarchy_based_3D_Visualization_of_poster.pdf?sequence=2&isAllowed=y)
-  * [Radial Layout with bundled edges](http://www.aviz.fr/wiki/uploads/Teaching2014/bundles_infovis.pdf)
-  * [VisGi](http://www.computer.org/csdl/proceedings/vissoft/2013/9999/00/06650522.pdf)
-  * … and many more
-
-* **Expected results**  
-  * Reimplement one or more visualizations metaphors in A-Frame
-  * Implement test cases
-  * Visualization should be fully compitable with our user interface
-
-* **Involved Technologies:** Java, A-Frame
-* **Knowledge Prerequisite**  
-Experience with at least one high-level language, e.g. Java or C++. Experience with A-Frame is not necessary. 
-Please be aware, that the difficulty highly depends on the selected visualization metaphors. For some visualizations it might be necessary to design visual components, such as an island or a building. For other visualizations it might be necessary to (re)implement layout algorithms. For other visualizations none of this is necessary. If you are unsure about the visualizations to select, please contact me. If you are mainly interested in designing visual objects but not into hard programming, we might find a solution too.
-
-* **Mentor:** David Baum [david.baum(at)uni-leipzig.de]
-
 ## User Interface
 
 ### Circle of related elements 
