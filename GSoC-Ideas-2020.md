@@ -16,7 +16,7 @@ Please make sure to inform yourself about Getaviz and software visualization in 
 
 **Visualization frameworks:** [A-Frame](https://aframe.io/), [x3d](http://www.web3d.org/x3d/what-x3d), [x3dom](https://www.x3dom.org/), [d3](https://d3js.org/)
 
-**Programming languages:** [Java](https://www.java.com/de/), [Ruby](https://www.ruby-lang.org/), [JavaScript](https://www.javascript.com/), [Xtext](https://www.eclipse.org/Xtext/), [Xtend](https://www.eclipse.org/xtend/)
+**Programming languages:** [Java](https://www.java.com/de/), [Ruby](https://www.ruby-lang.org/), [JavaScript](https://www.javascript.com/)
 
 **Frameworks and tools:** [react](https://reactjs.org/), [Ruby on Rails](http://rubyonrails.org/), [jQAssistant](https://jqassistant.org/), [neo4j](https://neo4j.com/)
  
@@ -155,7 +155,7 @@ Our visualizations are generated in A-Frame at the moment and can be viewed via 
 * **Expected results**
 The visualization should be depicted properly using the features of AR. It should be possible to navigae somehow and some basic interaction concepts should be implemented, e.g., search bar, filtering elements, highlighting elements
 
-* **Involved Technologies:** Java, Xtend, A-Frame, Microsoft HoloLens
+* **Involved Technologies:** Java, A-Frame, Microsoft HoloLens
 * **Knowledge Prerequisite**  
 Experience with JavaScript. Experience with A-Frame or AR is not necessary.
 
