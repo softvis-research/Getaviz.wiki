@@ -23,27 +23,6 @@ Please make sure to inform yourself about Getaviz and software visualization in 
 # Projects
 
 ## Extraction
-### Scanner plugin for jQAssistant
-* **Brief explanation**   
- [jQAssistant](https://jqassistant.org/) is an open source tool for scanning software artifacts. The scanned software artifacts are stored as a graph in a [neo4j](https://neo4j.com/) database and serve as a data basis for analyses and visualizations with [Getaviz](https://github.com/softvis-research/Getaviz) or the [jQA-dashboard](https://github.com/softvis-research/jqa-dashboard). There are scanners for different programming languages or data sources, for example [Java source code](https://github.com/softvis-research/jqa-javasrc-plugin), [Java bytecode](https://github.com/buschmais/jqa-java-plugin), [PHP source code](https://github.com/softvis-research/jqa-php-plugin), [Github issues](https://github.com/softvis-research/jqa-githubissues-plugin), [stack traces](https://github.com/softvis-research/jqa-kieker-plugin) and [others](https://www.wifa.uni-leipzig.de/iwi/se/lehre/wissenschaftliche-arbeiten-details/article/jqassistant-implementierung-eines-scanner-plugins.html).  In order to support further programming languages and data sources, a scanner for jQAssistant has to be developed. A graph model is designed and the parsed/read data is mapped to it. The scanner is implemented in Java similar to this [tutorial](https://101.jqassistant.org/implementation-of-a-scanner-plugin/index.html). This project can be assigned to several students where each student works on one scanner.
-
-* **Expected results**  
-  * The goal of this project is to implement a scanner for one of the following programming languages or data sources that stores the information in a neo4j database.
-     * [Jira](https://de.atlassian.com/software/jira)
-     * JavaScript (runtime behavior)
-     * Python
-     * .NET (C# and Visual Basic)
-     * Ruby
-     * [ReqIF](https://en.wikipedia.org/wiki/Requirements_Interchange_Format)
-     * Your suggestion!
-  * It is *not* the primary goal to develop an own parser or tracer. It is much better to use existing tools and adapt them to produce the required output.
-
-* **Involved Technologies:** Java, jQAssistant, neo4j
-
-* **Knowledge Prerequisite**  
-You should already have some experience with Java and the chosen software artifact. With this project you can deepen your knowledge and get in touch with almost every aspect of the software artifact.
-
-* **Mentor:** Richard Müller [rmueller(at)wifa.uni-leipzig.de]
 
 ### Facilitation of Ruby Parsing
 * **Brief explanation**  
