@@ -7,6 +7,39 @@ We don't provide a special template for your application. But please make sure t
 
 Besides that, your application should contain a project plan, consisting of tasks and milestones. Please make sure that your project plan is coordinated with your mentor. If you have any question, feel free to ask! Just write at softvis(at)uni-leipzig.de or open an issue. Anyway, please make sure to talk to your potential mentor before applying!
 
+# Proposal Template
+We provide this template for your application. If you have any question, feel free to ask! Just write at softvis(at)uni-leipzig.de or open an issue. Anyway, please make sure to talk to your potential mentor before applying.
+
+## Basic Details
+* Full Name
+* Location & Time Zone
+* Education
+* Email & Github Username
+* Skype Username
+* WWW / Blog
+* Resume
+
+## Statement of Motivation
+* What is your motivation for participating in Google Summer of Code?
+* Why this project idea?
+* What are your expectations from us during and after successful completion of the program?
+* What are you hoping to learn?
+
+## Experiences
+* What kind of projects have you worked on in the past? What technologies did you use?
+* What is your experience with regard to programming languages/frameworks?
+* Are you part of an open source community?
+
+## Project Details
+* Detailed description of the project idea.
+* Use flowcharts, diagrams and mocks as much as possible.
+* Think about various tests that you will have to write.
+* Mention your deliverables.
+
+## Project Schedule
+* Include a weekly timeline for your project from when the coding period begins to the end of the program including tasks and deliverables. If you are planning to go on a vacation or will be off-the-grid for a few days, then mention those in the timeline.
+* Also, discuss your plans after GSoC period ends. Do you plan to continue working on the project after GSoC ends? What steps will you take to ensure that knowledge transfer to new contributors is easy?
+
 # About Google Summer of Code
 This documents provides an overview over ideas for projects from [Google Summer of Code 2020](https://summerofcode.withgoogle.com/). Every idea consists of a list of keywords representing the technologies you are most likely will get in touch with during the project. This does not mean you already have to be familiar with them, preconditions are listed separately. Getaviz is a very heterogenous project, containing different components which uses completely different technologies. The keywords will help you to find a project you are interested in, so you can work with the technologies you are enthousiastic about! Further, the focus of most projects can be shifted a bit according to your interests. Just talk to us! The following list gives you an overview which technologies we use in Getaviz: 
 
