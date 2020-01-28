@@ -193,12 +193,13 @@ This is a very chellenging and explorative project! You should have experience w
 The [jQA-dashboard](https://github.com/softvis-research/jqa-dashboard) supports software project managers in decision making. Its data source is an existing [neo4j](https://neo4j.com/) database with structural, behavioral, and evolutionary information of a software project. The dashboard consists of interactive react components where each component supports a certain task, for example hotspot, ownership, or test coverage analysis. Currently, the supported visualizations and queries are hard-coded, but the latter can be adapted locally by a user (expert mode toggle). This configurability strongly meets the needs of users and should be extended. 
 
 * **Expected results**
-  * First, the dashboard should be extended to enable the user-defined configuration and generation of custom visualizations (see also [GitHub Issue #5](https://github.com/softvis-research/jqa-dashboard/issues/5)). Second, it should be possible to share these visualizations with other users. Hence, the following features should be supported by the wizard:
-	* Choose relevant data to be visualized (this step results in a cypher query)
-	* Choose a visualization template (table, pie chart, treemap, etc.)
-	* Generate the visualization
-	* Name and describe the visualization
-	* Share the visualization
+
+  First, the dashboard should be extended to enable the user-defined configuration and generation of custom visualizations (see also [GitHub Issue #5](https://github.com/softvis-research/jqa-dashboard/issues/5)). Second, it should be possible to share these visualizations with other users. Hence, the following features should be supported by the wizard:
+   * Choose relevant data to be visualized (this step results in a cypher query)
+   * Choose a visualization template (table, pie chart, treemap, etc.)
+   * Generate the visualization
+   * Name and describe the visualization
+   * Share the visualization
 
 * **Involved Technologies:** JavaScript, react, d3, neo4j
 
