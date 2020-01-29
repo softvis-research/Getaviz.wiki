@@ -47,7 +47,7 @@ Please make sure to inform yourself about Getaviz and software visualization in 
 
 **Hardware:** [HTC Vive](https://www.vive.com), [Oculus Rift](https://www.oculus.com/rift/), [Microsoft HoloLens](https://www.microsoft.com/en-us/hololens)
 
-**Visualization frameworks:** [A-Frame](https://aframe.io/), [x3d](http://www.web3d.org/x3d/what-x3d), [x3dom](https://www.x3dom.org/), [d3](https://d3js.org/)
+**Visualization frameworks:** [A-Frame](https://aframe.io/), [d3](https://d3js.org/)
 
 **Programming languages:** [Java](https://www.java.com/de/), [Ruby](https://www.ruby-lang.org/), [JavaScript](https://www.javascript.com/)
 
