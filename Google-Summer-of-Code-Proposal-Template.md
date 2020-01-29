@@ -2,15 +2,14 @@ We provide the following template for your application. Please make sure that yo
 
 ## Basic Details
 * Full Name
-* Location & Time Zone
-* Education
-* Email & Github Username
-* Skype Username
-* WWW / Blog
-* Resume
+* Location & time zone
+* Contact information (mail & Skype)
+* Github Username
+* WWW / Blog (if any)
+* Short Resume/CV including education
 
 ## Statement of Motivation
-* What is your motivation for participating in Google Summer of Code?
+<!--* What is your motivation for participating in Google Summer of Code?-->
 * Why this project idea?
 * What are your expectations from us during and after successful completion of the program?
 * What are you hoping to learn?
@@ -22,7 +21,7 @@ We provide the following template for your application. Please make sure that yo
 
 ## Project Details
 * Detailed description of the project idea.
-* Use flowcharts, diagrams and mocks as much as possible.
+* Use flowcharts, diagrams, and mocks whenever appropriate
 * Think about various tests that you will have to write.
 * Mention your deliverables.
 
