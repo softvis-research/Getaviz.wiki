@@ -1,4 +1,4 @@
-We provide the following template for your application. If you have any question, feel free to ask! Just write at softvis(at)uni-leipzig.de or open an issue. Anyway, please make sure that you coordinate your project details and schedule with your potential mentor before submitting the proposal.
+We provide the following template for your application. Please make sure that you coordinate your project details and schedule with your potential mentor before submitting the proposal.
 
 ## Basic Details
 * Full Name
