@@ -19,12 +19,12 @@
 
 # Archive
 **Attenten: The following pages are out of date/deprecated**.
-## Funding (out of date)
+#### Funding (out of date)
 * [Google Summer of Code 2019](../wiki/GSoC-Ideas-2019)
 * [Google Summer of Code 2018](../wiki/GSoC-Ideas-2018)
 * [Google Season of Docs 2019](../wiki/GSoD-Ideas-2019)
 
-## Generator (deprecated)
+#### Generator (deprecated)
 * [Overview](../wiki/Generator%20Overview)
 * [Generation Process](../wiki/Generation%20Process)
 * [Settings](../wiki/Settings-Generator)
