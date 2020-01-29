@@ -13,15 +13,15 @@
 * [Migration to A-Frame](../wiki/Migration-to-A-Frame)
 * [Architecture](../wiki/Architecture%20UI)
 
-### Generator2
-TODO
-### Evaluation Server
-TODO
+# Google Summer of Code
+* [Ideas and Overview](../wiki/GSoC-Ideas-2020)
+* [Proposal Template](../wiki/GSoC-Template-2020)
 
-# Funding
-* [Google Summer of Code 2018](../wiki/GSoC-Ideas-2018)
+# Archive
+**Attenten: The following pages are out of date/deprecated**.
+## Funding (out of date)
 * [Google Summer of Code 2019](../wiki/GSoC-Ideas-2019)
-* [Google Summer of Code 2020](../wiki/GSoC-Ideas-2020)
+* [Google Summer of Code 2018](../wiki/GSoC-Ideas-2018)
 * [Google Season of Docs 2019](../wiki/GSoD-Ideas-2019)
 
 ## Generator (deprecated)
@@ -30,5 +30,3 @@ TODO
 * [Settings](../wiki/Settings-Generator)
 * [Maven](../wiki/Maven)
 * [Testing Process](../wiki/Testing%20Process%20Generator)
-
-
