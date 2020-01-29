@@ -10,3 +10,6 @@
 * **UI**
   * [Migration to A-Frame](../wiki/Migration-to-A-Frame)
   * [Architecture](../wiki/Architecture%20UI)
+* **GSoC**
+  * [Project Ideas](../wiki/GSoC-Ideas-2020)
+  * [Proposal Template](../wiki/Google-Summer-of-Code-Proposal-Template)
