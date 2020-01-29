@@ -1,5 +1,5 @@
 # Overview
-This documents provides an overview over application instructions and project ideas for [Google Summer of Code 2020](https://summerofcode.withgoogle.com/). First, please make sure to inform yourself about [Getaviz](https://github.com/softvis-research/Getaviz), the [jQA-dashboard](https://github.com/softvis-research/jqa-dashboard), and software visualization in general before applying. Have a look at our online demo and publications. Both are linked in the corresponding READMEs of the projects. If you have any question, feel free to ask one of the mentors or open an issue.
+This documents provides an overview over application instructions and project ideas for [Google Summer of Code 2020](https://summerofcode.withgoogle.com/). First, please make sure to inform yourself about [Getaviz](https://github.com/softvis-research/Getaviz), the [jQA-dashboard](https://github.com/softvis-research/jqa-dashboard), and software visualization in general before applying. Have a look at our online demos and publications. Both are linked in the corresponding READMEs of the projects. If you have any question, feel free to ask one of the mentors or open an issue.
 
 **Important:** Your proposal should follow our [proposal template](https://github.com/softvis-research/Getaviz/wiki/Google-Summer-of-Code-Proposal-Template) and provide all the required information. 
 
