@@ -1,11 +1,9 @@
-# Application Instructions
+# Overview
+This documents provides an overview over application instructions and project ideas for [Google Summer of Code 2020](https://summerofcode.withgoogle.com/). First, please make sure to inform yourself about Getaviz and software visualization in general before applying. Have a look at our online demo and publications. Both is linked in the [README](https://github.com/softvis-research/Getaviz/blob/master/README.md) of this project. If you have any question, feel free to ask one of the mentorse or open an issue.
 
-Please make sure that your project plan is coordinated with your mentor. If you have any question, feel free to ask! Just write at softvis(at)uni-leipzig.de or open an issue. Anyway, please make sure to talk to your potential mentor before applying!
+**Important:** Your proposal should follow our [proposal template](https://github.com/softvis-research/Getaviz/wiki/Google-Summer-of-Code-Proposal-Template) and provided all the required information. 
 
-# About Google Summer of Code
-This documents provides an overview over ideas for projects from [Google Summer of Code 2020](https://summerofcode.withgoogle.com/). Every idea consists of a list of keywords representing the technologies you are most likely will get in touch with during the project. This does not mean you already have to be familiar with them, preconditions are listed separately. Getaviz is a very heterogenous project, containing different components which uses completely different technologies. The keywords will help you to find a project you are interested in, so you can work with the technologies you are enthousiastic about! Further, the focus of most projects can be shifted a bit according to your interests. Just talk to us! The following list gives you an overview which technologies we use in Getaviz: 
-
-Please make sure to inform yourself about Getaviz and software visualization in general before applying. Have a look at our online demo and publications. Both is linked in the [README](https://github.com/softvis-research/Getaviz/blob/master/README.md) of this project.
+Every project idea listed below consists of a list of keywords representing the technologies you are most likely will get in touch with during the project. This does not mean you already have to be familiar with them, preconditions are listed separately. Getaviz is a very heterogenous project, containing different components which uses completely different technologies. The keywords will help you to find a project you are interested in, so you can work with the technologies you are enthousiastic about! Further, the focus of most projects can be shifted a bit according to your interests. Just talk to us! The following list gives you an overview which technologies we use in Getaviz: 
 
 **Hardware:** [HTC Vive](https://www.vive.com), [Oculus Rift](https://www.oculus.com/rift/), [Microsoft HoloLens](https://www.microsoft.com/en-us/hololens)
 
@@ -14,7 +12,7 @@ Please make sure to inform yourself about Getaviz and software visualization in 
 **Programming languages:** [Java](https://www.java.com/de/), [Ruby](https://www.ruby-lang.org/), [JavaScript](https://www.javascript.com/)
 
 **Frameworks and tools:** [react](https://reactjs.org/), [Ruby on Rails](http://rubyonrails.org/), [jQAssistant](https://jqassistant.org/), [neo4j](https://neo4j.com/)
- 
+
 # Projects
 
 ## Extraction
@@ -35,7 +33,7 @@ Currently the Ruby behaviour parser of Getaviz needs the instrumentation of the 
 Experience with at least one high-level language, e.g. Ruby or Java.
 * **Mentor:** Jan Schilbach [jan.schilbach(at)uni-leipzig.de]
 
-## User Interface
+## User Interface and Visualization
 
 ### Circle of related elements 
 * **Brief explanation**  
@@ -147,8 +145,6 @@ Implementation of a basic interaction (search bar, filter elements, highlight el
 This is a very chellenging and explorative project! You should have experience with Java Script. It is very important that you are creative and bring in your own ideas, but also that you are willing to dive into new technologies and try out different solution approaches.
 
 * **Mentor:** David Baum [david.baum(at)uni-leipzig.de]
-
-## Visualization
 
 ### Visualization Wizard
 * **Brief explanation**  
