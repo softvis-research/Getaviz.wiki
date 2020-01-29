@@ -35,6 +35,31 @@ Experience with at least one high-level language, e.g. Ruby or Java.
 
 ## User Interface and Visualization
 
+### Visualization Wizard
+* **Brief explanation**  
+The [jQA-dashboard](https://github.com/softvis-research/jqa-dashboard) supports software project managers in decision making. Its data source is an existing [neo4j](https://neo4j.com/) database with structural, behavioral, and evolutionary information of a software project. The dashboard consists of interactive react components where each component supports a certain task, for example hotspot, ownership, or test coverage analysis. Currently, the supported visualizations and queries are hard-coded, but the latter can be adapted locally by a user (expert mode toggle). This configurability strongly meets the needs of users and should be extended. 
+
+* **Expected results**
+
+  First, the dashboard should be extended to enable the user-defined configuration and generation of custom visualizations (see also [GitHub Issue #5](https://github.com/softvis-research/jqa-dashboard/issues/5)). Second, it should be possible to share these visualizations with other users. Hence, the following features should be supported by the wizard:
+   * Choose relevant data to be visualized (this step results in a cypher query)
+   * Choose a visualization template (table, pie chart, treemap, etc.)
+   * Generate the visualization
+   * Name and describe the visualization
+   * Share the visualization
+
+* **Involved Technologies:** JavaScript, react, d3, neo4j
+
+* **Knowledge Prerequisite**  
+The challenge in this project is to design a suitable architecture and to implement it with react and JavaScript. As you will have to write JavaScript and react code you should already be familiar with JavaScript or react, ideally with both. Experiences with d3 and/or neo4j cypher queries are not necessary, but helpful. It is important that you are willing to learning and want to dive into new technologies.
+
+* **First steps**
+  * Read this publication [Towards an Open Source Stack to Create a Unified Data Source for Software Analysis and Visualization](https://www.researchgate.net/publication/328282991_Towards_an_Open_Source_Stack_to_Create_a_Unified_Data_Source_for_Software_Analysis_and_Visualization) to get some background.
+  * Explore the [online demo](http://139.18.211.212:3000/#/dashboard) of the dashboard.
+  * Build the [jQA-dashboard](https://github.com/softvis-research/jqa-dashboard).
+
+* **Mentor:** Richard Müller [rmueller(at)wifa.uni-leipzig.de]
+
 ### Circle of related elements 
 * **Brief explanation**  
 In software visualizations the relations between the elements are a critical part in task solving.
@@ -145,31 +170,6 @@ Implementation of a basic interaction (search bar, filter elements, highlight el
 This is a very chellenging and explorative project! You should have experience with Java Script. It is very important that you are creative and bring in your own ideas, but also that you are willing to dive into new technologies and try out different solution approaches.
 
 * **Mentor:** David Baum [david.baum(at)uni-leipzig.de]
-
-### Visualization Wizard
-* **Brief explanation**  
-The [jQA-dashboard](https://github.com/softvis-research/jqa-dashboard) supports software project managers in decision making. Its data source is an existing [neo4j](https://neo4j.com/) database with structural, behavioral, and evolutionary information of a software project. The dashboard consists of interactive react components where each component supports a certain task, for example hotspot, ownership, or test coverage analysis. Currently, the supported visualizations and queries are hard-coded, but the latter can be adapted locally by a user (expert mode toggle). This configurability strongly meets the needs of users and should be extended. 
-
-* **Expected results**
-
-  First, the dashboard should be extended to enable the user-defined configuration and generation of custom visualizations (see also [GitHub Issue #5](https://github.com/softvis-research/jqa-dashboard/issues/5)). Second, it should be possible to share these visualizations with other users. Hence, the following features should be supported by the wizard:
-   * Choose relevant data to be visualized (this step results in a cypher query)
-   * Choose a visualization template (table, pie chart, treemap, etc.)
-   * Generate the visualization
-   * Name and describe the visualization
-   * Share the visualization
-
-* **Involved Technologies:** JavaScript, react, d3, neo4j
-
-* **Knowledge Prerequisite**  
-The challenge in this project is to design a suitable architecture and to implement it with react and JavaScript. As you will have to write JavaScript and react code you should already be familiar with JavaScript or react, ideally with both. Experiences with d3 and/or neo4j cypher queries are not necessary, but helpful. It is important that you are willing to learning and want to dive into new technologies.
-
-* **First steps**
-  * Read this publication [Towards an Open Source Stack to Create a Unified Data Source for Software Analysis and Visualization](https://www.researchgate.net/publication/328282991_Towards_an_Open_Source_Stack_to_Create_a_Unified_Data_Source_for_Software_Analysis_and_Visualization) to get some background.
-  * Explore the [online demo](http://139.18.211.212:3000/#/dashboard) of the dashboard.
-  * Build the [jQA-dashboard](https://github.com/softvis-research/jqa-dashboard).
-
-* **Mentor:** Richard Müller [rmueller(at)wifa.uni-leipzig.de]
 
 ## Evaluation Server
 
