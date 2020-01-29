@@ -7,7 +7,7 @@
   * [Local Development](../wiki/Local%20Development)
   * [Ubiquitous Language](../wiki/Ubiquitous%20Language)
   * [Human Interface Guidelines](../wiki/Human%20Interface%20Guidelines)
-* **UI**
+* **User Interface**
   * [Migration to A-Frame](../wiki/Migration-to-A-Frame)
   * [Architecture](../wiki/Architecture%20UI)
 * **GSoC**
