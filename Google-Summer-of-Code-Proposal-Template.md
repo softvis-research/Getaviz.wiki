@@ -20,10 +20,10 @@ We provide the following template for your application. Please make sure that yo
 * Are you part of an open source community?
 
 ## Project Details
-* Detailed description of the project idea.
+* Detailed description of the project idea
+* Mention your deliverables
 * Use flowcharts, diagrams, and mocks whenever appropriate
-* Think about various tests that you will have to write.
-* Mention your deliverables.
+<!--* Think about various tests that you will have to write.-->
 
 ## Project Schedule
 * Include a weekly timeline for your project from when the coding period begins to the end of the program including tasks and deliverables. If you are planning to go on a vacation or will be off-the-grid for a few days, then mention those in the timeline.
