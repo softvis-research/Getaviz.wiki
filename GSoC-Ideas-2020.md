@@ -5,13 +5,13 @@ This document provides an overview of application instructions and project ideas
 
 Every project idea listed below consists of a list of keywords representing the technologies you are most likely will get in touch with during the project. This does not mean you already have to be familiar with them, preconditions are listed separately. Getaviz is a very heterogenous project, containing different components which uses completely different technologies. The keywords will help you to find a project you are interested in, so you can work with the technologies you are enthousiastic about! Further, the focus of most projects can be shifted a bit according to your interests. Just talk to us! The following list gives you an overview which technologies we use in Getaviz: 
 
-**Hardware:** [HTC Vive](https://www.vive.com), [Oculus Rift](https://www.oculus.com/rift/), [Microsoft HoloLens](https://www.microsoft.com/en-us/hololens)
+**Hardware:** [Microsoft HoloLens](https://www.microsoft.com/en-us/hololens), [HTC Vive](https://www.vive.com), [Oculus Rift](https://www.oculus.com/rift/)
 
 **Visualization frameworks:** [A-Frame](https://aframe.io/), [d3](https://d3js.org/)
 
-**Programming languages:** [Java](https://www.java.com/de/), [Ruby](https://www.ruby-lang.org/), [JavaScript](https://www.javascript.com/)
+**Programming languages:** [Java](https://www.java.com/de/), [JavaScript](https://www.javascript.com/), [Ruby](https://www.ruby-lang.org/)
 
-**Frameworks and tools:** [react](https://reactjs.org/), [Ruby on Rails](http://rubyonrails.org/), [jQAssistant](https://jqassistant.org/), [neo4j](https://neo4j.com/)
+**Frameworks and tools:** [react](https://reactjs.org/), [neo4j](https://neo4j.com/), [Ruby on Rails](http://rubyonrails.org/),  [jQAssistant](https://jqassistant.org/)
 
 # Projects
 
