@@ -171,18 +171,17 @@ This is a very chellenging and explorative project! You should have experience w
 
 * **Mentor:** David Baum [david.baum(at)uni-leipzig.de]
 
-## Evaluation Server
+### A-Frame Animation Framework
 
-### Interaction Tracking
 * **Brief explanation**  
-The evaluation server displays the evaluated scene in an iframe and provides an API to keep track of rudimentary interaction actions of the user with the scene. To improve the tracking of the interactions an advancement of the API and the Javascript responsible to interact with the API is desireable.
+To facilitate the generation of representative and decorative animations a framework to handle events initiating animations is desirable. Such a framework already exists for X3DOM but is missing for A-Frame. 
 
 * **Expected results**  
-  * Generalization of the API to facilitate the persistence of all browser interaction events like mouse movement, mouse click, and key press 
-  * Javascript-Script to track all the interactions and to send the informations to the API
+  * Implementation of a framework to initiate the different animations supported by the x3dom-animation-framework
+  * usage of the same core format for animation events
 
-* **Involved Technologies:** Ruby, Rails, Javascript
+* **Involved Technologies:** Javascript
 * **Knowledge Prerequisite**  
-Experience with at least one high-level language, e.g. Ruby or Java.
+  * Experience in Javascript 
 
 * **Mentor:** Jan Schilbach [jan.schilbach(at)uni-leipzig.de]
