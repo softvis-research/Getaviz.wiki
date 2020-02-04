@@ -15,9 +15,7 @@ Every project idea listed below consists of a list of keywords representing the 
 
 # Projects
 
-## Extraction
-
-### Facilitation of Ruby Parsing
+## Facilitation of Ruby Parsing
 * **Brief explanation**  
 Currently the Ruby behaviour parser of Getaviz needs the instrumentation of the ruby code to start the tracing at a specific point. It is desireable to provide a possibility for the user of the behaviour parser to determin the start and end of the tracing as an command line argument.
 
@@ -33,9 +31,7 @@ Currently the Ruby behaviour parser of Getaviz needs the instrumentation of the 
 Experience with at least one high-level language, e.g. Ruby or Java.
 * **Mentor:** Jan Schilbach [jan.schilbach(at)uni-leipzig.de]
 
-## User Interface and Visualization
-
-### Visualization Wizard
+## Visualization Wizard
 * **Brief explanation**  
 The [jQA-dashboard](https://github.com/softvis-research/jqa-dashboard) supports software project managers in decision making. Its data source is an existing [neo4j](https://neo4j.com/) database with structural, behavioral, and evolutionary information of a software project. The dashboard consists of interactive react components where each component supports a certain task, for example hotspot, ownership, or test coverage analysis. Currently, the supported visualizations and queries are hard-coded, but the latter can be adapted locally by a user (expert mode toggle). This configurability strongly meets the needs of users and should be extended. 
 
@@ -60,7 +56,8 @@ The challenge in this project is to design a suitable architecture and to implem
 
 * **Mentor:** Richard Müller [rmueller(at)wifa.uni-leipzig.de]
 
-### Circle of related elements 
+
+## Circle of related elements 
 * **Brief explanation**  
 In software visualizations the relations between the elements are a critical part in task solving.
 Because of the huge amount and different kinds they are normally not displayed at all and the user has to decide which of them should be displayed.
@@ -79,8 +76,9 @@ Clicking on a related element navigates to the originally position.
 Experience with JavaScript. Experience with A-Frame is not necessary but will be helpful.
 
 * **Mentor:** Pascal Kovacs [pkovacs(at)uni-leipzig.de]
+
  
- ### Magnifiers and Previews 
+## Magnifiers and Previews 
 * **Brief explanation**  
 To detect single elements in a complex visualization is sometimes very tough, because of the huge amount of very small displayed elements.
 Navigation, like zooming or panning, becomes exhausting over time and come along with losing the overview.
@@ -97,9 +95,10 @@ He can also display previews of related elements in additional windows, that als
 Experience with JavaScript. Experience with A-Frame is not necessary but will be helpful.
 
 * **Mentor:** Pascal Kovacs [pkovacs(at)uni-leipzig.de]
+
   
   
-### User-driven decorative animations
+## User-driven decorative animations
 * **Brief explanation**  
 Highlighting elements in complex visualizations can focus the user attention to specific points of interest in the task at hand.
 Decorative animations, like pulsing glow effects, are one way to highlight specific elements to draw the user attention. 
@@ -114,7 +113,7 @@ Experience with JavaScript. Experience with A-Frame is not necessary but will be
 
 * **Mentor:** Pascal Kovacs [pkovacs(at)uni-leipzig.de]
 
-### Multiple visualizations in the same UI
+## Multiple visualizations in the same UI
 * **Brief explanation**  
 So far, only a single view of a model is visualized at the same time. However, for many purposes it is necessary to simultaneously analyze more than one view of the model or to analyze multiple views of different models, e.g. comparing two versions of the same system.
 
@@ -129,7 +128,8 @@ Experience with JavaScript. Experience with A-Frame is not necessary.
 
 * **Mentor:** Pascal Kovacs [pkovacs(at)uni-leipzig.de]
 
-### Extend HTC Vive Support
+
+## Extend HTC Vive Support
 * **Brief explanation**  
 Last year, we implemented rudimentary support for HTC Vive using A-Frame. Currently, it is possible to view visualizations with it and navigate using the controllers. Besides that, it is not possible to interact with the visualization as it is on the desktop. If you choose this topic, you will extend the A-Frame support so Getaviz will provide the same features on desktop and HTC Vive. Finding suitable interaction concepts is a highly creative challenge where you can bring in your own ideas!
 
@@ -145,7 +145,8 @@ Experience with JavaScript. Experience with A-Frame or VR is not necessary.
 
 * **Mentor:** David Baum [david.baum(at)uni-leipzig.de]
 
-### HoloLens Support
+
+## HoloLens Support
 * **Brief explanation**
 Our visualizations are generated in A-Frame at the moment and can be viewed via webbrowser. A-Frame supports the WebVR interface and therefore also runs on HoloLens and HTC Vive out of the box. But at the moment it is not possible to navigate through the visualization or interact with it as it is on the desktop. If you choose this topic, you will extend the A-Frame support so Getaviz will provide the same features on desktop and HoloLens. Finding suitable interaction concepts is a highly creative challenge where you can bring in your own ideas! We try to provide a HoloLens, but at the moment the chances are rather bad. If you have access to a Hololens, for example at your university, this would simplify a lot.
 
@@ -159,7 +160,8 @@ Experience with JavaScript. Experience with A-Frame or AR is not necessary.
 
 * **Mentor:** David Baum [david.baum(at)uni-leipzig.de]
 
-### Oculus Rift Support
+
+## Oculus Rift Support
 * **Brief explanation**  
 Getaviz generates A-Frame visualizations. Currently, they can be viewed via browser or HTC Vive. To better support virual reality, the visualizations includung navigation and interaction should be adopted to Oculus Rift as well. Finding suitable interaction and navigation concepts is a highly creative challenge where you can bring in your own ideas! We can provide an Oculus Rift to you, but only at our local virtual reality laboratory. If you can't work here, you'll have to find an Oculus Rift yourself, for example at your local university. If possible, we will be happy to help.
 
@@ -171,7 +173,7 @@ This is a very chellenging and explorative project! You should have experience w
 
 * **Mentor:** David Baum [david.baum(at)uni-leipzig.de]
 
-### A-Frame Animation Framework
+## A-Frame Animation Framework
 
 * **Brief explanation**  
 To facilitate the generation of representative and decorative animations a framework to handle events initiating animations is desirable. Such a framework already exists for X3DOM but is missing for A-Frame. 
@@ -185,3 +187,4 @@ To facilitate the generation of representative and decorative animations a frame
   * Experience in Javascript 
 
 * **Mentor:** Jan Schilbach [jan.schilbach(at)uni-leipzig.de]
+
