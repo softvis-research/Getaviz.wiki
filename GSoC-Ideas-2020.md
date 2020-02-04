@@ -13,7 +13,7 @@ Every project idea listed below consists of a list of keywords representing the 
 
 **Frameworks and Tools:** [react](https://reactjs.org/), [neo4j](https://neo4j.com/), [Ruby on Rails](http://rubyonrails.org/),  [jQAssistant](https://jqassistant.org/)
 
-# Projects
+# Projects Ideas
 
 ## Facilitation of Ruby Parsing
 * **Brief explanation**  
