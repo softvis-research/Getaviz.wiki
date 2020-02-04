@@ -27,8 +27,7 @@ Currently the Ruby behaviour parser of Getaviz needs the instrumentation of the 
   * Create unit tests for all parsers
 
 * **Involved Technologies:** Ruby
-* **Knowledge Prerequisite**  
-Experience with at least one high-level language, e.g. Ruby or Java.
+* **Knowledge Prerequisite:** Experience with at least one high-level language, e.g., Ruby or Java.
 * **Mentor:** Jan Schilbach [jan.schilbach(at)uni-leipzig.de]
 
 ## Visualization Wizard
@@ -72,8 +71,7 @@ Clicking on a related element navigates to the originally position.
 
 * **Involved Technologies:** JavaScript, A-Frame
 
-* **Knowledge Prerequisite**  
-Experience with JavaScript. Experience with A-Frame is not necessary but will be helpful.
+* **Knowledge Prerequisite:** Experience with JavaScript. Experience with A-Frame is not necessary but will be helpful.
 
 * **Mentor:** Pascal Kovacs [pkovacs(at)uni-leipzig.de]
 
@@ -98,7 +96,7 @@ Experience with JavaScript. Experience with A-Frame is not necessary but will be
 
   
   
-## User-driven decorative animations
+## User-driven Decorative Animations
 * **Brief explanation**  
 Highlighting elements in complex visualizations can focus the user attention to specific points of interest in the task at hand.
 Decorative animations, like pulsing glow effects, are one way to highlight specific elements to draw the user attention. 
@@ -108,8 +106,7 @@ The user can decide, which decorating animation or which combination of them rep
 
 * **Involved Technologies:** JavaScript, A-Frame
 
-* **Knowledge Prerequisite**  
-Experience with JavaScript. Experience with A-Frame is not necessary but will be helpful.
+* **Knowledge Prerequisite:** Experience with JavaScript. Experience with A-Frame is not necessary but will be helpful.
 
 * **Mentor:** Pascal Kovacs [pkovacs(at)uni-leipzig.de]
 
@@ -123,8 +120,7 @@ As a second result it should be possible to couple this views, so an user event 
 
 * **Involved Technologies:** JavaScript, A-Frame
 
-* **Knowledge Prerequisite**  
-Experience with JavaScript. Experience with A-Frame is not necessary.  
+* **Knowledge Prerequisite:** Experience with JavaScript. Experience with A-Frame is not necessary.  
 
 * **Mentor:** Pascal Kovacs [pkovacs(at)uni-leipzig.de]
 
@@ -140,8 +136,7 @@ It should be possible to navigae somehow and some basic interaction concepts sho
 
 * **Involved Technologies:** JavaScript, A-Frame, HTC Vive
 
-* **Knowledge Prerequisite**  
-Experience with JavaScript. Experience with A-Frame or VR is not necessary. 
+* **Knowledge Prerequisite:** Experience with JavaScript. Experience with A-Frame or VR is not necessary. 
 
 * **Mentor:** David Baum [david.baum(at)uni-leipzig.de]
 
@@ -154,9 +149,7 @@ Our visualizations are generated in A-Frame at the moment and can be viewed via 
 The visualization should be depicted properly using the features of AR. It should be possible to navigae somehow and some basic interaction concepts should be implemented, e.g., search bar, filtering elements, highlighting elements
 
 * **Involved Technologies:** Java, A-Frame, Microsoft HoloLens
-* **Knowledge Prerequisite**  
-Experience with JavaScript. Experience with A-Frame or AR is not necessary.
-
+* **Knowledge Prerequisite:** Experience with JavaScript. Experience with A-Frame or AR is not necessary.
 
 * **Mentor:** David Baum [david.baum(at)uni-leipzig.de]
 
@@ -183,8 +176,7 @@ To facilitate the generation of representative and decorative animations a frame
   * usage of the same core format for animation events
 
 * **Involved Technologies:** Javascript
-* **Knowledge Prerequisite**  
-  * Experience in Javascript 
+* **Knowledge Prerequisite:** Experience in JavaScript 
 
 * **Mentor:** Jan Schilbach [jan.schilbach(at)uni-leipzig.de]
 
