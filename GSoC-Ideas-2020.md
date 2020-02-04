@@ -56,7 +56,7 @@ The challenge in this project is to design a suitable architecture and to implem
 * **Mentor:** Richard Müller [rmueller(at)wifa.uni-leipzig.de]
 
 
-## Circle of related elements 
+## Circle of Related Elements 
 * **Brief explanation**  
 In software visualizations the relations between the elements are a critical part in task solving.
 Because of the huge amount and different kinds they are normally not displayed at all and the user has to decide which of them should be displayed.
@@ -110,7 +110,7 @@ The user can decide, which decorating animation or which combination of them rep
 
 * **Mentor:** Pascal Kovacs [pkovacs(at)uni-leipzig.de]
 
-## Multiple visualizations in the same UI
+## Multiple Visualizations in the Same UI
 * **Brief explanation**  
 So far, only a single view of a model is visualized at the same time. However, for many purposes it is necessary to simultaneously analyze more than one view of the model or to analyze multiple views of different models, e.g. comparing two versions of the same system.
 
