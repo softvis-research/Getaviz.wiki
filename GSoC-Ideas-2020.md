@@ -11,7 +11,7 @@ Every project idea listed below consists of a list of keywords representing the 
 
 **Programming Languages:** [Java](https://www.java.com/de/), [JavaScript](https://www.javascript.com/), [Ruby](https://www.ruby-lang.org/)
 
-**Frameworks and Tools:** [react](https://reactjs.org/), [neo4j](https://neo4j.com/), [Ruby on Rails](http://rubyonrails.org/),  [jQAssistant](https://jqassistant.org/)
+**Frameworks and Tools:** [react](https://reactjs.org/), [neo4j](https://neo4j.com/),[jQAssistant](https://jqassistant.org/)
 
 # Projects Ideas
 
