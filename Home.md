@@ -13,10 +13,9 @@
 * [Migration to A-Frame](../wiki/Migration-to-A-Frame)
 * [Architecture](../wiki/Architecture%20UI)
 
-# Funding
-* [GSoC 2020: Ideas and Overview](../wiki/GSoC-Ideas-2020)
-* [GSoC 2020: Proposal Template](../wiki/Google-Summer-of-Code-Proposal-Template)
-* [BND Summer of Code 2020](../wiki/BND-Summer-of-Code)
+# Google Summer of Code
+* [Ideas and Overview](../wiki/GSoC-Ideas-2020)
+* [Proposal Template](../wiki/Google-Summer-of-Code-Proposal-Template))
 
 # Archive
 **Attenten: The following pages are out of date/deprecated**.
