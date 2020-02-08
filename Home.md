@@ -15,7 +15,7 @@
 
 # Google Summer of Code
 * [Ideas and Overview](../wiki/GSoC-Ideas-2020)
-* [Proposal Template](../wiki/Google-Summer-of-Code-Proposal-Template))
+* [Proposal Template](../wiki/Google-Summer-of-Code-Proposal-Template)
 
 # Archive
 **Attenten: The following pages are out of date/deprecated**.
