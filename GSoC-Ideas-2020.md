@@ -68,6 +68,21 @@ The challenge in this project is to design a suitable architecture and to implem
   * Build the [jQA-dashboard](https://github.com/softvis-research/jqa-dashboard).
 * **Mentor:** Richard Müller [rmueller(at)wifa.uni-leipzig.de]
 
+## C# jQAssistant Plugin with Unity Support
+
+* **Brief explanation**  
+[jQAssistant](https://jqassistant.org/) is an open source tool for scanning software artifacts. The scanned software artifacts are stored as a graph in a [neo4j](https://neo4j.com/) database and serve as a data basis for analyses and visualizations with [Getaviz](https://github.com/softvis-research/Getaviz) or the [jQA-dashboard](https://github.com/softvis-research/jqa-dashboard). There are scanners for different programming languages or data sources, for example [Java source code](https://github.com/softvis-research/jqa-javasrc-plugin), [Java bytecode](https://github.com/buschmais/jqa-java-plugin), [PHP source code](https://github.com/softvis-research/jqa-php-plugin), [Github issues](https://github.com/softvis-research/jqa-githubissues-plugin), [stack traces](https://github.com/softvis-research/jqa-kieker-plugin) and [others](https://www.wifa.uni-leipzig.de/iwi/se/lehre/wissenschaftliche-arbeiten-details/article/jqassistant-implementierung-eines-scanner-plugins.html). In order to support the programming language C#, a scanner for jQAssistant has to be developed. Additionally, an Editor extension for Unity shall be written, which executes the scanner against a Unity project, checks defined rules and presents the results to the user.
+
+* **Expected results**  
+  * The goal of this project is to implement a scanner for the programming language C# that stores the information in a neo4j database.
+  * It is *not* the primary goal to develop an own parser or tracer. It is much better to use existing tools and adapt them to produce the required output.
+
+* **Involved Technologies:** Java, jQAssistant, neo4j, Unity
+
+* **Knowledge Prerequisite:**
+You should already have experience with Java and Unity. With this project you can deepen your knowledge and get in touch with almost every aspect of the software artifact.
+
+* **Mentor:** Richard Müller [rmueller(at)wifa.uni-leipzig.de]
 
 ## Circle of Related Elements 
 * **Brief explanation**  
@@ -76,12 +91,13 @@ Because of the huge amount and different kinds they are normally not displayed a
 A simple way to represent relations is drawing lines between the elements.
 However, in a complex visualization with a lot of elements, the length of the lines become too long to get a suitable overview about the relations.
 Instead the related elements could be temporarily arranged in a circle around the starting element. 
-* **Expected results**  
+* **Expected results**
 The related elements are temporarily arranged in a circle around the starting element.
 Leaving this circle with the mouse resets the position of the related elements and the relation is displayed otherwise.
 Clicking on a related element navigates to the originally position.
 * **Involved Technologies:** JavaScript, A-Frame
-* **Knowledge Prerequisite:** Experience with JavaScript. Experience with A-Frame is not necessary but will be helpful.
+* **Knowledge Prerequisite:**
+Experience with JavaScript. Experience with A-Frame is not necessary but will be helpful.
 * **Mentor:** Pascal Kovacs [pkovacs(at)uni-leipzig.de]
 
  
