@@ -12,6 +12,7 @@ Navigate to the root directory of this repository and run `docker-compose up`. O
 * UI: http://localhost:8082/ui/index.php
 * Generator2: http://localhost:8083 
 * Evaluation Server: http://localhost:8081
+* Database GUI: http://localhost:7474
 
 ### Alternative Setup
 
