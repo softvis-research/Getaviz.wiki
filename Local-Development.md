@@ -7,7 +7,7 @@ Follow these steps to prepare your local environment for the development of Geta
 1. Install [maven](https://maven.apache.org/)
 2. Go to the directory `generator2/org.getaviz.generator/` and run `mvn install` to build the generator.
 3. Run `docker-compose down` in the root directory to stop all Getaviz containers.
-4. Open the file `docker-compose.yml` in the root directory and uncomment all lines marked with `uncomment only for generator development`. This will mount the local files into the respective container. This means that not all containers have to be rebuilt after local changes have been made.
+4. Open the file `docker-compose.yml` in the root directory and uncomment all lines marked with `uncomment only for generator development`. This will mount the local files into the respective container. This means that not all containers have to be rebuilt after local changes have been made. It is enough to rerun `mvn install`.
 5. Run `docker-compose up` to start the containers again
 
 ## Testing and Debugging (with Docker)
