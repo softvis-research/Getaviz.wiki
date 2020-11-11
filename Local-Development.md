@@ -12,7 +12,7 @@ Follow these steps to prepare your local environment for the development of Geta
 
 ## Testing and Debugging (with Docker)
 
-* After you make changes to the generator you have to run `mvn package`. Then your changes will be applied when starting the generator through http://localhost:8083/
+* After you make changes to the generator you have to run `mvn package`. 
 
 * Usually, rebuilding the complete docker container is not necessary, building the generator with maven will be enough. Rebuilding the container is only necessary if the Dockerfile itself has been changed (locally or in the main repository). In theory, this should not happen very often. Should it ever be necessary, it is done with the following command executed in the root directory: `docker-compose build --no-cache backend`
 
