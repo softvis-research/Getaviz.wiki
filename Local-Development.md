@@ -12,17 +12,14 @@ Follow these steps to prepare your local environment for the development of Geta
 
 ## Testing and Debugging (with Docker)
 
-* After you make changes to the generator you have to run `mvn package`. 
+* After you make changes to the generator you have to run `mvn package`. This rebuilt the war package. If you have followed step 4 of section instructions, the new war package will be used automatically from the docker container.
 
 * Usually, rebuilding the complete docker container is not necessary, building the generator with maven will be enough. Rebuilding the container is only necessary if the Dockerfile itself has been changed (locally or in the main repository). In theory, this should not happen very often. Should it ever be necessary, it is done with the following command executed in the root directory: `docker-compose build --no-cache backend`
 
 * You can explore the database using the neo4j Browser through http://localhost:7474/
 
 ## Testing and Debugging (without Docker)
-Generator2 contains some unit test cases. They are executed locally (i.e., without docker) because it is faster and the debugger can be used. It is recommended to implement your own test cases and run them via maven using `mvn test`
-
-However, there exist some limitations:
-* `DatabaseBuilder.java` executes jQAssistant, which is part of the backend Docker container. The current unit tests skip this step and start with graph database which already contains example data (which also reduces the execution time, since the scanning process of jQAssistant is rather slow)
+Generator2 contains some unit test cases. They are executed locally (i.e., without docker) because it is faster and the debugger can be used. It is recommended to implement your own test cases. You can run them via maven using `mvn test` or you can execute the tests via IntelliJ.
 
 # UI Development
 1. Run `docker-compose down` in the root directory to stop all Getaviz containers.
