@@ -11,12 +11,13 @@ Follow these steps to prepare your local environment for the development of Geta
 5. Run `docker-compose up` to start the containers again
 
 ## Testing and Debugging (with Docker)
+* After you make changes to the generator you have to run `mvn package`. This rebuilt the war package. If you have followed step 4 of section instructions, the new war package will be used automatically from the docker container when accessing http://localhost:8082/ui/index.php. With this approach, you can go through the complete visualization process and view the result in the user interface. This is helpful from time to time, but it is much more efficient to write unit tests that do not access Docker as described in the next section.
 
-* After you make changes to the generator you have to run `mvn package`. This rebuilt the war package. If you have followed step 4 of section instructions, the new war package will be used automatically from the docker container.
-
-* Usually, rebuilding the complete docker container is not necessary, building the generator with maven will be enough. Rebuilding the container is only necessary if the Dockerfile itself has been changed (locally or in the main repository). In theory, this should not happen very often. Should it ever be necessary, it is done with the following command executed in the root directory: `docker-compose build --no-cache backend`
+* The logs for the generator can be found in `/var/lib/jetty/logs/jetty.log` inside the docker container
 
 * You can explore the database using the neo4j Browser through http://localhost:7474/
+
+* Usually, rebuilding the complete docker container is not necessary, building the generator with maven will be enough. Rebuilding the container is only necessary if the Dockerfile itself has been changed (locally or in the main repository). In theory, this should not happen very often. Should it ever be necessary, it is done with the following command executed in the root directory: `docker-compose build --no-cache backend`
 
 ## Testing and Debugging (without Docker)
 Generator2 contains some unit test cases. They are executed locally (i.e., without docker) because it is faster and the debugger can be used. It is recommended to implement your own test cases. You can run them via maven using `mvn test` or you can execute the tests via IntelliJ.
