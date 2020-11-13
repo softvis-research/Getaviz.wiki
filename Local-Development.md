@@ -20,7 +20,11 @@ Follow these steps to prepare your local environment for the development of Geta
 * Usually, rebuilding the complete docker container is not necessary, building the generator with maven will be enough. Rebuilding the container is only necessary if the Dockerfile itself has been changed (locally or in the main repository). In theory, this should not happen very often. Should it ever be necessary, it is done with the following command executed in the root directory: `docker-compose build --no-cache backend`
 
 ## Testing and Debugging (without Docker)
-Generator2 contains some unit test cases. They are executed locally (i.e., without docker) because it is faster and the debugger can be used. It is recommended to implement your own test cases. You can run them via maven using `mvn test` or you can execute the tests via IntelliJ.
+* Generator2 contains some unit test cases. They are executed locally (i.e., without docker) because it is faster and the debugger can be used. It is recommended to implement your own test cases. You can run them via maven using `mvn test` or you can execute the tests via IntelliJ.
+
+* Some test cases require a neo4j database which contains a scanned java system. Currently, only the Bank system is part of the repository. `Bank.java` executes the cypher script in `org.getaviz.generator/src/test/resources/Bank.cypher` to provide a running neo4j database under `http://localhost:7689`
+
+* Only you a neo4j database when unavoidable. Most test cases should work without a database.
 
 # UI Development
 1. Run `docker-compose down` in the root directory to stop all Getaviz containers.
