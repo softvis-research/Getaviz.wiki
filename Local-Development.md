@@ -15,6 +15,8 @@ Follow these steps to prepare your local environment for the development of Geta
 
 * The logs for the generator can be found in `/var/lib/jetty/logs/jetty.log` inside the docker container
 
+* The generated visualizations can be found in `/var/lib/jetty/data-gen`. Usually, it is not necessary to access them manually. In this case consider writing a unit test as described in the next section.
+
 * You can explore the database using the neo4j Browser through http://localhost:7474/
 
 * Usually, rebuilding the complete docker container is not necessary, building the generator with maven will be enough. Rebuilding the container is only necessary if the Dockerfile itself has been changed (locally or in the main repository). In theory, this should not happen very often. Should it ever be necessary, it is done with the following command executed in the root directory: `docker-compose build --no-cache backend`
