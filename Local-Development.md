@@ -9,6 +9,7 @@ Follow these steps to prepare your local environment for the development of Geta
 3. Run `docker-compose down` in the root directory to stop all Getaviz containers.
 4. Open the file `docker-compose.yml` in the root directory and uncomment all lines marked with `uncomment only for generator development`. This will mount the local files into the respective container. This means that not all containers have to be rebuilt after local changes have been made. It is enough to rerun `mvn install`.
 5. Run `docker-compose up` to start the containers again
+6. **Optional:** * When you just need the generator and the user interface you can safely comment out the `db` service and the `eval` service from `docker-compose.yml`. This will reduce the starting time of the containers.
 
 ## Testing and Debugging (with Docker)
 * After you make changes to the generator you have to run `mvn package`. This rebuilt the war package. If you have followed step 4 of section instructions, the new war package will be used automatically from the docker container when accessing http://localhost:8082/ui/index.php. With this approach, you can go through the complete visualization process and view the result in the user interface. This is helpful from time to time, but it is much more efficient to write unit tests that do not access Docker as described in the next section.
@@ -38,8 +39,3 @@ Follow these steps to prepare your local environment for the development of Geta
 You can now make changes to the user interface that will be applied immediately when accessing http://localhost:8082/ui/index.php
 
 Usually, rebuilding the container is not necessary. This is only necessary if the Dockerfile itself has been changed (locally or in the main repository). In theory, this should not happen very often. Should it ever be necessary, it is done with the following command executed in the root directory: `docker-compose build --no-cache frontend`
-
-
-
-# General Hints
-* When you just need the generator and the ui you can safely comment out the `db` service and the `eval` service from `docker-compose.yml`. This will reduce the starting time of the containers.
