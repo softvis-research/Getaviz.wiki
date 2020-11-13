@@ -10,6 +10,7 @@ This scenario describes how to visualize a Java application with Getaviz. Make s
 
 4. Please wait, depending on your machine and the size of the system the generation process can take several minutes. Once the generation is finished you will be redirected automatically to the user interface to work with the visualization.
 
+<!--
 ## Generating a visualization manually
 
 1. Follow these steps described [here](../wiki/Local%20Development) to prepare your local environment for the development of Getaviz
@@ -17,7 +18,6 @@ This scenario describes how to visualize a Java application with Getaviz. Make s
 3. Go to http://localhost:8083 to start the generation process. 
 4. The files are generated to `/var/lib/jetty/data-gen/default/` in the backend container.
 
-<!--
 ## Preparing the user interface
 
 This step has to be done manually but will be automated in the near future.
